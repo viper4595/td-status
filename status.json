@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T07:19:33Z",
- "main": "7f7bbeae",
+ "updated": "2026-12-04T07:20:07Z",
+ "main": "611b2b96",
  "kiroSessions": 1,
  "agents": [
   {
@@ -20,6 +20,17 @@
   }
  ],
  "jobs": [
+  {
+   "job": "gun-crew-port",
+   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
+   "commit": "881c9819",
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 201
+  },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
@@ -98,17 +109,6 @@
    "logAgeSec": null
   },
   {
-   "job": "rules-diet",
-   "what": "Shorten the always-loaded rule files without losing any rule",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "881c9819",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": null
-  },
-  {
    "job": "grows-dumb-level",
    "what": "",
    "stage": "done",
@@ -116,7 +116,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5f4cfe95",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -128,6 +128,17 @@
    "state": "done",
    "commit": "0003abf4",
    "committedAgo": "29 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "rules-diet",
+   "what": "Shorten the always-loaded rule files without losing any rule",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "88994544",
+   "committedAgo": "60 minutes ago",
    "logAgeSec": null
   },
   {
@@ -249,17 +260,6 @@
    "state": "done",
    "commit": "2de85fbe",
    "committedAgo": "15 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "train-camera-pan",
-   "what": "train-camera-pan",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "9cf49d26",
-   "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
  ]
