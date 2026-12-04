@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:39:08Z",
+ "updated": "2026-12-04T10:39:43Z",
  "main": "4c61a9c2",
  "kiroSessions": 4,
  "agents": [
@@ -21,17 +21,6 @@
  ],
  "jobs": [
   {
-   "job": "meta-progression",
-   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "34955c44",
-   "committedAgo": "63 minutes ago",
-   "logAgeSec": 874
-  },
-  {
    "job": "track-wavy",
    "what": "The rail visibly winds while travelling: curves and S-bends, train bends with it",
    "stage": "reporting",
@@ -40,7 +29,7 @@
    "state": "running",
    "commit": "e575c834",
    "committedAgo": "57 minutes ago",
-   "logAgeSec": 393
+   "logAgeSec": 428
   },
   {
    "stage": "working",
@@ -52,6 +41,17 @@
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "owner": "Kiro Cloud session (freelancer)"
+  },
+  {
+   "job": "meta-progression",
+   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "idle",
+   "commit": "34955c44",
+   "committedAgo": "64 minutes ago",
+   "logAgeSec": 908
   },
   {
    "job": "cozy-cars",
@@ -105,7 +105,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "f2b4946a",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "333fb806",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
