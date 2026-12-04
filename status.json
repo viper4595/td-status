@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T11:48:32Z",
+ "updated": "2026-12-04T11:49:07Z",
  "main": "3aec26a8",
- "kiroSessions": 4,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "2 running"
   }
  ],
  "jobs": [
@@ -28,19 +28,19 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "9d0de76c",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 19
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 54
   },
   {
    "job": "rail-junction",
    "what": "At each leg end the track splits; the player picks a branch by its reward and danger (checkpoint shot first)",
-   "stage": "testing / soak running",
-   "progress": 0.5,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "running",
-   "commit": "4031d9d9",
-   "committedAgo": "26 minutes ago",
-   "logAgeSec": 21
+   "commit": "d3ce176c",
+   "committedAgo": "16 seconds ago",
+   "logAgeSec": 1
   },
   {
    "stage": "working",
@@ -94,7 +94,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "c7347a86",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
