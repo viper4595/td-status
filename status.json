@@ -1,17 +1,24 @@
 {
- "updated": "2026-12-04T06:31:51Z",
- "main": "edb1a68f",
+ "updated": "2026-12-04T06:32:26Z",
+ "main": "07aac4dd",
  "kiroSessions": 1,
  "jobs": [
   {
    "job": "grows-dumb-gate",
    "state": "running",
    "commit": "4afbcb60",
-   "committedAgo": "26 minutes ago",
-   "logAgeSec": 25
+   "committedAgo": "27 minutes ago",
+   "logAgeSec": 60
   },
   {
    "job": "cozy-cars",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "gun-crew",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -63,7 +70,7 @@
    "job": "stop-camera-9car",
    "state": "done",
    "commit": "68671673",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
@@ -77,21 +84,21 @@
    "job": "forma-tool",
    "state": "done",
    "commit": "3d9e0f4c",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "visual-review-kiro",
    "state": "done",
    "commit": "b9553467",
-   "committedAgo": "69 minutes ago",
+   "committedAgo": "70 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "forma-prop-trial",
    "state": "done",
    "commit": "2a70eff2",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
@@ -123,20 +130,6 @@
    "logAgeSec": null
   },
   {
-   "job": "stop-train-lengths",
-   "state": "done",
-   "commit": "da275761",
-   "committedAgo": "11 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-crew",
-   "state": "done",
-   "commit": "ef743184",
-   "committedAgo": "14 hours ago",
-   "logAgeSec": null
-  },
-  {
    "job": "gun-crew-port-plan",
    "state": "done",
    "commit": "192c5967",
@@ -148,6 +141,20 @@
    "state": "done",
    "commit": "2de85fbe",
    "committedAgo": "14 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "train-camera-pan",
+   "state": "done",
+   "commit": "9cf49d26",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-rail-curve",
+   "state": "done",
+   "commit": "ba6ec6f1",
+   "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
  ]
