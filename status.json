@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:24:47Z",
+ "updated": "2026-12-04T08:25:21Z",
  "main": "e033569c",
  "kiroSessions": 1,
  "agents": [
@@ -20,17 +20,6 @@
   }
  ],
  "jobs": [
-  {
-   "job": "gun-crew-port",
-   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "817e4abb",
-   "committedAgo": "37 minutes ago",
-   "logAgeSec": 10
-  },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
@@ -118,6 +107,17 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
+  },
+  {
+   "job": "gun-crew-port",
+   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "949dd956",
+   "committedAgo": "6 seconds ago",
+   "logAgeSec": 4
   },
   {
    "job": "grows-dumb-level",
