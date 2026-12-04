@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:08:38Z",
+ "updated": "2026-12-04T15:09:13Z",
  "main": "fb23a406",
  "kiroSessions": 4,
  "agents": [
@@ -23,13 +23,13 @@
   {
    "job": "concept-gap-audit",
    "what": "the user played the game (2026-12-04) and reports: (1) zombies still run PARALLEL to the train; (2) the street corners of the...",
-   "stage": "working",
-   "progress": 0.3,
+   "stage": "testing / soak running",
+   "progress": 0.5,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "dfd5e13d",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 5
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 40
   },
   {
    "job": "stop-rail-curve",
@@ -40,7 +40,7 @@
    "state": "running",
    "commit": "e87a7c4d",
    "committedAgo": "14 minutes ago",
-   "logAgeSec": 807
+   "logAgeSec": 842
   },
   {
    "stage": "claimed",
