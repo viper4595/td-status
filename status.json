@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:11:13Z",
- "main": "49c530ca",
+ "updated": "2026-12-04T09:11:46Z",
+ "main": "333fb806",
  "kiroSessions": 0,
  "agents": [
   {
@@ -87,17 +87,6 @@
    "logAgeSec": null
   },
   {
-   "job": "ui-polish-r1",
-   "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "gun-crew-port",
    "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
    "stage": "done",
@@ -105,8 +94,19 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "949dd956",
-   "committedAgo": "46 minutes ago",
-   "logAgeSec": 2744
+   "committedAgo": "47 minutes ago",
+   "logAgeSec": 2777
+  },
+  {
+   "job": "ui-polish-r1",
+   "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro Cloud Producer session (cloud)",
+   "state": "done",
+   "commit": "333fb806",
+   "committedAgo": "1 second ago",
+   "logAgeSec": null
   },
   {
    "job": "grows-dumb-level",
@@ -248,17 +248,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "192c5967",
-   "committedAgo": "16 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-chest-fix",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "2de85fbe",
    "committedAgo": "16 hours ago",
    "logAgeSec": null
   }
