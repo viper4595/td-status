@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T09:41:29Z",
- "main": "1b790fd5",
- "kiroSessions": 4,
+ "updated": "2026-12-04T09:42:03Z",
+ "main": "8878f686",
+ "kiroSessions": 8,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,10 +16,32 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "8 running"
   }
  ],
  "jobs": [
+  {
+   "job": "art-corpse-pile",
+   "what": "Replace the cube-headed corpse piles beside the track with real rounded bodies",
+   "stage": "testing / soak running",
+   "progress": 0.5,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
+   "commit": "1e0c2056",
+   "committedAgo": "46 seconds ago",
+   "logAgeSec": 3
+  },
+  {
+   "job": "art-rooftop-props",
+   "what": "Replace the plain cylinders and boxes on rooftops with detailed barrels and crates",
+   "stage": "testing / soak running",
+   "progress": 0.5,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
+   "commit": "4894afdb",
+   "committedAgo": "35 seconds ago",
+   "logAgeSec": 6
+  },
   {
    "job": "meta-progression",
    "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
@@ -28,8 +50,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "34955c44",
-   "committedAgo": "5 minutes ago",
-   "logAgeSec": 17
+   "committedAgo": "6 minutes ago",
+   "logAgeSec": 51
   },
   {
    "job": "track-wavy",
@@ -38,31 +60,9 @@
    "progress": 0.5,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
-   "commit": "5340f42a",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 568
-  },
-  {
-   "job": "art-corpse-pile",
-   "what": "the dead beside the track (def_build, def_wave, every stop and street shot) are 4-body piles made of boxes. The head is a 0.17 m...",
-   "stage": "claimed",
-   "progress": 0.1,
-   "owner": "Kiro worker (cloud, sonnet-5.5)",
-   "state": "idle",
-   "commit": "1e0c2056",
-   "committedAgo": "11 seconds ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "art-rooftop-props",
-   "what": "at the play camera the rooftops of the shophouse kit carry plain flat-colour cylinders (red, blue) and plain boxes. They read as...",
-   "stage": "claimed",
-   "progress": 0.1,
-   "owner": "Kiro worker (cloud, sonnet-5.5)",
-   "state": "idle",
-   "commit": "4894afdb",
-   "committedAgo": "0 seconds ago",
-   "logAgeSec": null
+   "commit": "e86eddda",
+   "committedAgo": "7 seconds ago",
+   "logAgeSec": 4
   },
   {
    "job": "cozy-cars",
@@ -116,7 +116,7 @@
    "owner": "Kiro Cloud Producer freelancer (cloud)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "33 seconds ago",
+   "committedAgo": "67 seconds ago",
    "logAgeSec": null
   },
   {
