@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:58:09Z",
- "main": "3a530a14",
+ "updated": "2026-12-04T09:58:46Z",
+ "main": "a9fa5f79",
  "kiroSessions": 6,
  "agents": [
   {
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "6 running"
+   "state": "7 running"
   }
  ],
  "jobs": [
@@ -29,7 +29,7 @@
    "state": "running",
    "commit": "4894afdb",
    "committedAgo": "17 minutes ago",
-   "logAgeSec": 42
+   "logAgeSec": 78
   },
   {
    "job": "meta-progression",
@@ -39,8 +39,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "34955c44",
-   "committedAgo": "22 minutes ago",
-   "logAgeSec": 728
+   "committedAgo": "23 minutes ago",
+   "logAgeSec": 764
   },
   {
    "job": "track-wavy",
@@ -51,7 +51,7 @@
    "state": "running",
    "commit": "e575c834",
    "committedAgo": "16 minutes ago",
-   "logAgeSec": 667
+   "logAgeSec": 703
   },
   {
    "job": "cozy-cars",
@@ -127,7 +127,7 @@
    "owner": "Kiro Cloud Producer freelancer (cloud)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Cloud Producer session (cloud)",
    "state": "done",
    "commit": "333fb806",
-   "committedAgo": "46 minutes ago",
+   "committedAgo": "47 minutes ago",
    "logAgeSec": null
   },
   {
@@ -248,7 +248,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "258cfb70",
-   "committedAgo": "5 hours ago",
+   "committedAgo": "6 hours ago",
    "logAgeSec": null
   },
   {
