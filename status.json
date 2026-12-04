@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:09:48Z",
+ "updated": "2026-12-04T15:10:23Z",
  "main": "fb23a406",
  "kiroSessions": 4,
  "agents": [
@@ -29,18 +29,7 @@
    "state": "running",
    "commit": "dfd5e13d",
    "committedAgo": "17 minutes ago",
-   "logAgeSec": 11
-  },
-  {
-   "job": "stop-rail-curve",
-   "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5)",
-   "state": "running",
-   "commit": "e87a7c4d",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 877
+   "logAgeSec": 22
   },
   {
    "stage": "claimed",
@@ -52,6 +41,17 @@
    "job": "rail-junction-p2",
    "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
    "owner": "Kiro Local Mac (Sonnet) (freelancer)"
+  },
+  {
+   "job": "stop-rail-curve",
+   "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "e87a7c4d",
+   "committedAgo": "15 minutes ago",
+   "logAgeSec": 912
   },
   {
    "job": "cozy-cars",
@@ -127,7 +127,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "f6c5f17c",
-   "committedAgo": "9 minutes ago",
+   "committedAgo": "10 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "27 minutes ago",
+   "committedAgo": "28 minutes ago",
    "logAgeSec": null
   },
   {
