@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:39:07Z",
- "main": "9b49362f",
+ "updated": "2026-12-04T06:39:42Z",
+ "main": "f7c91a62",
  "kiroSessions": 1,
  "agents": [
   {
@@ -22,18 +22,18 @@
  "jobs": [
   {
    "job": "grows-dumb-gate",
-   "what": "Intent: none (balance verification). Decision: .agents/handoff/director-train-grows-2026-12-04.md.",
-   "stage": "reporting",
-   "progress": 0.7,
+   "what": "Balance check: casual bot (gun levels capped) and idle bot soak n=80 against the win-rate gates",
+   "stage": "testing / soak running",
+   "progress": 0.5,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4afbcb60",
    "committedAgo": "34 minutes ago",
-   "logAgeSec": 100
+   "logAgeSec": 14
   },
   {
    "job": "cozy-cars",
-   "what": "Intent (user, 2026-12-02; confirmed answers)",
+   "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -44,7 +44,7 @@
   },
   {
    "job": "gun-crew",
-   "what": "",
+   "what": "Every gun needs a crew member to fire; civilians are rescued during the run",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -55,7 +55,7 @@
   },
   {
    "job": "meta-progression",
-   "what": "Job: meta-progression (two steps; budget: design 40, build 250)",
+   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -66,7 +66,7 @@
   },
   {
    "job": "rail-junction",
-   "what": "Intent (user, 2026-12-02; answers confirmed)",
+   "what": "At each leg end the track splits; the player picks a branch by its reward and danger",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -77,7 +77,7 @@
   },
   {
    "job": "stop-chest",
-   "what": "Job: stop-chest (budget 200; START after stop-chest-art checkpoint OK and stop-lanes-r3 templates; checkpoint <= 30)",
+   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -88,7 +88,7 @@
   },
   {
    "job": "track-wavy",
-   "what": "Job: track-wavy (budget 120; after stop-lanes-r3; the user asked for it 2026-12-02)",
+   "what": "The rail visibly winds while travelling: curves and S-bends, train bends with it",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -99,7 +99,7 @@
   },
   {
    "job": "train-ram-r2",
-   "what": "",
+   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -110,7 +110,7 @@
   },
   {
    "job": "rules-diet",
-   "what": "CLAUDE.md and .kiro/steering/project-memory.md are loaded into EVERY session (cache read on every call), .agents/roles.md at...",
+   "what": "Shorten the always-loaded rule files without losing any rule",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -121,7 +121,7 @@
   },
   {
    "job": "stop-camera-9car",
-   "what": "Intent card",
+   "what": "Stop camera fits a 9-car train",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (local PC)",
@@ -132,18 +132,18 @@
   },
   {
    "job": "train-grows",
-   "what": "train-grows: the run starts with ONE car and the train grows",
+   "what": "The train grows from 1 to several cars over a run; bot win-rate gates",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "34144b4e",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "forma-tool",
-   "what": "forma-evaluation and forma-prop-trial showed Forma is a good cloud-friendly step for rigid hard-surface props (booleans, bevels)...",
+   "what": "Forma install and build tools plus a skill for hard-surface props",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -154,7 +154,7 @@
   },
   {
    "job": "visual-review-kiro",
-   "what": "the user wants to compare how well a Kiro agent judges in-game visuals. Kiro looks at real in-game screenshots and writes a...",
+   "what": "Kiro reviews 4 in-game screenshots; the Producer rates the review",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro Web session (user-run)",
@@ -165,7 +165,7 @@
   },
   {
    "job": "forma-prop-trial",
-   "what": "forma-prop-trial (user approved 2026-12-04; follows forma-evaluation, read its report first)",
+   "what": "Rebuild a barricade with Forma to test it against shipped props",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -176,7 +176,7 @@
   },
   {
    "job": "repo-diet",
-   "what": "the repo is ~4.1 GB of working tree, 3.1 GB of it in .agents/tasks/ (old review PNGs: characters_code 892 MB, assets-b 365,...",
+   "what": "Shrink the working tree by compressing old review images",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -187,7 +187,7 @@
   },
   {
    "job": "forma-evaluation",
-   "what": "Forma (github.com/ , \"forma\", Rust, GPL-3.0, headless polyhedral/B-rep modeling engine with CLI, WASM and MCP server, exports...",
+   "what": "Evaluate Forma as a cloud-friendly hard-surface modeling tool",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -198,7 +198,7 @@
   },
   {
    "job": "mcp-skills-on-demand",
-   "what": "not every session needs every MCP server or skill; each loaded tool schema and each listed skill description is paid on every...",
+   "what": "Load MCP servers and skills per role instead of always",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
@@ -209,7 +209,7 @@
   },
   {
    "job": "project-map-3tier",
-   "what": "docs/PROJECT_MAP.md is 131 KB / 648 lines (~33k tokens); reading it whole costs as much as a log dump, so agents skip it. Make it...",
+   "what": "Split the code map into small tiers so agents read less",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
