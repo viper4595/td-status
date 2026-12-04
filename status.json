@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:55:47Z",
- "main": "83c16d05",
+ "updated": "2026-12-04T06:56:21Z",
+ "main": "2a5cd4fc",
  "kiroSessions": 0,
  "agents": [
   {
@@ -23,17 +23,6 @@
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "grows-dumb-gate",
-   "what": "Balance check: casual bot (gun levels capped) and idle bot soak n=80 against the win-rate gates",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -109,6 +98,28 @@
    "logAgeSec": null
   },
   {
+   "job": "grows-dumb-level",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "5f4cfe95",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "grows-dumb-gate",
+   "what": "Balance check done: casual 15% (cap 6), idle 5%, smart n=20 75%; merged",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0003abf4",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "rules-diet",
    "what": "Shorten the always-loaded rule files without losing any rule",
    "stage": "done",
@@ -116,7 +127,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "88994544",
-   "committedAgo": "35 minutes ago",
+   "committedAgo": "36 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +138,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "68671673",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -238,28 +249,6 @@
    "state": "done",
    "commit": "2de85fbe",
    "committedAgo": "14 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "train-camera-pan",
-   "what": "train-camera-pan",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "9cf49d26",
-   "committedAgo": "20 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-rail-curve",
-   "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "ba6ec6f1",
-   "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
  ]
