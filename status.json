@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T11:06:10Z",
- "main": "4c61a9c2",
- "kiroSessions": 4,
+ "updated": "2026-12-04T11:06:44Z",
+ "main": "c7347a86",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "2 running"
   }
  ],
  "jobs": [
@@ -29,7 +29,7 @@
    "state": "running",
    "commit": "34955c44",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 770
+   "logAgeSec": 804
   },
   {
    "stage": "working",
@@ -94,8 +94,8 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3a8311b2",
-   "committedAgo": "4 seconds ago",
-   "logAgeSec": 1
+   "committedAgo": "38 seconds ago",
+   "logAgeSec": 26
   },
   {
    "job": "art-rooftop-props",
@@ -105,7 +105,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "f2b4946a",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
