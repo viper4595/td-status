@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:54:38Z",
+ "updated": "2026-12-04T09:55:14Z",
  "main": "28a8f2d9",
  "kiroSessions": 8,
  "agents": [
@@ -21,17 +21,6 @@
  ],
  "jobs": [
   {
-   "job": "art-corpse-pile",
-   "what": "Replace the cube-headed corpse piles beside the track with real rounded bodies",
-   "stage": "testing / soak running",
-   "progress": 0.5,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "1e0c2056",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 2
-  },
-  {
    "job": "art-rooftop-props",
    "what": "Replace the plain cylinders and boxes on rooftops with detailed barrels and crates",
    "stage": "testing / soak running",
@@ -39,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4894afdb",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 86
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 8
   },
   {
    "job": "meta-progression",
@@ -51,7 +40,7 @@
    "state": "running",
    "commit": "34955c44",
    "committedAgo": "19 minutes ago",
-   "logAgeSec": 515
+   "logAgeSec": 552
   },
   {
    "job": "track-wavy",
@@ -61,8 +50,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "e575c834",
-   "committedAgo": "12 minutes ago",
-   "logAgeSec": 454
+   "committedAgo": "13 minutes ago",
+   "logAgeSec": 492
   },
   {
    "job": "cozy-cars",
@@ -118,6 +107,17 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
+  },
+  {
+   "job": "art-corpse-pile",
+   "what": "Replace the cube-headed corpse piles beside the track with real rounded bodies",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "e9af6065",
+   "committedAgo": "13 seconds ago",
+   "logAgeSec": 11
   },
   {
    "job": "placeholder-trace",
@@ -215,7 +215,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3d9e0f4c",
-   "committedAgo": "4 hours ago",
+   "committedAgo": "5 hours ago",
    "logAgeSec": null
   },
   {
