@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:03:55Z",
+ "updated": "2026-12-04T12:04:30Z",
  "main": "3aec26a8",
  "kiroSessions": 2,
  "agents": [
@@ -28,19 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "a3300a71",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 60
-  },
-  {
-   "job": "rail-junction",
-   "what": "At each leg end the track splits; the player picks a branch by its reward and danger (checkpoint shot first)",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "Kiro worker (cloud, sonnet-5.5)",
-   "state": "running",
-   "commit": "d3ce176c",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 890
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 95
   },
   {
    "stage": "working",
@@ -52,6 +41,17 @@
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "owner": "Kiro Cloud session (freelancer)"
+  },
+  {
+   "job": "rail-junction",
+   "what": "At each leg end the track splits; the player picks a branch by its reward and danger (checkpoint shot first)",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "d3ce176c",
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 924
   },
   {
    "job": "cozy-cars",
@@ -94,7 +94,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "c7347a86",
-   "committedAgo": "57 minutes ago",
+   "committedAgo": "58 minutes ago",
    "logAgeSec": null
   },
   {
