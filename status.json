@@ -1,17 +1,36 @@
 {
- "updated": "2026-12-04T06:32:26Z",
- "main": "07aac4dd",
+ "updated": "2026-12-04T06:33:03Z",
+ "main": "657bc5ea",
  "kiroSessions": 1,
+ "agents": [
+  {
+   "who": "Producer (Claude, cloud)",
+   "role": "plans, starts jobs, reviews, merges",
+   "state": "active"
+  },
+  {
+   "who": "Director (Claude, cloud)",
+   "role": "design decisions; one topic per session",
+   "state": "idle (train-grows decision done)"
+  },
+  {
+   "who": "Kiro workers (cloud)",
+   "role": "do the jobs",
+   "state": "1 running"
+  }
+ ],
  "jobs": [
   {
    "job": "grows-dumb-gate",
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4afbcb60",
-   "committedAgo": "27 minutes ago",
-   "logAgeSec": 60
+   "committedAgo": "28 minutes ago",
+   "logAgeSec": 97
   },
   {
    "job": "cozy-cars",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -19,6 +38,7 @@
   },
   {
    "job": "gun-crew",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -26,6 +46,7 @@
   },
   {
    "job": "meta-progression",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -33,6 +54,7 @@
   },
   {
    "job": "rail-junction",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -40,6 +62,7 @@
   },
   {
    "job": "stop-chest",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -47,6 +70,7 @@
   },
   {
    "job": "track-wavy",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -54,6 +78,7 @@
   },
   {
    "job": "train-ram-r2",
+   "owner": "unassigned",
    "state": "queued",
    "commit": "",
    "committedAgo": "",
@@ -61,41 +86,47 @@
   },
   {
    "job": "rules-diet",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "88994544",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "stop-camera-9car",
+   "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "68671673",
-   "committedAgo": "43 minutes ago",
+   "committedAgo": "44 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "train-grows",
+   "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "34144b4e",
-   "committedAgo": "43 minutes ago",
+   "committedAgo": "44 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "forma-tool",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3d9e0f4c",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "visual-review-kiro",
+   "owner": "Kiro Web session (user-run)",
    "state": "done",
    "commit": "b9553467",
-   "committedAgo": "70 minutes ago",
+   "committedAgo": "71 minutes ago",
    "logAgeSec": null
   },
   {
    "job": "forma-prop-trial",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "2a70eff2",
    "committedAgo": "88 minutes ago",
@@ -103,6 +134,7 @@
   },
   {
    "job": "repo-diet",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "258cfb70",
    "committedAgo": "2 hours ago",
@@ -110,6 +142,7 @@
   },
   {
    "job": "forma-evaluation",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "e1d7e042",
    "committedAgo": "3 hours ago",
@@ -117,20 +150,23 @@
   },
   {
    "job": "mcp-skills-on-demand",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "abd4aca4",
-   "committedAgo": "3 hours ago",
+   "committedAgo": "4 hours ago",
    "logAgeSec": null
   },
   {
    "job": "project-map-3tier",
+   "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "7ae07d49",
-   "committedAgo": "3 hours ago",
+   "committedAgo": "4 hours ago",
    "logAgeSec": null
   },
   {
    "job": "gun-crew-port-plan",
+   "owner": "Kiro worker",
    "state": "done",
    "commit": "192c5967",
    "committedAgo": "14 hours ago",
@@ -138,6 +174,7 @@
   },
   {
    "job": "stop-chest-fix",
+   "owner": "Kiro worker",
    "state": "done",
    "commit": "2de85fbe",
    "committedAgo": "14 hours ago",
@@ -145,6 +182,7 @@
   },
   {
    "job": "train-camera-pan",
+   "owner": "Kiro worker",
    "state": "done",
    "commit": "9cf49d26",
    "committedAgo": "19 hours ago",
@@ -152,6 +190,7 @@
   },
   {
    "job": "stop-rail-curve",
+   "owner": "Kiro worker",
    "state": "done",
    "commit": "ba6ec6f1",
    "committedAgo": "21 hours ago",
