@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:18:07Z",
+ "updated": "2026-12-04T11:18:41Z",
  "main": "c7347a86",
  "kiroSessions": 2,
  "agents": [
@@ -21,6 +21,17 @@
  ],
  "jobs": [
   {
+   "job": "meta-progression",
+   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
+   "commit": "34955c44",
+   "committedAgo": "2 hours ago",
+   "logAgeSec": 18
+  },
+  {
    "stage": "working",
    "progress": 0.4,
    "state": "running",
@@ -30,17 +41,6 @@
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "owner": "Kiro Cloud session (freelancer)"
-  },
-  {
-   "job": "meta-progression",
-   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "idle",
-   "commit": "34955c44",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": 1488
   },
   {
    "job": "cozy-cars",
@@ -105,7 +105,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "f2b4946a",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -204,7 +204,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "34144b4e",
-   "committedAgo": "5 hours ago",
+   "committedAgo": "6 hours ago",
    "logAgeSec": null
   },
   {
