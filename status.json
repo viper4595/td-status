@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:51:52Z",
- "main": "f6af5312",
+ "updated": "2026-12-04T14:52:27Z",
+ "main": "1f1fcfa4",
  "kiroSessions": 0,
  "agents": [
   {
@@ -41,6 +41,17 @@
    "job": "rail-junction-p2",
    "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
    "owner": "Kiro Local Mac (Sonnet) (freelancer)"
+  },
+  {
+   "job": "stop-rail-curve",
+   "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "1410bd67",
+   "committedAgo": "0 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "bench-tools-fix",
@@ -94,7 +105,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "9 minutes ago",
+   "committedAgo": "10 minutes ago",
    "logAgeSec": null
   },
   {
