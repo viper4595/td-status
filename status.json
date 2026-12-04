@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T10:05:20Z",
- "main": "a9fa5f79",
- "kiroSessions": 6,
+ "updated": "2026-12-04T10:05:56Z",
+ "main": "f2b4946a",
+ "kiroSessions": 4,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,21 +16,10 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "6 running"
+   "state": "4 running"
   }
  ],
  "jobs": [
-  {
-   "job": "art-rooftop-props",
-   "what": "Replace the plain cylinders and boxes on rooftops with detailed barrels and crates",
-   "stage": "testing / soak running",
-   "progress": 0.5,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "4894afdb",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": 21
-  },
   {
    "job": "track-wavy",
    "what": "The rail visibly winds while travelling: curves and S-bends, train bends with it",
@@ -40,7 +29,7 @@
    "state": "running",
    "commit": "e575c834",
    "committedAgo": "23 minutes ago",
-   "logAgeSec": 194
+   "logAgeSec": 230
   },
   {
    "job": "meta-progression",
@@ -50,8 +39,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "idle",
    "commit": "34955c44",
-   "committedAgo": "29 minutes ago",
-   "logAgeSec": 1158
+   "committedAgo": "30 minutes ago",
+   "logAgeSec": 1195
   },
   {
    "job": "cozy-cars",
@@ -109,6 +98,17 @@
    "logAgeSec": null
   },
   {
+   "job": "art-rooftop-props",
+   "what": "Replace the plain cylinders and boxes on rooftops with detailed barrels and crates",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "a131d9fb",
+   "committedAgo": "25 seconds ago",
+   "logAgeSec": 11
+  },
+  {
    "job": "art-corpse-pile",
    "what": "Replace the cube-headed corpse piles beside the track with real rounded bodies",
    "stage": "done",
@@ -116,7 +116,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "61186b94",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Kiro Cloud Producer freelancer (cloud)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
