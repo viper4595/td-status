@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:55:21Z",
- "main": "c5eae246",
+ "updated": "2026-12-04T14:55:55Z",
+ "main": "3c903b52",
  "kiroSessions": 2,
  "agents": [
   {
@@ -28,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "dfd5e13d",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 70
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 105
   },
   {
    "job": "stop-rail-curve",
@@ -39,8 +39,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "running",
    "commit": "e87a7c4d",
-   "committedAgo": "20 seconds ago",
-   "logAgeSec": 10
+   "committedAgo": "54 seconds ago",
+   "logAgeSec": 44
   },
   {
    "stage": "testing",
@@ -65,8 +65,8 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)"
   },
   {
-   "job": "bench-tools-fix",
-   "what": "Fix the bench script errors on a 1-car start and add a junction flag so its frame cost can be measured",
+   "job": "cozy-cars",
+   "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -76,8 +76,8 @@
    "logAgeSec": null
   },
   {
-   "job": "cozy-cars",
-   "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
+   "job": "meta-starter-evidence",
+   "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -106,6 +106,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "bench-tools-fix",
+   "what": "Fix the bench script errors on a 1-car start and add a junction flag so its frame cost can be measured",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro Local Mac (freelancer)",
+   "state": "done",
+   "commit": "f803160e",
+   "committedAgo": "16 seconds ago",
    "logAgeSec": null
   },
   {
@@ -249,17 +260,6 @@
    "state": "done",
    "commit": "34144b4e",
    "committedAgo": "9 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "forma-tool",
-   "what": "Forma install and build tools plus a skill for hard-surface props",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "3d9e0f4c",
-   "committedAgo": "10 hours ago",
    "logAgeSec": null
   }
  ]
