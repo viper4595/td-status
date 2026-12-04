@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T15:37:39Z",
- "main": "a3dd4419",
+ "updated": "2026-12-04T15:38:13Z",
+ "main": "fdcd009f",
  "kiroSessions": 0,
  "agents": [
   {
@@ -29,18 +29,7 @@
    "state": "running",
    "commit": "5a5d82ae",
    "committedAgo": "5 minutes ago",
-   "logAgeSec": 312
-  },
-  {
-   "stage": "claimed",
-   "progress": 0.1,
-   "state": "running",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null,
-   "job": "rail-junction-p2",
-   "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
-   "owner": "Kiro Local Mac (Sonnet) (freelancer)"
+   "logAgeSec": 346
   },
   {
    "job": "stop-rail-curve",
@@ -51,7 +40,18 @@
    "state": "idle",
    "commit": "e87a7c4d",
    "committedAgo": "43 minutes ago",
-   "logAgeSec": 2548
+   "logAgeSec": 2582
+  },
+  {
+   "stage": "testing",
+   "progress": 0.7,
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null,
+   "job": "rail-junction-p2",
+   "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
+   "owner": "Kiro Local Mac (Sonnet) (freelancer)"
   },
   {
    "job": "cozy-cars",
@@ -128,7 +128,7 @@
    "state": "done",
    "commit": "3c618600",
    "committedAgo": "25 minutes ago",
-   "logAgeSec": 1466
+   "logAgeSec": 1501
   },
   {
    "job": "bench-tools-fix",
