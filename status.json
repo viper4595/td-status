@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:08:37Z",
- "main": "c9ae67b2",
+ "updated": "2026-12-04T14:09:11Z",
+ "main": "074c679c",
  "kiroSessions": 0,
  "agents": [
   {
@@ -30,6 +30,17 @@
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "owner": "Kiro Cloud session (freelancer)"
+  },
+  {
+   "stage": "claimed",
+   "progress": 0.1,
+   "state": "running",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null,
+   "job": "mac-gpu-baseline",
+   "what": "Measure fps/frame cost and shoot key screens on a real GPU (Mac) to check what software-GL shots hide",
+   "owner": "Kiro Local Mac (freelancer)"
   },
   {
    "job": "cozy-cars",
