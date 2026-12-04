@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:03:39Z",
+ "updated": "2026-12-04T07:04:14Z",
  "main": "2a5cd4fc",
  "kiroSessions": 0,
  "agents": [
@@ -20,6 +20,17 @@
   }
  ],
  "jobs": [
+  {
+   "job": "gun-crew-port",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "1fcb2a43",
+   "committedAgo": "7 hours ago",
+   "logAgeSec": null
+  },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
@@ -105,7 +116,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5f4cfe95",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +138,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "88994544",
-   "committedAgo": "43 minutes ago",
+   "committedAgo": "44 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +149,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "68671673",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
