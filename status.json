@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T08:25:21Z",
- "main": "e033569c",
- "kiroSessions": 1,
+ "updated": "2026-12-04T08:25:54Z",
+ "main": "49c530ca",
+ "kiroSessions": 0,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,24 +16,13 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "1 running"
+   "state": "0 running"
   }
  ],
  "jobs": [
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-crew",
-   "what": "Every gun needs a crew member to fire; civilians are rescued during the run",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -116,8 +105,8 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "949dd956",
-   "committedAgo": "6 seconds ago",
-   "logAgeSec": 4
+   "committedAgo": "39 seconds ago",
+   "logAgeSec": 25
   },
   {
    "job": "grows-dumb-level",
