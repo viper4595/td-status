@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T15:00:33Z",
- "main": "df79502f",
- "kiroSessions": 2,
+ "updated": "2026-12-04T15:01:08Z",
+ "main": "fb23a406",
+ "kiroSessions": 4,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "2 running"
+   "state": "4 running"
   }
  ],
  "jobs": [
@@ -28,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "dfd5e13d",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 0
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 3
   },
   {
    "job": "stop-rail-curve",
@@ -40,18 +40,7 @@
    "state": "running",
    "commit": "e87a7c4d",
    "committedAgo": "6 minutes ago",
-   "logAgeSec": 322
-  },
-  {
-   "stage": "testing",
-   "progress": 0.6,
-   "state": "running",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null,
-   "job": "crew-rebalance",
-   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
-   "owner": "Kiro Cloud session (freelancer)"
+   "logAgeSec": 357
   },
   {
    "stage": "claimed",
@@ -67,6 +56,17 @@
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "crew-rebalance",
+   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -126,8 +126,8 @@
    "progress": 1.0,
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
-   "commit": "f803160e",
-   "committedAgo": "5 minutes ago",
+   "commit": "f6c5f17c",
+   "committedAgo": "23 seconds ago",
    "logAgeSec": null
   },
   {
@@ -271,6 +271,17 @@
    "state": "done",
    "commit": "34144b4e",
    "committedAgo": "9 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "forma-tool",
+   "what": "Forma install and build tools plus a skill for hard-surface props",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "3d9e0f4c",
+   "committedAgo": "10 hours ago",
    "logAgeSec": null
   }
  ]
