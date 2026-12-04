@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:05:56Z",
+ "updated": "2026-12-04T10:06:30Z",
  "main": "f2b4946a",
  "kiroSessions": 4,
  "agents": [
@@ -28,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "e575c834",
-   "committedAgo": "23 minutes ago",
-   "logAgeSec": 230
+   "committedAgo": "24 minutes ago",
+   "logAgeSec": 264
   },
   {
    "job": "meta-progression",
@@ -40,7 +40,7 @@
    "state": "idle",
    "commit": "34955c44",
    "committedAgo": "30 minutes ago",
-   "logAgeSec": 1195
+   "logAgeSec": 1229
   },
   {
    "job": "cozy-cars",
@@ -104,9 +104,9 @@
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
    "state": "done",
-   "commit": "a131d9fb",
-   "committedAgo": "25 seconds ago",
-   "logAgeSec": 11
+   "commit": "f2b4946a",
+   "committedAgo": "37 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "art-corpse-pile",
@@ -127,7 +127,7 @@
    "owner": "Kiro Cloud Producer freelancer (cloud)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "25 minutes ago",
+   "committedAgo": "26 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Cloud Producer session (cloud)",
    "state": "done",
    "commit": "333fb806",
-   "committedAgo": "54 minutes ago",
+   "committedAgo": "55 minutes ago",
    "logAgeSec": null
   },
   {
@@ -248,17 +248,6 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "258cfb70",
-   "committedAgo": "6 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "forma-evaluation",
-   "what": "Evaluate Forma as a cloud-friendly hard-surface modeling tool",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "e1d7e042",
    "committedAgo": "6 hours ago",
    "logAgeSec": null
   }
