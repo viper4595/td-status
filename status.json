@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:43:22Z",
- "main": "c366fea2",
+ "updated": "2026-12-04T14:43:56Z",
+ "main": "ecdd2214",
  "kiroSessions": 0,
  "agents": [
   {
@@ -43,6 +43,17 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)"
   },
   {
+   "job": "bench-tools-fix",
+   "what": "Fix the bench script errors on a 1-car start and add a junction flag so its frame cost can be measured",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
    "stage": "queued",
@@ -83,7 +94,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "38 seconds ago",
+   "committedAgo": "72 seconds ago",
    "logAgeSec": null
   },
   {
