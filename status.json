@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:59:24Z",
- "main": "3c903b52",
+ "updated": "2026-12-04T14:59:58Z",
+ "main": "df79502f",
  "kiroSessions": 2,
  "agents": [
   {
@@ -28,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "dfd5e13d",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 5
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 19
   },
   {
    "job": "stop-rail-curve",
@@ -39,8 +39,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "running",
    "commit": "e87a7c4d",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 253
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 287
   },
   {
    "stage": "testing",
@@ -100,6 +100,17 @@
   {
    "job": "train-ram-r2",
    "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "travel-zombie-approach",
+   "what": "While travelling, zombies come from side streets and run diagonally into the train before clinging (not a parallel band); starts after the concept audit",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
