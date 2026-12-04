@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:13:35Z",
+ "updated": "2026-12-04T11:14:10Z",
  "main": "c7347a86",
  "kiroSessions": 2,
  "agents": [
@@ -40,7 +40,7 @@
    "state": "idle",
    "commit": "34955c44",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 1216
+   "logAgeSec": 1250
   },
   {
    "job": "cozy-cars",
@@ -93,9 +93,9 @@
    "progress": 1.0,
    "owner": "Kiro worker (cloud)",
    "state": "done",
-   "commit": "3a8311b2",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 438
+   "commit": "c7347a86",
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "art-rooftop-props",
@@ -116,7 +116,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "61186b94",
-   "committedAgo": "78 minutes ago",
+   "committedAgo": "79 minutes ago",
    "logAgeSec": null
   },
   {
@@ -238,17 +238,6 @@
    "state": "done",
    "commit": "2a70eff2",
    "committedAgo": "6 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "repo-diet",
-   "what": "Shrink the working tree by compressing old review images",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "258cfb70",
-   "committedAgo": "7 hours ago",
    "logAgeSec": null
   }
  ]
