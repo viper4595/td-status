@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:45:15Z",
- "main": "f9aec5c5",
+ "updated": "2026-12-04T06:45:48Z",
+ "main": "83c16d05",
  "kiroSessions": 1,
  "agents": [
   {
@@ -23,13 +23,13 @@
   {
    "job": "grows-dumb-gate",
    "what": "Balance check: casual bot (gun levels capped) and idle bot soak n=80 against the win-rate gates",
-   "stage": "testing / soak running",
-   "progress": 0.5,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4afbcb60",
    "committedAgo": "40 minutes ago",
-   "logAgeSec": 83
+   "logAgeSec": 1
   },
   {
    "job": "cozy-cars",
@@ -138,7 +138,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "34144b4e",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
