@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:17:51Z",
+ "updated": "2026-12-04T15:18:25Z",
  "main": "e1ca9554",
  "kiroSessions": 4,
  "agents": [
@@ -23,13 +23,13 @@
   {
    "job": "stop-approach-angles",
    "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "working",
-   "progress": 0.3,
+   "stage": "testing / soak running",
+   "progress": 0.5,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "163448f8",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 79
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 113
   },
   {
    "stage": "claimed",
@@ -51,7 +51,7 @@
    "state": "idle",
    "commit": "e87a7c4d",
    "committedAgo": "23 minutes ago",
-   "logAgeSec": 1360
+   "logAgeSec": 1394
   },
   {
    "job": "cozy-cars",
@@ -127,8 +127,8 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3c618600",
-   "committedAgo": "5 minutes ago",
-   "logAgeSec": 279
+   "committedAgo": "6 minutes ago",
+   "logAgeSec": 313
   },
   {
    "job": "bench-tools-fix",
@@ -137,8 +137,8 @@
    "progress": 1.0,
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
-   "commit": "f6c5f17c",
-   "committedAgo": "17 minutes ago",
+   "commit": "810ac993",
+   "committedAgo": "20 seconds ago",
    "logAgeSec": null
   },
   {
@@ -149,7 +149,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "35 minutes ago",
+   "committedAgo": "36 minutes ago",
    "logAgeSec": null
   },
   {
