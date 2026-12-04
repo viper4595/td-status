@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T15:32:21Z",
+ "updated": "2026-12-04T15:32:55Z",
  "main": "9f76d72f",
- "kiroSessions": 4,
+ "kiroSessions": 0,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,20 +16,20 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "0 running"
   }
  ],
  "jobs": [
   {
    "job": "stop-approach-angles",
    "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "testing / soak running",
-   "progress": 0.5,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "running",
    "commit": "8b0c22a1",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 0
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 29
   },
   {
    "stage": "claimed",
@@ -50,8 +50,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "idle",
    "commit": "e87a7c4d",
-   "committedAgo": "37 minutes ago",
-   "logAgeSec": 2230
+   "committedAgo": "38 minutes ago",
+   "logAgeSec": 2264
   },
   {
    "job": "cozy-cars",
@@ -128,7 +128,7 @@
    "state": "done",
    "commit": "3c618600",
    "committedAgo": "20 minutes ago",
-   "logAgeSec": 1149
+   "logAgeSec": 1183
   },
   {
    "job": "bench-tools-fix",
