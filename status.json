@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T15:13:15Z",
- "main": "fb23a406",
+ "updated": "2026-12-04T15:13:50Z",
+ "main": "e1ca9554",
  "kiroSessions": 2,
  "agents": [
   {
@@ -32,6 +32,17 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)"
   },
   {
+   "job": "stop-approach-angles",
+   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "e1ca9554",
+   "committedAgo": "6 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "stop-rail-curve",
    "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
    "stage": "reporting",
@@ -39,8 +50,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "idle",
    "commit": "e87a7c4d",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 1084
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 1119
   },
   {
    "job": "cozy-cars",
@@ -87,8 +98,8 @@
    "logAgeSec": null
   },
   {
-   "job": "train-ram-r2",
-   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
+   "job": "stop-street-corners",
+   "what": "Street corners, side roads and street dressing at stops like the concept (after stop-approach-angles)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -98,8 +109,8 @@
    "logAgeSec": null
   },
   {
-   "job": "travel-zombie-approach",
-   "what": "While travelling, zombies come from side streets and run diagonally into the train before clinging (not a parallel band); starts after the concept audit",
+   "job": "train-ram-r2",
+   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -116,8 +127,8 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3c618600",
-   "committedAgo": "25 seconds ago",
-   "logAgeSec": 3
+   "committedAgo": "59 seconds ago",
+   "logAgeSec": 37
   },
   {
    "job": "bench-tools-fix",
