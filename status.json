@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T11:22:06Z",
- "main": "c7347a86",
- "kiroSessions": 2,
+ "updated": "2026-12-04T11:22:41Z",
+ "main": "3aec26a8",
+ "kiroSessions": 4,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "2 running"
+   "state": "4 running"
   }
  ],
  "jobs": [
@@ -29,7 +29,18 @@
    "state": "running",
    "commit": "34955c44",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 161
+   "logAgeSec": 196
+  },
+  {
+   "job": "rail-junction",
+   "what": "At each leg end the track splits; the player picks a branch by its reward and danger (checkpoint shot first)",
+   "stage": "testing / soak running",
+   "progress": 0.5,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
+   "commit": "4031d9d9",
+   "committedAgo": "14 seconds ago",
+   "logAgeSec": 0
   },
   {
    "stage": "working",
@@ -45,17 +56,6 @@
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "rail-junction",
-   "what": "At each leg end the track splits; the player picks a branch by its reward and danger",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -105,7 +105,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "f2b4946a",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
