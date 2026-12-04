@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T06:50:13Z",
+ "updated": "2026-12-04T06:50:40Z",
  "main": "83c16d05",
- "kiroSessions": 1,
+ "kiroSessions": 0,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,24 +16,24 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "1 running"
+   "state": "0 running"
   }
  ],
  "jobs": [
   {
-   "job": "grows-dumb-gate",
-   "what": "Balance check: casual bot (gun levels capped) and idle bot soak n=80 against the win-rate gates",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "4afbcb60",
-   "committedAgo": "45 minutes ago",
-   "logAgeSec": 65
-  },
-  {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "grows-dumb-gate",
+   "what": "Balance check: casual bot (gun levels capped) and idle bot soak n=80 against the win-rate gates",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -138,7 +138,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "34144b4e",
-   "committedAgo": "61 minutes ago",
+   "committedAgo": "62 minutes ago",
    "logAgeSec": null
   },
   {
