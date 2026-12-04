@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:00:35Z",
+ "updated": "2026-12-04T10:01:10Z",
  "main": "a9fa5f79",
  "kiroSessions": 6,
  "agents": [
@@ -28,19 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4894afdb",
-   "committedAgo": "19 minutes ago",
-   "logAgeSec": 188
-  },
-  {
-   "job": "meta-progression",
-   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "34955c44",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": 873
+   "committedAgo": "20 minutes ago",
+   "logAgeSec": 223
   },
   {
    "job": "track-wavy",
@@ -50,8 +39,19 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "e575c834",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 812
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 848
+  },
+  {
+   "job": "meta-progression",
+   "what": "Depot between runs, meta currency, unlocks and a save, for long-term play",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "idle",
+   "commit": "34955c44",
+   "committedAgo": "25 minutes ago",
+   "logAgeSec": 909
   },
   {
    "job": "cozy-cars",
@@ -116,7 +116,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "61186b94",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
