@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:48:31Z",
- "main": "a1af5a76",
+ "updated": "2026-12-04T09:49:06Z",
+ "main": "4a01fa3c",
  "kiroSessions": 8,
  "agents": [
   {
@@ -28,8 +28,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "1e0c2056",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 13
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 50
   },
   {
    "job": "art-rooftop-props",
@@ -39,8 +39,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "4894afdb",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 36
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 72
   },
   {
    "job": "meta-progression",
@@ -50,8 +50,8 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "34955c44",
-   "committedAgo": "12 minutes ago",
-   "logAgeSec": 148
+   "committedAgo": "13 minutes ago",
+   "logAgeSec": 185
   },
   {
    "job": "track-wavy",
@@ -61,12 +61,23 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "e575c834",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 87
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 124
   },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "crew-rebalance",
+   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
