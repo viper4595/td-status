@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:08:15Z",
- "main": "f2b4946a",
+ "updated": "2026-12-04T10:08:54Z",
+ "main": "cb88967d",
  "kiroSessions": 4,
  "agents": [
   {
@@ -29,7 +29,18 @@
    "state": "running",
    "commit": "e575c834",
    "committedAgo": "26 minutes ago",
-   "logAgeSec": 369
+   "logAgeSec": 403
+  },
+  {
+   "commit": "d649ecae",
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": null,
+   "stage": "claimed",
+   "progress": 0.1,
+   "state": "running",
+   "job": "crew-rebalance",
+   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
+   "owner": "Kiro Cloud session (freelancer)"
   },
   {
    "job": "meta-progression",
@@ -39,34 +50,23 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "idle",
    "commit": "34955c44",
-   "committedAgo": "32 minutes ago",
-   "logAgeSec": 1333
+   "committedAgo": "33 minutes ago",
+   "logAgeSec": 1368
+  },
+  {
+   "commit": "5ed5e2fa",
+   "committedAgo": "27 hours ago",
+   "logAgeSec": null,
+   "stage": "blocked",
+   "progress": 0.5,
+   "state": "blocked",
+   "job": "rail-junction",
+   "what": "At each leg end the track splits; the player picks a branch by its reward and danger",
+   "owner": "remote worker"
   },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "crew-rebalance",
-   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "rail-junction",
-   "what": "At each leg end the track splits; the player picks a branch by its reward and danger",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -105,7 +105,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "f2b4946a",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
@@ -124,10 +124,10 @@
    "what": "Trace the plain cylinders and cube-headed corpses seen in shots to their source; fix bugs or brief new models",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro Cloud Producer freelancer (cloud)",
+   "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "27 minutes ago",
+   "committedAgo": "28 minutes ago",
    "logAgeSec": null
   },
   {
@@ -135,7 +135,7 @@
    "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro Cloud Producer session (cloud)",
+   "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "333fb806",
    "committedAgo": "57 minutes ago",
