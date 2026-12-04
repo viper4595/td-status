@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:01:43Z",
+ "updated": "2026-12-04T15:02:17Z",
  "main": "fb23a406",
  "kiroSessions": 4,
  "agents": [
@@ -23,13 +23,13 @@
   {
    "job": "concept-gap-audit",
    "what": "the user played the game (2026-12-04) and reports: (1) zombies still run PARALLEL to the train; (2) the street corners of the...",
-   "stage": "claimed",
-   "progress": 0.1,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "dfd5e13d",
-   "committedAgo": "8 minutes ago",
-   "logAgeSec": 14
+   "committedAgo": "9 minutes ago",
+   "logAgeSec": 5
   },
   {
    "job": "stop-rail-curve",
@@ -40,7 +40,7 @@
    "state": "running",
    "commit": "e87a7c4d",
    "committedAgo": "7 minutes ago",
-   "logAgeSec": 392
+   "logAgeSec": 426
   },
   {
    "stage": "claimed",
@@ -127,7 +127,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "f6c5f17c",
-   "committedAgo": "58 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
