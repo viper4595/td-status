@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T15:12:41Z",
+ "updated": "2026-12-04T15:13:15Z",
  "main": "fb23a406",
- "kiroSessions": 4,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,21 +16,10 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "2 running"
   }
  ],
  "jobs": [
-  {
-   "job": "concept-gap-audit",
-   "what": "the user played the game (2026-12-04) and reports: (1) zombies still run PARALLEL to the train; (2) the street corners of the...",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "dfd5e13d",
-   "committedAgo": "19 minutes ago",
-   "logAgeSec": 2
-  },
   {
    "stage": "claimed",
    "progress": 0.1,
@@ -51,7 +40,7 @@
    "state": "idle",
    "commit": "e87a7c4d",
    "committedAgo": "18 minutes ago",
-   "logAgeSec": 1050
+   "logAgeSec": 1084
   },
   {
    "job": "cozy-cars",
@@ -120,6 +109,17 @@
    "logAgeSec": null
   },
   {
+   "job": "concept-gap-audit",
+   "what": "the user played the game (2026-12-04) and reports: (1) zombies still run PARALLEL to the train; (2) the street corners of the...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "3c618600",
+   "committedAgo": "25 seconds ago",
+   "logAgeSec": 3
+  },
+  {
    "job": "bench-tools-fix",
    "what": "Fix the bench script errors on a 1-car start and add a junction flag so its frame cost can be measured",
    "stage": "done",
@@ -127,7 +127,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "f6c5f17c",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
