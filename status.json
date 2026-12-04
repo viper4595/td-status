@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T09:23:39Z",
+ "updated": "2026-12-04T09:24:12Z",
  "main": "aac1695d",
- "kiroSessions": 0,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "0 running"
+   "state": "2 running"
   }
  ],
  "jobs": [
@@ -25,11 +25,11 @@
    "what": "The rail visibly winds while travelling: curves and S-bends, train bends with it",
    "stage": "claimed",
    "progress": 0.1,
-   "owner": "Kiro worker (cloud, sonnet-5.5)",
-   "state": "idle",
+   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "state": "running",
    "commit": "5340f42a",
-   "committedAgo": "6 seconds ago",
-   "logAgeSec": null
+   "committedAgo": "39 seconds ago",
+   "logAgeSec": 11
   },
   {
    "job": "cozy-cars",
@@ -98,17 +98,6 @@
    "logAgeSec": null
   },
   {
-   "job": "gun-crew-port",
-   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "949dd956",
-   "committedAgo": "58 minutes ago",
-   "logAgeSec": 3489
-  },
-  {
    "job": "ui-polish-r1",
    "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
    "stage": "done",
@@ -117,6 +106,17 @@
    "state": "done",
    "commit": "333fb806",
    "committedAgo": "12 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "gun-crew-port",
+   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "49c530ca",
+   "committedAgo": "58 minutes ago",
    "logAgeSec": null
   },
   {
@@ -249,17 +249,6 @@
    "state": "done",
    "commit": "7ae07d49",
    "committedAgo": "6 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-crew-port-plan",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "192c5967",
-   "committedAgo": "16 hours ago",
    "logAgeSec": null
   }
  ]
