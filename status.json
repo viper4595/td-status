@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T13:31:28Z",
- "main": "ddb75b98",
+ "updated": "2026-12-04T13:32:03Z",
+ "main": "6d54f6c1",
  "kiroSessions": 2,
  "agents": [
   {
@@ -28,12 +28,12 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "fa229ea7",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 30
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 65
   },
   {
-   "stage": "working",
-   "progress": 0.4,
+   "stage": "testing",
+   "progress": 0.6,
    "state": "running",
    "commit": "",
    "committedAgo": "",
@@ -83,7 +83,7 @@
    "owner": "Kiro worker (cloud, resumed)",
    "state": "done",
    "commit": "ddb75b98",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
