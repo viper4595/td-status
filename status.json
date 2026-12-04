@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:40:52Z",
- "main": "e874dff5",
+ "updated": "2026-12-04T09:41:29Z",
+ "main": "1b790fd5",
  "kiroSessions": 4,
  "agents": [
   {
@@ -29,7 +29,7 @@
    "state": "running",
    "commit": "34955c44",
    "committedAgo": "5 minutes ago",
-   "logAgeSec": 224
+   "logAgeSec": 17
   },
   {
    "job": "track-wavy",
@@ -39,23 +39,34 @@
    "owner": "Kiro worker (cloud, sonnet-5.5) running",
    "state": "running",
    "commit": "5340f42a",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 531
+   "committedAgo": "18 minutes ago",
+   "logAgeSec": 568
+  },
+  {
+   "job": "art-corpse-pile",
+   "what": "the dead beside the track (def_build, def_wave, every stop and street shot) are 4-body piles made of boxes. The head is a 0.17 m...",
+   "stage": "claimed",
+   "progress": 0.1,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "1e0c2056",
+   "committedAgo": "11 seconds ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "art-rooftop-props",
+   "what": "at the play camera the rooftops of the shophouse kit carry plain flat-colour cylinders (red, blue) and plain boxes. They read as...",
+   "stage": "claimed",
+   "progress": 0.1,
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
+   "state": "idle",
+   "commit": "4894afdb",
+   "committedAgo": "0 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "placeholder-trace",
-   "what": "Trace the plain cylinders and cube-headed corpses seen in shots to their source; fix bugs or brief new models",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -98,6 +109,17 @@
    "logAgeSec": null
   },
   {
+   "job": "placeholder-trace",
+   "what": "Trace the plain cylinders and cube-headed corpses seen in shots to their source; fix bugs or brief new models",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro Cloud Producer freelancer (cloud)",
+   "state": "done",
+   "commit": "1b790fd5",
+   "committedAgo": "33 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "ui-polish-r1",
    "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
    "stage": "done",
@@ -105,7 +127,7 @@
    "owner": "Kiro Cloud Producer session (cloud)",
    "state": "done",
    "commit": "333fb806",
-   "committedAgo": "29 minutes ago",
+   "committedAgo": "30 minutes ago",
    "logAgeSec": null
   },
   {
@@ -116,7 +138,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "49c530ca",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
@@ -237,17 +259,6 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "abd4aca4",
-   "committedAgo": "7 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "project-map-3tier",
-   "what": "Split the code map into small tiers so agents read less",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "7ae07d49",
    "committedAgo": "7 hours ago",
    "logAgeSec": null
   }
