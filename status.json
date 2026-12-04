@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T14:54:46Z",
+ "updated": "2026-12-04T14:55:21Z",
  "main": "c5eae246",
- "kiroSessions": 4,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro workers (cloud)",
    "role": "do the jobs",
-   "state": "4 running"
+   "state": "2 running"
   }
  ],
  "jobs": [
@@ -29,18 +29,18 @@
    "state": "running",
    "commit": "dfd5e13d",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 36
+   "logAgeSec": 70
   },
   {
    "job": "stop-rail-curve",
    "what": "Job: stop-rail-curve (DESIGN ONLY, no code yet; budget: design 0 credits; build cap 220 after the manager's OK; START after...",
    "stage": "reporting",
    "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
+   "owner": "Kiro worker (cloud, sonnet-5.5)",
    "state": "running",
-   "commit": "1410bd67",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 8
+   "commit": "e87a7c4d",
+   "committedAgo": "20 seconds ago",
+   "logAgeSec": 10
   },
   {
    "stage": "testing",
@@ -116,7 +116,7 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "09517a99",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -193,7 +193,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "49c530ca",
-   "committedAgo": "6 hours ago",
+   "committedAgo": "7 hours ago",
    "logAgeSec": null
   },
   {
@@ -259,7 +259,7 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3d9e0f4c",
-   "committedAgo": "9 hours ago",
+   "committedAgo": "10 hours ago",
    "logAgeSec": null
   }
  ]
