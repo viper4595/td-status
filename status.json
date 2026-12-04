@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:06:41Z",
+ "updated": "2026-12-04T07:07:15Z",
  "main": "81a7909a",
  "kiroSessions": 1,
  "agents": [
@@ -20,17 +20,6 @@
   }
  ],
  "jobs": [
-  {
-   "job": "gun-crew-port",
-   "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Kiro worker (cloud, sonnet-5.5) running",
-   "state": "running",
-   "commit": "1fcb2a43",
-   "committedAgo": "7 hours ago",
-   "logAgeSec": 1
-  },
   {
    "job": "cozy-cars",
    "what": "Support cars with their own rooms (kitchen, hospital, bunks) that upgrade visibly",
@@ -109,6 +98,17 @@
    "logAgeSec": null
   },
   {
+   "job": "rules-diet",
+   "what": "Shorten the always-loaded rule files without losing any rule",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker (cloud)",
+   "state": "done",
+   "commit": "6e09722c",
+   "committedAgo": "17 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "grows-dumb-level",
    "what": "",
    "stage": "done",
@@ -116,7 +116,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5f4cfe95",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -131,17 +131,6 @@
    "logAgeSec": null
   },
   {
-   "job": "rules-diet",
-   "what": "Shorten the always-loaded rule files without losing any rule",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "88994544",
-   "committedAgo": "46 minutes ago",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-camera-9car",
    "what": "Stop camera fits a 9-car train",
    "stage": "done",
@@ -149,7 +138,7 @@
    "owner": "Kiro worker (local PC)",
    "state": "done",
    "commit": "68671673",
-   "committedAgo": "77 minutes ago",
+   "committedAgo": "78 minutes ago",
    "logAgeSec": null
   },
   {
@@ -260,6 +249,17 @@
    "state": "done",
    "commit": "2de85fbe",
    "committedAgo": "14 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "train-camera-pan",
+   "what": "train-camera-pan",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "9cf49d26",
+   "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
  ]
