@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:42:14Z",
- "main": "7da5af23",
+ "updated": "2026-12-04T14:42:48Z",
+ "main": "090e44a6",
  "kiroSessions": 0,
  "agents": [
   {
@@ -30,17 +30,6 @@
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
    "owner": "Kiro Cloud session (freelancer)"
-  },
-  {
-   "stage": "claimed",
-   "progress": 0.1,
-   "state": "running",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null,
-   "job": "mac-gpu-baseline",
-   "what": "Measure fps/frame cost and shoot key screens on a real GPU (Mac) to check what software-GL shots hide",
-   "owner": "Kiro Local Mac (freelancer)"
   },
   {
    "stage": "claimed",
@@ -84,6 +73,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "mac-gpu-baseline",
+   "what": "Measure fps/frame cost and shoot key screens on a real GPU (Mac) to check what software-GL shots hide",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro Local Mac (freelancer)",
+   "state": "done",
+   "commit": "09517a99",
+   "committedAgo": "4 seconds ago",
    "logAgeSec": null
   },
   {
@@ -226,17 +226,6 @@
    "owner": "Kiro worker (cloud)",
    "state": "done",
    "commit": "3d9e0f4c",
-   "committedAgo": "9 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "visual-review-kiro",
-   "what": "Kiro reviews 4 in-game screenshots; the Producer rates the review",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro Web session (user-run)",
-   "state": "done",
-   "commit": "b9553467",
    "committedAgo": "9 hours ago",
    "logAgeSec": null
   }
