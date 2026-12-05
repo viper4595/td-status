@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T12:44:46Z",
- "main": "60194293",
+ "updated": "2026-12-05T12:45:20Z",
+ "main": "ea317698",
  "kiroSessions": 2,
  "agents": [
   {
@@ -31,7 +31,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "342 min ago",
-   "logAgeSec": 20530
+   "logAgeSec": 20564
   },
   {
    "job": "stalker-counters",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "46 min ago",
-   "logAgeSec": 2775
+   "logAgeSec": 2809
   },
   {
    "job": "zombie-normal-rebuild",
@@ -66,7 +66,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 380
+   "logAgeSec": 414
   },
   {
    "job": "cozy-cars",
@@ -146,6 +146,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stalker-skin",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "stalker-tune",
    "what": "",
    "stage": "queued",
@@ -208,7 +219,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "60194293",
-   "committedAgo": "51 seconds ago",
+   "committedAgo": "85 seconds ago",
    "logAgeSec": null
   },
   {
@@ -230,7 +241,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f008e6ef",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
@@ -274,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "57 minutes ago",
+   "committedAgo": "58 minutes ago",
    "logAgeSec": null
   },
   {
