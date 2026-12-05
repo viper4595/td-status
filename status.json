@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T12:09:56Z",
- "main": "33804ba4",
+ "updated": "2026-12-05T12:10:29Z",
+ "main": "8236719b",
  "kiroSessions": 4,
  "agents": [
   {
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "307 min ago",
-   "logAgeSec": 18440
+   "logAgeSec": 18473
   },
   {
    "job": "stalker-art-r2",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 185
+   "logAgeSec": 218
   },
   {
    "job": "windows-build",
@@ -66,7 +66,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1155
+   "logAgeSec": 1188
   },
   {
    "job": "stalker-counters",
@@ -77,7 +77,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 685
+   "logAgeSec": 718
   },
   {
    "job": "knockout-fall",
@@ -88,7 +88,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 261
+   "logAgeSec": 294
   },
   {
    "job": "stop-approach-angles",
@@ -98,8 +98,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "172 min ago",
-   "logAgeSec": 10367
+   "committedAgo": "173 min ago",
+   "logAgeSec": 10400
   },
   {
    "job": "cozy-cars",
@@ -223,6 +223,17 @@
    "logAgeSec": null
   },
   {
+   "job": "zombie-normal-rebuild",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "character-polish",
    "what": "",
    "stage": "done",
@@ -263,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a9e40477",
-   "committedAgo": "27 minutes ago",
+   "committedAgo": "28 minutes ago",
    "logAgeSec": null
   },
   {
@@ -318,7 +329,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f543c9e6",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
