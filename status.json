@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T11:57:34Z",
+ "updated": "2026-12-05T11:58:08Z",
  "main": "4296d2a6",
- "kiroSessions": 3,
+ "kiroSessions": 4,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,13 +15,13 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "role": "working on stalker-counters (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on character-polish (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -31,7 +31,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on windows-build (CLAIMED)",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "294 min ago",
-   "logAgeSec": 17698
+   "committedAgo": "295 min ago",
+   "logAgeSec": 17732
   },
   {
    "job": "character-polish",
@@ -54,8 +54,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 959
+   "committedAgo": "16 min ago",
+   "logAgeSec": 993
   },
   {
    "job": "stalker-art-r2",
@@ -66,7 +66,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "13 min ago",
-   "logAgeSec": 790
+   "logAgeSec": 824
   },
   {
    "job": "windows-build",
@@ -76,8 +76,19 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 413
+   "committedAgo": "7 min ago",
+   "logAgeSec": 447
+  },
+  {
+   "job": "stalker-counters",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 4
   },
   {
    "job": "stop-approach-angles",
@@ -88,7 +99,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "160 min ago",
-   "logAgeSec": 9625
+   "logAgeSec": 9659
   },
   {
    "job": "cozy-cars",
@@ -168,17 +179,6 @@
    "logAgeSec": null
   },
   {
-   "job": "stalker-counters",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stalker-tune",
    "what": "",
    "stage": "queued",
@@ -230,7 +230,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
@@ -241,7 +241,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +263,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0e4dbab1",
-   "committedAgo": "26 minutes ago",
+   "committedAgo": "27 minutes ago",
    "logAgeSec": null
   },
   {
@@ -274,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "23498081",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -285,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d24933dd",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -296,7 +296,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0070c076",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
@@ -318,7 +318,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0eeae7c9",
-   "committedAgo": "82 minutes ago",
+   "committedAgo": "83 minutes ago",
    "logAgeSec": null
   },
   {
@@ -329,7 +329,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0bfba4ae",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
