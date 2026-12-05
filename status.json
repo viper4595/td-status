@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:55:42Z",
+ "updated": "2026-12-05T07:56:16Z",
  "main": "69758387",
- "kiroSessions": 0,
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,7 +15,7 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "idle",
+   "role": "working on relic-flash-stagger (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -39,7 +39,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "53 min ago",
-   "logAgeSec": 3186
+   "logAgeSec": 3220
+  },
+  {
+   "job": "relic-flash-stagger",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 16
   },
   {
    "job": "cozy-cars",
@@ -77,17 +88,6 @@
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "relic-flash-stagger",
-   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -148,7 +148,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "37 seconds ago",
+   "committedAgo": "71 seconds ago",
    "logAgeSec": null
   },
   {
@@ -159,7 +159,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b7309176",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -214,7 +214,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
