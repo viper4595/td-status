@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T10:09:30Z",
- "main": "dfda1fd2",
+ "updated": "2026-12-05T10:10:03Z",
+ "main": "823c8d25",
  "kiroSessions": 2,
  "agents": [
   {
@@ -21,7 +21,7 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on character-motion (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "186 min ago",
-   "logAgeSec": 11214
+   "committedAgo": "187 min ago",
+   "logAgeSec": 11247
   },
   {
    "job": "character-motion",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 113
+   "committedAgo": "2 min ago",
+   "logAgeSec": 146
   },
   {
    "job": "travel-diag-r2",
@@ -61,7 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "9 min ago",
-   "logAgeSec": 549
+   "logAgeSec": 582
   },
   {
    "job": "stop-approach-angles",
@@ -72,7 +72,18 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "52 min ago",
-   "logAgeSec": 3141
+   "logAgeSec": 3174
+  },
+  {
+   "job": "bot-profile-run",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "cling-run-attack",
@@ -99,6 +110,17 @@
   {
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "first-run-guide",
+   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -196,6 +218,17 @@
    "logAgeSec": null
   },
   {
+   "job": "windows-export-fix",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "travel-stall-hunt",
    "what": "",
    "stage": "done",
@@ -203,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "117853fe",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -225,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b49d0806",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "79297978",
-   "committedAgo": "88 minutes ago",
+   "committedAgo": "89 minutes ago",
    "logAgeSec": null
   },
   {
