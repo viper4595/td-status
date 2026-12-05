@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T08:09:43Z",
- "main": "d0b1dba1",
- "kiroSessions": 2,
+ "updated": "2026-12-05T08:10:17Z",
+ "main": "545d5f70",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -20,13 +20,13 @@
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on depot-props-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 10 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on meta-e2e (CLAIMED)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   }
  ],
  "jobs": [
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "67 min ago",
-   "logAgeSec": 4027
+   "logAgeSec": 4061
   },
   {
    "job": "meta-e2e",
@@ -49,19 +49,8 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 708
-  },
-  {
-   "job": "depot-props-r2",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 651
+   "committedAgo": "12 min ago",
+   "logAgeSec": 742
   },
   {
    "job": "cozy-cars",
@@ -163,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "depot-props-r2",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "545d5f70",
+   "committedAgo": "6 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "relic-flash-perf",
    "what": "",
    "stage": "done",
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b7309176",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +236,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
@@ -303,17 +303,6 @@
    "state": "done",
    "commit": "c7347a86",
    "committedAgo": "21 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "art-rooftop-props",
-   "what": "Replace the plain cylinders and boxes on rooftops with detailed barrels and crates",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "f2b4946a",
-   "committedAgo": "22 hours ago",
    "logAgeSec": null
   }
  ]
