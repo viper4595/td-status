@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T08:13:38Z",
+ "updated": "2026-12-05T08:14:12Z",
  "main": "545d5f70",
- "kiroSessions": 1,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,18 +15,18 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "role": "working on stop-approach-angles (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on meta-e2e (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   }
  ],
  "jobs": [
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "71 min ago",
-   "logAgeSec": 4262
+   "logAgeSec": 4296
   },
   {
    "job": "meta-e2e",
@@ -49,8 +49,19 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 943
+   "committedAgo": "16 min ago",
+   "logAgeSec": 977
+  },
+  {
+   "job": "stop-approach-angles",
+   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 20
   },
   {
    "job": "cozy-cars",
@@ -108,17 +119,6 @@
    "logAgeSec": null
   },
   {
-   "job": "stop-approach-angles",
-   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-chest",
    "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
    "stage": "queued",
@@ -159,7 +159,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b7309176",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +236,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
