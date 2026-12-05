@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:01:43Z",
- "main": "a216ce80",
- "kiroSessions": 3,
+ "updated": "2026-12-05T07:02:16Z",
+ "main": "474b8ca0",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,13 +15,13 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on relic-perf-pc (RECEIVED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on livery-tint (CLAIMED)",
-   "state": "ALIVE, last seen 20 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -31,28 +31,6 @@
  ],
  "jobs": [
   {
-   "job": "livery-tint",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1219
-  },
-  {
-   "job": "relic-perf-pc",
-   "what": "Intent",
-   "stage": "working",
-   "progress": 0.2,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 463
-  },
-  {
    "job": "main-gate",
    "what": "",
    "stage": "claimed",
@@ -61,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 363
+   "logAgeSec": 396
   },
   {
    "job": "cozy-cars",
@@ -97,8 +75,30 @@
    "logAgeSec": null
   },
   {
+   "job": "livery-tint",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "relic-flash-perf",
+   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -152,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "relic-perf-pc",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "03b5770f",
+   "committedAgo": "26 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "rail-junction-p2",
    "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
    "stage": "done",
@@ -159,7 +170,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -291,17 +302,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5f4cfe95",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "grows-dumb-gate",
-   "what": "Balance check done: casual 15% (cap 6), idle 5%, smart n=20 75%; merged",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "0003abf4",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
