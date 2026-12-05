@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:11:44Z",
- "main": "823c8d25",
- "kiroSessions": 3,
+ "updated": "2026-12-05T10:12:18Z",
+ "main": "62f72053",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -25,8 +25,8 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on mac-disk-cleanup (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "189 min ago",
-   "logAgeSec": 11348
+   "logAgeSec": 11382
   },
   {
    "job": "character-motion",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 247
+   "logAgeSec": 281
   },
   {
    "job": "travel-diag-r2",
@@ -61,18 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 683
-  },
-  {
-   "job": "mac-disk-cleanup",
-   "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
-   "stage": "working",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 95
+   "logAgeSec": 717
   },
   {
    "job": "stop-approach-angles",
@@ -82,8 +71,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "54 min ago",
-   "logAgeSec": 3275
+   "committedAgo": "55 min ago",
+   "logAgeSec": 3309
   },
   {
    "job": "bot-profile-run",
@@ -229,6 +218,17 @@
    "logAgeSec": null
   },
   {
+   "job": "mac-disk-cleanup",
+   "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "62f72053",
+   "committedAgo": "16 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "travel-stall-hunt",
    "what": "",
    "stage": "done",
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "117853fe",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -369,17 +369,6 @@
    "state": "done",
    "commit": "91579923",
    "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "board-audit",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "75996b82",
-   "committedAgo": "5 hours ago",
    "logAgeSec": null
   }
  ]
