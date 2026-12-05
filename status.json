@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:42:35Z",
+ "updated": "2026-12-05T16:43:09Z",
  "main": "1214e27e",
  "kiroSessions": 1,
  "agents": [
@@ -16,11 +16,11 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
-   "role": "idle",
+   "role": "working on handoff (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -30,8 +30,8 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 27 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,19 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "579 min ago",
-   "logAgeSec": 34799
+   "committedAgo": "580 min ago",
+   "logAgeSec": 34833
+  },
+  {
+   "job": "handoff",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Model Art Blender Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 3
   },
   {
    "job": "cozy-cars",
