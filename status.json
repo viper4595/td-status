@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:15:39Z",
+ "updated": "2026-12-05T10:16:13Z",
  "main": "3e635757",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -25,7 +25,7 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "idle",
+   "role": "working on first-run-guide (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "193 min ago",
-   "logAgeSec": 11583
+   "logAgeSec": 11617
   },
   {
    "job": "character-motion",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 482
+   "logAgeSec": 516
   },
   {
    "job": "travel-diag-r2",
@@ -61,7 +61,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "15 min ago",
-   "logAgeSec": 918
+   "logAgeSec": 952
+  },
+  {
+   "job": "first-run-guide",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Kiro Local UI Systems Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 24
   },
   {
    "job": "stop-approach-angles",
@@ -71,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "58 min ago",
-   "logAgeSec": 3510
+   "committedAgo": "59 min ago",
+   "logAgeSec": 3544
   },
   {
    "job": "bot-profile-run",
@@ -110,17 +121,6 @@
   {
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "first-run-guide",
-   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -214,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e635757",
-   "committedAgo": "7 seconds ago",
+   "committedAgo": "41 seconds ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "117853fe",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -258,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b49d0806",
-   "committedAgo": "70 minutes ago",
+   "committedAgo": "71 minutes ago",
    "logAgeSec": null
   },
   {
