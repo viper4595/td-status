@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T07:57:57Z",
- "main": "7540feb9",
+ "updated": "2026-12-05T07:58:31Z",
+ "main": "95ff8edc",
  "kiroSessions": 2,
  "agents": [
   {
@@ -21,7 +21,7 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "55 min ago",
-   "logAgeSec": 3321
+   "logAgeSec": 3355
   },
   {
    "job": "relic-flash-stagger",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 83
+   "logAgeSec": 117
   },
   {
    "job": "meta-e2e",
@@ -61,7 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 2
+   "logAgeSec": 36
   },
   {
    "job": "cozy-cars",
@@ -77,6 +77,17 @@
   {
    "job": "crew-rebalance",
    "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "depot-props-r2",
+   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -181,7 +192,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "7b6c8737",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -192,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fe13c793",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
@@ -214,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
@@ -225,7 +236,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
