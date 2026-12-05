@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T09:05:08Z",
- "main": "f33979f2",
- "kiroSessions": 2,
+ "updated": "2026-12-05T09:05:41Z",
+ "main": "b49d0806",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stop-approach-angles (RECEIVED)",
-   "state": "SILENT 43 min, last seen 43 min ago"
+   "state": "SILENT 44 min, last seen 44 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -25,8 +25,8 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on ram-floating-zombies (CLAIMED)",
-   "state": "ALIVE, last seen 22 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "122 min ago",
-   "logAgeSec": 7352
+   "committedAgo": "123 min ago",
+   "logAgeSec": 7385
   },
   {
    "job": "stop-approach-angles",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "43 min ago",
-   "logAgeSec": 2634
+   "committedAgo": "44 min ago",
+   "logAgeSec": 2667
   },
   {
    "job": "zombie-motion",
@@ -61,18 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "27 min ago",
-   "logAgeSec": 1644
-  },
-  {
-   "job": "ram-floating-zombies",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1352
+   "logAgeSec": 1677
   },
   {
    "job": "cozy-cars",
@@ -163,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "ram-floating-zombies",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "b49d0806",
+   "committedAgo": "29 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "ui-panel-opacity",
    "what": "",
    "stage": "done",
@@ -192,7 +192,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "70 minutes ago",
+   "committedAgo": "71 minutes ago",
    "logAgeSec": null
   },
   {
@@ -302,17 +302,6 @@
    "owner": "Kiro Local Mac (freelancer)",
    "state": "done",
    "commit": "f803160e",
-   "committedAgo": "18 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "mac-gpu-baseline",
-   "what": "Measure fps/frame cost and shoot key screens on a real GPU (Mac) to check what software-GL shots hide",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro Local Mac (freelancer)",
-   "state": "done",
-   "commit": "09517a99",
    "committedAgo": "18 hours ago",
    "logAgeSec": null
   }
