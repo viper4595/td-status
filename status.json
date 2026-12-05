@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T09:39:18Z",
- "main": "696422b5",
+ "updated": "2026-12-05T09:39:51Z",
+ "main": "ed16b65d",
  "kiroSessions": 1,
  "agents": [
   {
@@ -16,12 +16,12 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-stall-hunt (CLAIMED)",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on zombie-motion (RECEIVED)",
-   "state": "SILENT 61 min, last seen 61 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -38,19 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "156 min ago",
-   "logAgeSec": 9402
-  },
-  {
-   "job": "zombie-motion",
-   "what": "",
-   "stage": "working",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "61 min ago",
-   "logAgeSec": 3694
+   "committedAgo": "157 min ago",
+   "logAgeSec": 9435
   },
   {
    "job": "travel-stall-hunt",
@@ -60,8 +49,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1258
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1291
   },
   {
    "job": "stop-approach-angles",
@@ -72,7 +61,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1329
+   "logAgeSec": 1362
   },
   {
    "job": "cozy-cars",
@@ -163,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "zombie-motion",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "befdc3e5",
+   "committedAgo": "51 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "ram-floating-zombies",
    "what": "",
    "stage": "done",
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b49d0806",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "89 minutes ago",
+   "committedAgo": "2 hours ago",
    "logAgeSec": null
   },
   {
@@ -292,17 +292,6 @@
    "state": "done",
    "commit": "75996b82",
    "committedAgo": "4 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "concept-gap-audit",
-   "what": "the user played the game (2026-12-04) and reports: (1) zombies still run PARALLEL to the train; (2) the street corners of the...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "627af2a4",
-   "committedAgo": "18 hours ago",
    "logAgeSec": null
   }
  ]
