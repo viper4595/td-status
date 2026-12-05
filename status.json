@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:12:51Z",
+ "updated": "2026-12-05T10:13:25Z",
  "main": "62f72053",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,7 +16,7 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -25,7 +25,7 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "idle",
+   "role": "working on windows-export-fix (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "190 min ago",
-   "logAgeSec": 11415
+   "logAgeSec": 11449
   },
   {
    "job": "character-motion",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 314
+   "logAgeSec": 348
   },
   {
    "job": "travel-diag-r2",
@@ -60,8 +60,19 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 750
+   "committedAgo": "13 min ago",
+   "logAgeSec": 784
+  },
+  {
+   "job": "windows-export-fix",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Kiro Local UI Systems Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 7
   },
   {
    "job": "stop-approach-angles",
@@ -71,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "55 min ago",
-   "logAgeSec": 3342
+   "committedAgo": "56 min ago",
+   "logAgeSec": 3376
   },
   {
    "job": "bot-profile-run",
@@ -207,17 +218,6 @@
    "logAgeSec": null
   },
   {
-   "job": "windows-export-fix",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "mac-disk-cleanup",
    "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
    "stage": "done",
@@ -225,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "62f72053",
-   "committedAgo": "49 seconds ago",
+   "committedAgo": "83 seconds ago",
    "logAgeSec": null
   },
   {
