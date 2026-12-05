@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T12:33:32Z",
+ "updated": "2026-12-05T12:34:06Z",
  "main": "e5708a3b",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -21,11 +21,11 @@
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on knockout-fall-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "idle",
+   "role": "working on zombie-normal-rebuild (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -43,8 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "330 min ago",
-   "logAgeSec": 19856
+   "committedAgo": "331 min ago",
+   "logAgeSec": 19890
   },
   {
    "job": "stalker-counters",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "35 min ago",
-   "logAgeSec": 2101
+   "logAgeSec": 2135
   },
   {
    "job": "knockout-fall-r2",
@@ -65,8 +65,19 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 156
+   "committedAgo": "3 min ago",
+   "logAgeSec": 190
+  },
+  {
+   "job": "zombie-normal-rebuild",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Model Art Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 26
   },
   {
    "job": "cozy-cars",
@@ -201,17 +212,6 @@
    "logAgeSec": null
   },
   {
-   "job": "zombie-normal-rebuild",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stalker-art-r2",
    "what": "",
    "stage": "done",
@@ -219,7 +219,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e5708a3b",
-   "committedAgo": "35 seconds ago",
+   "committedAgo": "69 seconds ago",
    "logAgeSec": null
   },
   {
@@ -230,7 +230,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f008e6ef",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -241,7 +241,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ba3bb2a9",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -252,7 +252,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1def8b33",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +263,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -274,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "46 minutes ago",
+   "committedAgo": "47 minutes ago",
    "logAgeSec": null
   },
   {
@@ -296,7 +296,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0e4dbab1",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
@@ -307,7 +307,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "23498081",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -318,7 +318,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d24933dd",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
