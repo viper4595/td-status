@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:35:16Z",
- "main": "0bfba4ae",
- "kiroSessions": 2,
+ "updated": "2026-12-05T10:35:49Z",
+ "main": "0eeae7c9",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,13 +15,13 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 33 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on cling-run-attack (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -38,19 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "212 min ago",
-   "logAgeSec": 12760
-  },
-  {
-   "job": "travel-diag-r2",
-   "what": "",
-   "stage": "working",
-   "progress": 0.2,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "34 min ago",
-   "logAgeSec": 2095
+   "committedAgo": "213 min ago",
+   "logAgeSec": 12793
   },
   {
    "job": "cling-run-attack",
@@ -60,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 89
+   "committedAgo": "2 min ago",
+   "logAgeSec": 122
   },
   {
    "job": "stop-approach-angles",
@@ -72,7 +61,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "78 min ago",
-   "logAgeSec": 4687
+   "logAgeSec": 4720
   },
   {
    "job": "bot-profile-run",
@@ -240,6 +229,17 @@
    "logAgeSec": null
   },
   {
+   "job": "travel-diag-r2",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0eeae7c9",
+   "committedAgo": "16 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "character-motion",
    "what": "",
    "stage": "done",
@@ -280,7 +280,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "62f72053",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -302,7 +302,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "befdc3e5",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
@@ -379,17 +379,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "7b6c8737",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "main-gate",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "fe13c793",
    "committedAgo": "3 hours ago",
    "logAgeSec": null
   }
