@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:26:28Z",
- "main": "ccf5bb40",
+ "updated": "2026-12-05T14:27:02Z",
+ "main": "23393f59",
  "kiroSessions": 0,
  "agents": [
   {
@@ -15,8 +15,8 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on stalker-tune (CHECKPOINT)",
-   "state": "SILENT 48 min, last seen 48 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
@@ -43,19 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "443 min ago",
-   "logAgeSec": 26632
-  },
-  {
-   "job": "stalker-tune",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "48 min ago",
-   "logAgeSec": 2912
+   "committedAgo": "444 min ago",
+   "logAgeSec": 26666
   },
   {
    "job": "cozy-cars",
@@ -179,6 +168,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stalker-tune",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "23393f59",
+   "committedAgo": "31 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "zombie-normal-rebuild-r2",
    "what": "",
    "stage": "done",
@@ -208,7 +208,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d3bb02d3",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
@@ -318,17 +318,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a9e40477",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "night-mode",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "0e4dbab1",
    "committedAgo": "3 hours ago",
    "logAgeSec": null
   }
