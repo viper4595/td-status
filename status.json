@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:02:16Z",
- "main": "474b8ca0",
- "kiroSessions": 1,
+ "updated": "2026-12-05T07:02:50Z",
+ "main": "727ec9b5",
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,18 +15,18 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "idle",
+   "role": "working on relic-flash-perf (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "idle",
+   "role": "working on latest-shot (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on main-gate (CLAIMED)",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,41 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 396
+   "committedAgo": "7 min ago",
+   "logAgeSec": 430
+  },
+  {
+   "job": "model-art-health",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 14
+  },
+  {
+   "job": "relic-flash-perf",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 7
+  },
+  {
+   "job": "latest-shot",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Model Art Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 5
   },
   {
    "job": "cozy-cars",
@@ -64,28 +97,6 @@
    "logAgeSec": null
   },
   {
-   "job": "latest-shot",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "livery-tint",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
    "stage": "queued",
@@ -97,7 +108,7 @@
    "logAgeSec": null
   },
   {
-   "job": "relic-flash-perf",
+   "job": "paint-shed",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -152,6 +163,17 @@
    "logAgeSec": null
   },
   {
+   "job": "livery-tint",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "2c43bec6",
+   "committedAgo": "50 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "relic-perf-pc",
    "what": "Intent",
    "stage": "done",
@@ -159,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "26 seconds ago",
+   "committedAgo": "60 seconds ago",
    "logAgeSec": null
   },
   {
@@ -292,17 +314,6 @@
    "state": "done",
    "commit": "49c530ca",
    "committedAgo": "23 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "grows-dumb-level",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "5f4cfe95",
-   "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
  ]
