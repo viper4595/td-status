@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:25:11Z",
- "main": "b82e0e22",
- "kiroSessions": 3,
+ "updated": "2026-12-05T10:25:44Z",
+ "main": "3e0a1aae",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,17 +16,17 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 23 min ago"
+   "state": "ALIVE, last seen 24 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on character-motion (CHECKPOINT)",
-   "state": "ALIVE, last seen 17 min ago"
+   "state": "ALIVE, last seen 18 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on first-run-guide (CLAIMED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "202 min ago",
-   "logAgeSec": 12155
+   "committedAgo": "203 min ago",
+   "logAgeSec": 12188
   },
   {
    "job": "character-motion",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1054
+   "committedAgo": "18 min ago",
+   "logAgeSec": 1087
   },
   {
    "job": "travel-diag-r2",
@@ -60,19 +60,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1490
-  },
-  {
-   "job": "first-run-guide",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 562
+   "committedAgo": "25 min ago",
+   "logAgeSec": 1523
   },
   {
    "job": "stop-approach-angles",
@@ -83,7 +72,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "68 min ago",
-   "logAgeSec": 4082
+   "logAgeSec": 4115
   },
   {
    "job": "bot-profile-run",
@@ -262,6 +251,17 @@
    "logAgeSec": null
   },
   {
+   "job": "first-run-guide",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "3e0a1aae",
+   "committedAgo": "24 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "windows-export-fix",
    "what": "",
    "stage": "done",
@@ -280,7 +280,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "62f72053",
-   "committedAgo": "13 minutes ago",
+   "committedAgo": "14 minutes ago",
    "logAgeSec": null
   },
   {
@@ -302,7 +302,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "befdc3e5",
-   "committedAgo": "46 minutes ago",
+   "committedAgo": "47 minutes ago",
    "logAgeSec": null
   },
   {
@@ -313,7 +313,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b49d0806",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
@@ -401,17 +401,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "relic-perf-pc",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "03b5770f",
    "committedAgo": "3 hours ago",
    "logAgeSec": null
   }
