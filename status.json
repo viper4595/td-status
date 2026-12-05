@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:18:03Z",
+ "updated": "2026-12-05T09:18:36Z",
  "main": "696422b5",
  "kiroSessions": 1,
  "agents": [
@@ -15,7 +15,7 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on stop-approach-angles (BLOCKED)",
+   "role": "working on travel-stall-hunt (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "135 min ago",
-   "logAgeSec": 8127
+   "committedAgo": "136 min ago",
+   "logAgeSec": 8160
   },
   {
    "job": "zombie-motion",
@@ -50,7 +50,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "40 min ago",
-   "logAgeSec": 2419
+   "logAgeSec": 2452
+  },
+  {
+   "job": "travel-stall-hunt",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 16
   },
   {
    "job": "stop-approach-angles",
@@ -60,8 +71,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 54
+   "committedAgo": "1 min ago",
+   "logAgeSec": 87
   },
   {
    "job": "cozy-cars",
@@ -152,17 +163,6 @@
    "logAgeSec": null
   },
   {
-   "job": "travel-stall-hunt",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "ram-floating-zombies",
    "what": "",
    "stage": "done",
@@ -214,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "83 minutes ago",
+   "committedAgo": "84 minutes ago",
    "logAgeSec": null
   },
   {
