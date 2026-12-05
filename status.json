@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:20:22Z",
+ "updated": "2026-12-05T08:20:56Z",
  "main": "545d5f70",
  "kiroSessions": 2,
  "agents": [
@@ -15,8 +15,8 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on stop-approach-angles (CLAIMED)",
-   "state": "ALIVE, last seen 5 min ago"
+   "role": "working on stop-approach-angles (CHECKPOINT)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -26,7 +26,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on meta-e2e (CLAIMED)",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "77 min ago",
-   "logAgeSec": 4666
+   "committedAgo": "78 min ago",
+   "logAgeSec": 4700
   },
   {
    "job": "meta-e2e",
@@ -49,19 +49,19 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1347
+   "committedAgo": "23 min ago",
+   "logAgeSec": 1381
   },
   {
    "job": "stop-approach-angles",
    "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "working",
+   "progress": 0.5,
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 357
+   "committedAgo": "0 min ago",
+   "logAgeSec": 6
   },
   {
    "job": "cozy-cars",
@@ -159,7 +159,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "25 minutes ago",
+   "committedAgo": "26 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fe13c793",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -214,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "78 minutes ago",
+   "committedAgo": "79 minutes ago",
    "logAgeSec": null
   },
   {
