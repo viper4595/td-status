@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T14:14:03Z",
- "main": "3fedc88d",
- "kiroSessions": 3,
+ "updated": "2026-12-05T14:14:37Z",
+ "main": "ccf5bb40",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -21,17 +21,17 @@
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on zombie-normal-rebuild-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 6 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "431 min ago",
-   "logAgeSec": 25887
+   "committedAgo": "432 min ago",
+   "logAgeSec": 25921
   },
   {
    "job": "stalker-tune",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "36 min ago",
-   "logAgeSec": 2167
+   "logAgeSec": 2201
   },
   {
    "job": "cozy-cars",
@@ -185,8 +185,8 @@
    "progress": 1.0,
    "owner": "Kiro worker",
    "state": "done",
-   "commit": "3fedc88d",
-   "committedAgo": "7 minutes ago",
+   "commit": "ccf5bb40",
+   "committedAgo": "55 seconds ago",
    "logAgeSec": null
   },
   {
@@ -197,7 +197,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f29bac98",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
@@ -219,7 +219,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d0b2de96",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -230,7 +230,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "714ac64d",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
