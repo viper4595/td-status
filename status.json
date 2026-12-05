@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:38:02Z",
+ "updated": "2026-12-05T12:38:35Z",
  "main": "e5708a3b",
  "kiroSessions": 3,
  "agents": [
@@ -16,7 +16,7 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stalker-counters (CLAIMED)",
-   "state": "SILENT 39 min, last seen 39 min ago"
+   "state": "SILENT 40 min, last seen 40 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
@@ -25,13 +25,13 @@
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on zombie-normal-rebuild (RECEIVED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "role": "working on zombie-normal-rebuild (CHECKPOINT)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   }
  ],
  "jobs": [
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "335 min ago",
-   "logAgeSec": 20126
+   "logAgeSec": 20159
   },
   {
    "job": "stalker-counters",
@@ -54,8 +54,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "39 min ago",
-   "logAgeSec": 2371
+   "committedAgo": "40 min ago",
+   "logAgeSec": 2404
   },
   {
    "job": "knockout-fall-r2",
@@ -66,18 +66,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 426
+   "logAgeSec": 459
   },
   {
    "job": "zombie-normal-rebuild",
    "what": "",
    "stage": "working",
-   "progress": 0.2,
+   "progress": 0.5,
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 130
+   "committedAgo": "0 min ago",
+   "logAgeSec": 9
   },
   {
    "job": "cozy-cars",
@@ -219,7 +219,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e5708a3b",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
@@ -285,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a9e40477",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
