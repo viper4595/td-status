@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T08:29:18Z",
- "main": "5614f03c",
- "kiroSessions": 3,
+ "updated": "2026-12-05T08:29:52Z",
+ "main": "1d450748",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -25,8 +25,8 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on meta-e2e (CLAIMED)",
-   "state": "ALIVE, last seen 31 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -38,19 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "86 min ago",
-   "logAgeSec": 5202
-  },
-  {
-   "job": "meta-e2e",
-   "what": "meta-progression 2A, 2B, paint-shed, 2C and depot-props were built and merged one by one; nobody has played the whole loop on...",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "31 min ago",
-   "logAgeSec": 1883
+   "committedAgo": "87 min ago",
+   "logAgeSec": 5236
   },
   {
    "job": "stop-approach-angles",
@@ -61,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 484
+   "logAgeSec": 518
   },
   {
    "job": "zombie-motion",
@@ -72,7 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 193
+   "logAgeSec": 227
   },
   {
    "job": "cozy-cars",
@@ -163,6 +152,28 @@
    "logAgeSec": null
   },
   {
+   "job": "ui-panel-opacity",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "meta-e2e",
+   "what": "meta-progression 2A, 2B, paint-shed, 2C and depot-props were built and merged one by one; nobody has played the whole loop on...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0f1a1b36",
+   "committedAgo": "25 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "depot-props-r2",
    "what": "",
    "stage": "done",
@@ -170,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
@@ -181,7 +192,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "7b6c8737",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
@@ -214,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fe13c793",
-   "committedAgo": "81 minutes ago",
+   "committedAgo": "82 minutes ago",
    "logAgeSec": null
   },
   {
@@ -225,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
@@ -303,17 +314,6 @@
    "state": "done",
    "commit": "ddb75b98",
    "committedAgo": "20 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "track-wavy",
-   "what": "The rail visibly winds while travelling: curves and S-bends, train bends with it",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "c7347a86",
-   "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
  ]
