@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:10:03Z",
+ "updated": "2026-12-05T10:10:37Z",
  "main": "823c8d25",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,16 +16,16 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on character-motion (CHECKPOINT)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "idle",
+   "role": "working on mac-disk-cleanup (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "187 min ago",
-   "logAgeSec": 11247
+   "committedAgo": "188 min ago",
+   "logAgeSec": 11281
   },
   {
    "job": "character-motion",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 146
+   "committedAgo": "3 min ago",
+   "logAgeSec": 180
   },
   {
    "job": "travel-diag-r2",
@@ -60,8 +60,19 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 582
+   "committedAgo": "10 min ago",
+   "logAgeSec": 616
+  },
+  {
+   "job": "mac-disk-cleanup",
+   "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local UI Systems Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 28
   },
   {
    "job": "stop-approach-angles",
@@ -71,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "52 min ago",
-   "logAgeSec": 3174
+   "committedAgo": "53 min ago",
+   "logAgeSec": 3208
   },
   {
    "job": "bot-profile-run",
@@ -143,17 +154,6 @@
   {
    "job": "m0-readiness",
    "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "mac-disk-cleanup",
-   "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -247,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "befdc3e5",
-   "committedAgo": "31 minutes ago",
+   "committedAgo": "32 minutes ago",
    "logAgeSec": null
   },
   {
