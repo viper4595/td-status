@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T10:17:54Z",
- "main": "3e635757",
+ "updated": "2026-12-05T10:18:27Z",
+ "main": "65ffeead",
  "kiroSessions": 3,
  "agents": [
   {
@@ -16,7 +16,7 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "195 min ago",
-   "logAgeSec": 11718
+   "logAgeSec": 11751
   },
   {
    "job": "character-motion",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "10 min ago",
-   "logAgeSec": 617
+   "logAgeSec": 650
   },
   {
    "job": "travel-diag-r2",
@@ -60,8 +60,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1053
+   "committedAgo": "18 min ago",
+   "logAgeSec": 1086
   },
   {
    "job": "first-run-guide",
@@ -72,7 +72,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 125
+   "logAgeSec": 158
   },
   {
    "job": "stop-approach-angles",
@@ -82,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "60 min ago",
-   "logAgeSec": 3645
+   "committedAgo": "61 min ago",
+   "logAgeSec": 3678
   },
   {
    "job": "bot-profile-run",
@@ -163,7 +163,62 @@
    "logAgeSec": null
   },
   {
+   "job": "night-mode",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "relic-flash-stagger",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "stalker-ai",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "stalker-art",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "stalker-counters",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "stalker-tune",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -214,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e635757",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
