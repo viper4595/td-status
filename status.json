@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:07:54Z",
- "main": "727ec9b5",
- "kiroSessions": 2,
+ "updated": "2026-12-05T07:08:27Z",
+ "main": "98d05dc8",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,31 +16,20 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on relic-flash-perf (CLAIMED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on main-gate (CLAIMED)",
-   "state": "ALIVE, last seen 12 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "main-gate",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 734
-  },
   {
    "job": "model-art-health",
    "what": "",
@@ -50,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 318
+   "logAgeSec": 351
   },
   {
    "job": "relic-flash-perf",
@@ -60,8 +49,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 291
+   "committedAgo": "5 min ago",
+   "logAgeSec": 324
   },
   {
    "job": "cozy-cars",
@@ -163,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "main-gate",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "fe13c793",
+   "committedAgo": "28 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "livery-tint",
    "what": "",
    "stage": "done",
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -192,7 +192,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -303,17 +303,6 @@
    "state": "done",
    "commit": "333fb806",
    "committedAgo": "22 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-crew-port",
-   "what": "Port the gun-crew rule onto the new train: merge main, suite, rule-off soak equals main, rule-on soak numbers, report",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "49c530ca",
-   "committedAgo": "23 hours ago",
    "logAgeSec": null
   }
  ]
