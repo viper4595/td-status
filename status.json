@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:21:24Z",
- "main": "98d05dc8",
- "kiroSessions": 2,
+ "updated": "2026-12-05T07:21:58Z",
+ "main": "7b6c8737",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -25,8 +25,8 @@
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on paint-shed (CLAIMED)",
-   "state": "ALIVE, last seen 12 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "18 min ago",
-   "logAgeSec": 1128
+   "committedAgo": "19 min ago",
+   "logAgeSec": 1162
   },
   {
    "job": "relic-flash-perf",
@@ -50,18 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1101
-  },
-  {
-   "job": "paint-shed",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 742
+   "logAgeSec": 1135
   },
   {
    "job": "cozy-cars",
@@ -152,6 +141,17 @@
    "logAgeSec": null
   },
   {
+   "job": "paint-shed",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "7b6c8737",
+   "committedAgo": "9 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "main-gate",
    "what": "",
    "stage": "done",
@@ -159,7 +159,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fe13c793",
-   "committedAgo": "13 minutes ago",
+   "committedAgo": "14 minutes ago",
    "logAgeSec": null
   },
   {
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
@@ -291,17 +291,6 @@
    "owner": "Kiro Cloud session (freelancer)",
    "state": "done",
    "commit": "1b790fd5",
-   "committedAgo": "22 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ui-polish-r1",
-   "what": "Fix the clipped last reward row, bare menu corner and debug-looking lane arrows/pads found in the visual review",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro Cloud session (freelancer)",
-   "state": "done",
-   "commit": "333fb806",
    "committedAgo": "22 hours ago",
    "logAgeSec": null
   }
