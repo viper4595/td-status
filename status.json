@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T09:16:56Z",
+ "updated": "2026-12-05T09:17:29Z",
  "main": "7e98163b",
- "kiroSessions": 0,
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,8 +15,8 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on stop-approach-angles (RECEIVED)",
-   "state": "SILENT 55 min, last seen 55 min ago"
+   "role": "working on stop-approach-angles (BLOCKED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -39,18 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "134 min ago",
-   "logAgeSec": 8060
-  },
-  {
-   "job": "stop-approach-angles",
-   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "working",
-   "progress": 0.2,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "55 min ago",
-   "logAgeSec": 3342
+   "logAgeSec": 8093
   },
   {
    "job": "zombie-motion",
@@ -61,7 +50,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "39 min ago",
-   "logAgeSec": 2352
+   "logAgeSec": 2385
+  },
+  {
+   "job": "stop-approach-angles",
+   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
+   "stage": "blocked",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "blocked",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 20
   },
   {
    "job": "cozy-cars",
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0f1a1b36",
-   "committedAgo": "47 minutes ago",
+   "committedAgo": "48 minutes ago",
    "logAgeSec": null
   },
   {
