@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:37:42Z",
+ "updated": "2026-12-05T08:38:16Z",
  "main": "1d450748",
  "kiroSessions": 3,
  "agents": [
@@ -16,11 +16,11 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stop-approach-angles (RECEIVED)",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on zombie-motion (CHECKPOINT)",
+   "role": "working on zombie-motion (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "95 min ago",
-   "logAgeSec": 5706
+   "logAgeSec": 5740
   },
   {
    "job": "stop-approach-angles",
@@ -49,19 +49,19 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "16 min ago",
-   "logAgeSec": 988
+   "committedAgo": "17 min ago",
+   "logAgeSec": 1022
   },
   {
    "job": "zombie-motion",
    "what": "",
    "stage": "working",
-   "progress": 0.5,
+   "progress": 0.2,
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 22
+   "logAgeSec": 32
   },
   {
    "job": "ui-panel-opacity",
@@ -72,7 +72,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 378
+   "logAgeSec": 412
   },
   {
    "job": "cozy-cars",
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0f1a1b36",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b7309176",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
