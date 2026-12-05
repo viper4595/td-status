@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T08:39:57Z",
- "main": "1d450748",
+ "updated": "2026-12-05T08:40:30Z",
+ "main": "d36bf546",
  "kiroSessions": 3,
  "agents": [
   {
@@ -16,7 +16,7 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stop-approach-angles (RECEIVED)",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -26,7 +26,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on ui-panel-opacity (CLAIMED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   }
  ],
  "jobs": [
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "97 min ago",
-   "logAgeSec": 5841
+   "logAgeSec": 5874
   },
   {
    "job": "stop-approach-angles",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "18 min ago",
-   "logAgeSec": 1123
+   "committedAgo": "19 min ago",
+   "logAgeSec": 1156
   },
   {
    "job": "zombie-motion",
@@ -61,7 +61,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 133
+   "logAgeSec": 166
   },
   {
    "job": "ui-panel-opacity",
@@ -71,8 +71,8 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 513
+   "committedAgo": "9 min ago",
+   "logAgeSec": 546
   },
   {
    "job": "cozy-cars",
@@ -110,6 +110,17 @@
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "ram-floating-zombies",
+   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -214,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "7b6c8737",
-   "committedAgo": "78 minutes ago",
+   "committedAgo": "79 minutes ago",
    "logAgeSec": null
   },
   {
