@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:07:48Z",
- "main": "412ddbed",
+ "updated": "2026-12-05T13:08:21Z",
+ "main": "d0b2de96",
  "kiroSessions": 3,
  "agents": [
   {
@@ -16,12 +16,12 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stalker-polish (CLAIMED)",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on stalker-skin (CLAIMED)",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "365 min ago",
-   "logAgeSec": 21912
+   "logAgeSec": 21945
   },
   {
    "job": "stalker-skin",
@@ -54,8 +54,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1257
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1290
   },
   {
    "job": "stalker-polish",
@@ -65,8 +65,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "18 min ago",
-   "logAgeSec": 1123
+   "committedAgo": "19 min ago",
+   "logAgeSec": 1156
   },
   {
    "job": "cozy-cars",
@@ -203,12 +203,12 @@
   {
    "job": "zombie-normal-rebuild",
    "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "d0b2de96",
+   "committedAgo": "33 seconds ago",
    "logAgeSec": null
   },
   {
@@ -252,7 +252,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f008e6ef",
-   "committedAgo": "44 minutes ago",
+   "committedAgo": "45 minutes ago",
    "logAgeSec": null
   },
   {
@@ -285,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
@@ -296,7 +296,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
@@ -351,17 +351,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0070c076",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "bot-profile-run",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "f543c9e6",
    "committedAgo": "2 hours ago",
    "logAgeSec": null
   }
