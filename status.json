@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T12:17:47Z",
- "main": "8236719b",
- "kiroSessions": 4,
+ "updated": "2026-12-05T12:18:21Z",
+ "main": "ba3bb2a9",
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -26,12 +26,12 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on stalker-art-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on windows-build (CLAIMED)",
-   "state": "ALIVE, last seen 27 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "315 min ago",
-   "logAgeSec": 18911
+   "logAgeSec": 18945
   },
   {
    "job": "stalker-art-r2",
@@ -54,19 +54,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 656
-  },
-  {
-   "job": "windows-build",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "27 min ago",
-   "logAgeSec": 1626
+   "committedAgo": "11 min ago",
+   "logAgeSec": 690
   },
   {
    "job": "stalker-counters",
@@ -77,7 +66,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1156
+   "logAgeSec": 1190
   },
   {
    "job": "knockout-fall",
@@ -88,7 +77,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "12 min ago",
-   "logAgeSec": 732
+   "logAgeSec": 766
   },
   {
    "job": "stop-approach-angles",
@@ -98,8 +87,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "180 min ago",
-   "logAgeSec": 10838
+   "committedAgo": "181 min ago",
+   "logAgeSec": 10872
   },
   {
    "job": "cozy-cars",
@@ -234,6 +223,17 @@
    "logAgeSec": null
   },
   {
+   "job": "windows-build",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "ba3bb2a9",
+   "committedAgo": "10 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "character-polish",
    "what": "",
    "stage": "done",
@@ -252,7 +252,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +263,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -318,7 +318,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0070c076",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
@@ -373,17 +373,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e635757",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "mac-disk-cleanup",
-   "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "62f72053",
    "committedAgo": "2 hours ago",
    "logAgeSec": null
   }
