@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:30:49Z",
+ "updated": "2026-12-05T13:31:22Z",
  "main": "b5933337",
  "kiroSessions": 3,
  "agents": [
@@ -21,11 +21,11 @@
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on zombie-normal-rebuild-r2 (RECEIVED)",
+   "role": "working on zombie-normal-rebuild-r2 (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "388 min ago",
-   "logAgeSec": 23293
+   "logAgeSec": 23326
   },
   {
    "job": "stalker-tune",
@@ -55,18 +55,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 361
+   "logAgeSec": 394
   },
   {
    "job": "zombie-normal-rebuild-r2",
    "what": "",
-   "stage": "working",
+   "stage": "claimed",
    "progress": 0.2,
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 38
+   "logAgeSec": 3
   },
   {
    "job": "cozy-cars",
@@ -197,7 +197,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f29bac98",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -208,7 +208,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d3bb02d3",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -219,7 +219,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d0b2de96",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +263,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f008e6ef",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
