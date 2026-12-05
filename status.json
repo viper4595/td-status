@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T15:04:39Z",
+ "updated": "2026-12-05T15:05:12Z",
  "main": "1214e27e",
- "kiroSessions": 1,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -21,12 +21,12 @@
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "SILENT 73 min, last seen 73 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "idle",
-   "state": "SILENT 50 min, last seen 50 min ago"
+   "role": "working on liveness (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "482 min ago",
-   "logAgeSec": 28923
+   "logAgeSec": 28956
   },
   {
    "job": "stalker-tune-r2",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "32 min ago",
-   "logAgeSec": 1946
+   "logAgeSec": 1979
   },
   {
    "job": "cozy-cars",
@@ -186,7 +186,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "23393f59",
-   "committedAgo": "38 minutes ago",
+   "committedAgo": "39 minutes ago",
    "logAgeSec": null
   },
   {
@@ -197,7 +197,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ccf5bb40",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
