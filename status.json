@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:15:06Z",
- "main": "5517a8d3",
- "kiroSessions": 3,
+ "updated": "2026-12-05T10:15:39Z",
+ "main": "3e635757",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,17 +16,17 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on character-motion (CHECKPOINT)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "working on windows-export-fix (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "192 min ago",
-   "logAgeSec": 11550
+   "committedAgo": "193 min ago",
+   "logAgeSec": 11583
   },
   {
    "job": "character-motion",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 449
+   "committedAgo": "8 min ago",
+   "logAgeSec": 482
   },
   {
    "job": "travel-diag-r2",
@@ -60,19 +60,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 885
-  },
-  {
-   "job": "windows-export-fix",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local UI Systems Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 108
+   "committedAgo": "15 min ago",
+   "logAgeSec": 918
   },
   {
    "job": "stop-approach-angles",
@@ -82,8 +71,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "57 min ago",
-   "logAgeSec": 3477
+   "committedAgo": "58 min ago",
+   "logAgeSec": 3510
   },
   {
    "job": "bot-profile-run",
@@ -218,6 +207,17 @@
    "logAgeSec": null
   },
   {
+   "job": "windows-export-fix",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "3e635757",
+   "committedAgo": "7 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "mac-disk-cleanup",
    "what": "the Mac disk hit 100% (377 MB free) and a worktree could not be created. Gameplay removed its own 5 finished worktrees (13 GB...",
    "stage": "done",
@@ -225,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "62f72053",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -247,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "befdc3e5",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -357,17 +357,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "rail-junction-p2",
-   "what": "Junction phase 2: real rewards per branch, rail-yard look, bots and balance with the junction on",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro Local Mac (Sonnet) (freelancer)",
-   "state": "done",
-   "commit": "91579923",
    "committedAgo": "3 hours ago",
    "logAgeSec": null
   }
