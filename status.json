@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:00:00Z",
+ "updated": "2026-12-05T10:00:33Z",
  "main": "eb94253f",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,7 +15,7 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "idle",
+   "role": "working on travel-diag-r2 (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "177 min ago",
-   "logAgeSec": 10644
+   "logAgeSec": 10677
   },
   {
    "job": "character-motion",
@@ -50,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 141
+   "logAgeSec": 174
   },
   {
    "job": "m0-readiness",
@@ -61,7 +61,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 262
+   "logAgeSec": 295
+  },
+  {
+   "job": "travel-diag-r2",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local Gameplay Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 12
   },
   {
    "job": "stop-approach-angles",
@@ -71,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "42 min ago",
-   "logAgeSec": 2571
+   "committedAgo": "43 min ago",
+   "logAgeSec": 2604
   },
   {
    "job": "cozy-cars",
@@ -163,17 +174,6 @@
    "logAgeSec": null
   },
   {
-   "job": "travel-diag-r2",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "travel-stall-hunt",
    "what": "",
    "stage": "done",
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "117853fe",
-   "committedAgo": "40 seconds ago",
+   "committedAgo": "73 seconds ago",
    "logAgeSec": null
   },
   {
@@ -192,7 +192,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "befdc3e5",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
