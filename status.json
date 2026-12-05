@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:08:27Z",
+ "updated": "2026-12-05T07:09:01Z",
  "main": "98d05dc8",
- "kiroSessions": 1,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -21,11 +21,11 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
-   "role": "idle",
+   "role": "working on paint-shed (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 351
+   "committedAgo": "6 min ago",
+   "logAgeSec": 385
   },
   {
    "job": "relic-flash-perf",
@@ -50,7 +50,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 324
+   "logAgeSec": 358
+  },
+  {
+   "job": "paint-shed",
+   "what": "",
+   "stage": "working",
+   "progress": 0.2,
+   "owner": "Kiro Local UI Systems Sonnet",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 24
   },
   {
    "job": "cozy-cars",
@@ -88,17 +99,6 @@
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "paint-shed",
-   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -159,7 +159,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fe13c793",
-   "committedAgo": "28 seconds ago",
+   "committedAgo": "62 seconds ago",
    "logAgeSec": null
   },
   {
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
