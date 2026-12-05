@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T13:13:27Z",
+ "updated": "2026-12-05T13:14:01Z",
  "main": "d3bb02d3",
- "kiroSessions": 3,
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -26,12 +26,12 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT 35 min, last seen 35 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "370 min ago",
-   "logAgeSec": 22251
+   "committedAgo": "371 min ago",
+   "logAgeSec": 22285
   },
   {
    "job": "stalker-polish",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "24 min ago",
-   "logAgeSec": 1462
+   "logAgeSec": 1496
   },
   {
    "job": "cozy-cars",
@@ -197,7 +197,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d3bb02d3",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -263,7 +263,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ba3bb2a9",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -274,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1def8b33",
-   "committedAgo": "73 minutes ago",
+   "committedAgo": "74 minutes ago",
    "logAgeSec": null
   },
   {
@@ -285,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
@@ -296,7 +296,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66dd86be",
-   "committedAgo": "86 minutes ago",
+   "committedAgo": "87 minutes ago",
    "logAgeSec": null
   },
   {
