@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:31:54Z",
- "main": "d721ba59",
- "kiroSessions": 2,
+ "updated": "2026-12-05T10:32:27Z",
+ "main": "0bfba4ae",
+ "kiroSessions": 1,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -16,17 +16,17 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on travel-diag-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 30 min ago"
+   "state": "ALIVE, last seen 31 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on character-motion (CHECKPOINT)",
-   "state": "ALIVE, last seen 24 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   }
  ],
  "jobs": [
@@ -39,18 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "209 min ago",
-   "logAgeSec": 12558
-  },
-  {
-   "job": "character-motion",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Kiro Local Model Art Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1457
+   "logAgeSec": 12591
   },
   {
    "job": "travel-diag-r2",
@@ -60,8 +49,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "31 min ago",
-   "logAgeSec": 1893
+   "committedAgo": "32 min ago",
+   "logAgeSec": 1926
   },
   {
    "job": "stop-approach-angles",
@@ -71,8 +60,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "74 min ago",
-   "logAgeSec": 4485
+   "committedAgo": "75 min ago",
+   "logAgeSec": 4518
   },
   {
    "job": "bot-profile-run",
@@ -251,6 +240,17 @@
    "logAgeSec": null
   },
   {
+   "job": "character-motion",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0bfba4ae",
+   "committedAgo": "7 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "first-run-guide",
    "what": "",
    "stage": "done",
@@ -269,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e635757",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -391,17 +391,6 @@
    "state": "done",
    "commit": "fe13c793",
    "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "livery-tint",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "2c43bec6",
-   "committedAgo": "4 hours ago",
    "logAgeSec": null
   }
  ]
