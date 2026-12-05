@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T09:17:29Z",
- "main": "7e98163b",
+ "updated": "2026-12-05T09:18:03Z",
+ "main": "696422b5",
  "kiroSessions": 1,
  "agents": [
   {
@@ -21,12 +21,12 @@
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on zombie-motion (RECEIVED)",
-   "state": "SILENT 39 min, last seen 39 min ago"
+   "state": "SILENT 40 min, last seen 40 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "134 min ago",
-   "logAgeSec": 8093
+   "committedAgo": "135 min ago",
+   "logAgeSec": 8127
   },
   {
    "job": "zombie-motion",
@@ -49,8 +49,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "39 min ago",
-   "logAgeSec": 2385
+   "committedAgo": "40 min ago",
+   "logAgeSec": 2419
   },
   {
    "job": "stop-approach-angles",
@@ -61,7 +61,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 20
+   "logAgeSec": 54
   },
   {
    "job": "cozy-cars",
@@ -152,6 +152,17 @@
    "logAgeSec": null
   },
   {
+   "job": "travel-stall-hunt",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "ram-floating-zombies",
    "what": "",
    "stage": "done",
@@ -159,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b49d0806",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -170,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "79297978",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -181,7 +192,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0f1a1b36",
-   "committedAgo": "48 minutes ago",
+   "committedAgo": "49 minutes ago",
    "logAgeSec": null
   },
   {
@@ -192,7 +203,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "545d5f70",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
@@ -203,7 +214,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "61352ff3",
-   "committedAgo": "82 minutes ago",
+   "committedAgo": "83 minutes ago",
    "logAgeSec": null
   },
   {
@@ -291,17 +302,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "627af2a4",
-   "committedAgo": "18 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "bench-tools-fix",
-   "what": "Fix the bench script errors on a 1-car start and add a junction flag so its frame cost can be measured",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro Local Mac (freelancer)",
-   "state": "done",
-   "commit": "f803160e",
    "committedAgo": "18 hours ago",
    "logAgeSec": null
   }
