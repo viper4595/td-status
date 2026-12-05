@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:11:03Z",
+ "updated": "2026-12-05T11:11:37Z",
  "main": "0070c076",
  "kiroSessions": 3,
  "agents": [
@@ -15,18 +15,18 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on night-mode (CLAIMED)",
-   "state": "ALIVE, last seen 14 min ago"
+   "role": "working on night-mode (CHECKPOINT)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "role": "working on stalker-art (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on telemetry-optin (CLAIMED)",
-   "state": "ALIVE, last seen 33 min ago"
+   "state": "ALIVE, last seen 34 min ago"
   }
  ],
  "jobs": [
@@ -38,8 +38,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "248 min ago",
-   "logAgeSec": 14907
+   "committedAgo": "249 min ago",
+   "logAgeSec": 14941
   },
   {
    "job": "telemetry-optin",
@@ -49,19 +49,19 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "33 min ago",
-   "logAgeSec": 2021
+   "committedAgo": "34 min ago",
+   "logAgeSec": 2055
   },
   {
    "job": "night-mode",
    "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "working",
+   "progress": 0.5,
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 857
+   "committedAgo": "0 min ago",
+   "logAgeSec": 8
   },
   {
    "job": "stalker-art",
@@ -71,8 +71,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 90
+   "committedAgo": "2 min ago",
+   "logAgeSec": 124
   },
   {
    "job": "stop-approach-angles",
@@ -82,8 +82,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "113 min ago",
-   "logAgeSec": 6834
+   "committedAgo": "114 min ago",
+   "logAgeSec": 6868
   },
   {
    "job": "cozy-cars",
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f543c9e6",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -291,7 +291,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "62f72053",
-   "committedAgo": "59 minutes ago",
+   "committedAgo": "60 minutes ago",
    "logAgeSec": null
   },
   {
