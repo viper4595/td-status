@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T12:21:10Z",
- "main": "ba3bb2a9",
+ "updated": "2026-12-05T12:21:44Z",
+ "main": "9b6d2a75",
  "kiroSessions": 4,
  "agents": [
   {
@@ -16,12 +16,12 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "role": "working on stalker-counters (CLAIMED)",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "role": "working on knockout-fall (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -31,7 +31,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on liveness (ALIVE)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "318 min ago",
-   "logAgeSec": 19114
+   "committedAgo": "319 min ago",
+   "logAgeSec": 19148
   },
   {
    "job": "stalker-art-r2",
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "14 min ago",
-   "logAgeSec": 859
+   "logAgeSec": 893
   },
   {
    "job": "stalker-counters",
@@ -65,8 +65,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1359
+   "committedAgo": "23 min ago",
+   "logAgeSec": 1393
   },
   {
    "job": "knockout-fall",
@@ -76,19 +76,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 935
-  },
-  {
-   "job": "stop-approach-angles",
-   "what": "Zombies come at the train diagonally from side streets (travel and stops), never along the rail",
-   "stage": "blocked",
-   "progress": 0.2,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "blocked",
-   "commit": "",
-   "committedAgo": "184 min ago",
-   "logAgeSec": 11041
+   "committedAgo": "16 min ago",
+   "logAgeSec": 969
   },
   {
    "job": "cozy-cars",
@@ -190,6 +179,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stop-rows-rework",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "stop-street-corners",
    "what": "Street corners, side roads and street dressing at stops like the concept (after stop-approach-angles)",
    "stage": "queued",
@@ -230,7 +230,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ba3bb2a9",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -241,7 +241,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1def8b33",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -274,7 +274,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a9e40477",
-   "committedAgo": "38 minutes ago",
+   "committedAgo": "39 minutes ago",
    "logAgeSec": null
   },
   {
@@ -285,7 +285,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0e4dbab1",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -296,7 +296,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "23498081",
-   "committedAgo": "54 minutes ago",
+   "committedAgo": "55 minutes ago",
    "logAgeSec": null
   },
   {
@@ -307,7 +307,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "d24933dd",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -329,7 +329,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f543c9e6",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
