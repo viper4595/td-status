@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:02:50Z",
+ "updated": "2026-12-05T07:03:23Z",
  "main": "727ec9b5",
  "kiroSessions": 3,
  "agents": [
@@ -15,12 +15,12 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on relic-flash-perf (RECEIVED)",
+   "role": "working on relic-flash-perf (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
-   "role": "working on latest-shot (RECEIVED)",
+   "role": "working on latest-shot (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -39,7 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 430
+   "logAgeSec": 463
   },
   {
    "job": "model-art-health",
@@ -50,29 +50,29 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 14
+   "logAgeSec": 47
   },
   {
    "job": "relic-flash-perf",
    "what": "",
-   "stage": "working",
+   "stage": "claimed",
    "progress": 0.2,
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 7
+   "logAgeSec": 20
   },
   {
    "job": "latest-shot",
    "what": "",
-   "stage": "working",
+   "stage": "claimed",
    "progress": 0.2,
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 5
+   "logAgeSec": 15
   },
   {
    "job": "cozy-cars",
@@ -170,7 +170,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2c43bec6",
-   "committedAgo": "50 seconds ago",
+   "committedAgo": "83 seconds ago",
    "logAgeSec": null
   },
   {
@@ -181,7 +181,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "03b5770f",
-   "committedAgo": "60 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -192,7 +192,7 @@
    "owner": "Kiro Local Mac (Sonnet) (freelancer)",
    "state": "done",
    "commit": "91579923",
-   "committedAgo": "9 minutes ago",
+   "committedAgo": "10 minutes ago",
    "logAgeSec": null
   },
   {
