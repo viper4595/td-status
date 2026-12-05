@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T11:30:40Z",
- "main": "8e0fb013",
- "kiroSessions": 3,
+ "updated": "2026-12-05T11:31:14Z",
+ "main": "0e4dbab1",
+ "kiroSessions": 2,
  "agents": [
   {
    "who": "Producer (Claude, cloud)",
@@ -15,8 +15,8 @@
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
-   "role": "working on night-mode (CHECKPOINT)",
-   "state": "ALIVE, last seen 19 min ago"
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
@@ -26,7 +26,7 @@
   {
    "who": "Kiro Local UI Systems Sonnet",
    "role": "working on main-gate-3 (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -39,18 +39,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "268 min ago",
-   "logAgeSec": 16084
-  },
-  {
-   "job": "night-mode",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Kiro Local Gameplay Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1151
+   "logAgeSec": 16118
   },
   {
    "job": "stalker-art",
@@ -61,7 +50,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "21 min ago",
-   "logAgeSec": 1267
+   "logAgeSec": 1301
   },
   {
    "job": "main-gate-3",
@@ -71,8 +60,8 @@
    "owner": "Kiro Local UI Systems Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 118
+   "committedAgo": "2 min ago",
+   "logAgeSec": 152
   },
   {
    "job": "stop-approach-angles",
@@ -82,8 +71,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "133 min ago",
-   "logAgeSec": 8011
+   "committedAgo": "134 min ago",
+   "logAgeSec": 8045
   },
   {
    "job": "cozy-cars",
@@ -218,6 +207,17 @@
    "logAgeSec": null
   },
   {
+   "job": "night-mode",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0e4dbab1",
+   "committedAgo": "3 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "settings-fit",
    "what": "",
    "stage": "done",
@@ -247,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0070c076",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -269,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0eeae7c9",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -280,7 +280,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0bfba4ae",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
@@ -291,7 +291,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e0a1aae",
-   "committedAgo": "65 minutes ago",
+   "committedAgo": "66 minutes ago",
    "logAgeSec": null
   },
   {
@@ -302,7 +302,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "3e635757",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
@@ -357,17 +357,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "79297978",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "meta-e2e",
-   "what": "meta-progression 2A, 2B, paint-shed, 2C and depot-props were built and merged one by one; nobody has played the whole loop on...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "0f1a1b36",
    "committedAgo": "3 hours ago",
    "logAgeSec": null
   }
