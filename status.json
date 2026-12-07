@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T17:57:01Z",
+ "updated": "2026-12-07T17:58:05Z",
  "main": "c7132279",
- "kiroSessions": 3,
+ "kiroSessions": 2,
  "kiroMax": 5,
  "agents": [
   {
@@ -19,50 +19,50 @@
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 34,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "working on mac-shutdown (BLOCKED)",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT, last seen 35 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 40,
+   "ageMin": 41,
    "role": "working on wrapup (RECEIVED)",
-   "state": "SILENT, last seen 40 min ago"
+   "state": "SILENT, last seen 41 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 40,
+   "ageMin": 41,
    "role": "working on trellis2-mac-poc (CLAIMED)",
-   "state": "SILENT, last seen 40 min ago"
+   "state": "SILENT, last seen 41 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2954,
+   "ageMin": 2955,
    "role": "idle",
-   "state": "SILENT, last seen 2954 min ago"
+   "state": "SILENT, last seen 2955 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "96 min ago",
-   "logAgeSec": 5804
+   "committedAgo": "97 min ago",
+   "logAgeSec": 5868
   },
   {
    "job": "gun-feel-levers",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1159
+   "committedAgo": "20 min ago",
+   "logAgeSec": 1223
   },
   {
    "job": "stop-fence-line",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "67 min ago",
-   "logAgeSec": 4038
+   "committedAgo": "68 min ago",
+   "logAgeSec": 4102
   },
   {
    "job": "trellis2-mac-poc",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "53 min ago",
-   "logAgeSec": 3212
+   "committedAgo": "54 min ago",
+   "logAgeSec": 3276
   },
   {
    "job": "stalker-face-r4",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "18 min ago",
-   "logAgeSec": 1136
+   "committedAgo": "20 min ago",
+   "logAgeSec": 1200
   },
   {
    "job": "train-ram-r2",
@@ -129,8 +129,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "201 min ago",
-   "logAgeSec": 12111
+   "committedAgo": "202 min ago",
+   "logAgeSec": 12175
   },
   {
    "job": "meta-starter-evidence",
@@ -162,7 +162,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c7132279",
-   "committedAgo": "4 seconds ago",
+   "committedAgo": "68 seconds ago",
    "logAgeSec": null
   },
   {
@@ -173,7 +173,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1117cd63",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "75a874f4",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66814896",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
