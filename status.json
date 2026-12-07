@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T14:00:36Z",
- "main": "ad49881a",
+ "updated": "2026-12-07T14:01:40Z",
+ "main": "a412a3bd",
  "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 44,
+   "ageMin": 46,
    "role": "working on travel-diag-default (CHECKPOINT)",
-   "state": "SILENT, last seen 44 min ago"
+   "state": "SILENT, last seen 46 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 33,
-   "role": "working on gun-feel-audit (CLAIMED)",
-   "state": "ALIVE, last seen 33 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "working on cling-run-attack-legs (RECEIVED)",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "working on stalker-face (CHECKPOINT)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "working on vegetation-kit (CHECKPOINT)",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2717,
+   "ageMin": 2718,
    "role": "idle",
-   "state": "SILENT, last seen 2717 min ago"
+   "state": "SILENT, last seen 2718 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "3298 min ago",
-   "logAgeSec": 197880
+   "committedAgo": "3299 min ago",
+   "logAgeSec": 197944
   },
   {
    "job": "travel-diag-default",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "44 min ago",
-   "logAgeSec": 2697
+   "committedAgo": "46 min ago",
+   "logAgeSec": 2761
   },
   {
    "job": "stalker-face",
@@ -96,19 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 715
-  },
-  {
-   "job": "gun-feel-audit",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Gameplay Sonnet (Window)",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "33 min ago",
-   "logAgeSec": 1993
+   "committedAgo": "12 min ago",
+   "logAgeSec": 779
   },
   {
    "job": "vegetation-kit",
@@ -118,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 731
+   "committedAgo": "13 min ago",
+   "logAgeSec": 795
   },
   {
    "job": "cling-run-attack-legs",
@@ -129,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "18 min ago",
-   "logAgeSec": 1092
+   "committedAgo": "19 min ago",
+   "logAgeSec": 1156
   },
   {
    "job": "cozy-cars",
@@ -276,6 +265,17 @@
    "logAgeSec": null
   },
   {
+   "job": "gun-feel-audit",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "a412a3bd",
+   "committedAgo": "42 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "cling-run-attack-all",
    "what": "",
    "stage": "done",
@@ -283,7 +283,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "4c2d499e",
-   "committedAgo": "26 minutes ago",
+   "committedAgo": "27 minutes ago",
    "logAgeSec": null
   },
   {
@@ -415,17 +415,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1def8b33",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stalker-ai",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "e547796f",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
