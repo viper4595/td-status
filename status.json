@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:51:17Z",
+ "updated": "2026-12-07T14:52:22Z",
  "main": "ea094944",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 44,
+   "ageMin": 45,
    "role": "working on travel-diag-default (CHECKPOINT)",
-   "state": "SILENT, last seen 44 min ago"
+   "state": "SILENT, last seen 45 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on camp-r1 (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "working on dirty-grade (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "idle",
+   "role": "working on stalker-face (ALIVE)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "working on overgrown-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2768,
+   "ageMin": 2769,
    "role": "idle",
-   "state": "SILENT, last seen 2768 min ago"
+   "state": "SILENT, last seen 2769 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "95 min ago",
-   "logAgeSec": 5738
+   "committedAgo": "96 min ago",
+   "logAgeSec": 5803
   },
   {
    "job": "camp-r1",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 106
+   "committedAgo": "2 min ago",
+   "logAgeSec": 171
   },
   {
    "job": "dirty-grade",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 914
+   "committedAgo": "16 min ago",
+   "logAgeSec": 979
   },
   {
    "job": "overgrown-r2",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 780
+   "committedAgo": "14 min ago",
+   "logAgeSec": 845
   },
   {
    "job": "train-ram-r2",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "16 min ago",
-   "logAgeSec": 967
+   "committedAgo": "17 min ago",
+   "logAgeSec": 1032
   },
   {
    "job": "crew-rebalance",
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "652c6054",
-   "committedAgo": "39 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1258f65a",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ee583742",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fc9d5e67",
-   "committedAgo": "44 minutes ago",
+   "committedAgo": "46 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "88a5bf54",
-   "committedAgo": "45 minutes ago",
+   "committedAgo": "46 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "49a25257",
-   "committedAgo": "47 minutes ago",
+   "committedAgo": "48 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a412a3bd",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +261,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "4c2d499e",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
