@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:27:13Z",
+ "updated": "2026-12-07T18:28:17Z",
  "main": "c7132279",
  "kiroSessions": 2,
  "kiroMax": 5,
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 65,
+   "ageMin": 66,
    "role": "working on mac-shutdown (BLOCKED)",
-   "state": "SILENT, last seen 65 min ago"
+   "state": "SILENT, last seen 66 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on gun-feel-levers (CHECKPOINT)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 70,
+   "ageMin": 71,
    "role": "working on wrapup (RECEIVED)",
-   "state": "SILENT, last seen 70 min ago"
+   "state": "SILENT, last seen 71 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 30,
-   "role": "idle",
-   "state": "ALIVE, last seen 30 min ago"
+   "ageMin": 0,
+   "role": "working on win-shutdown (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 70,
+   "ageMin": 71,
    "role": "working on trellis2-mac-poc (CLAIMED)",
-   "state": "SILENT, last seen 70 min ago"
+   "state": "SILENT, last seen 71 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2984,
+   "ageMin": 2985,
    "role": "idle",
-   "state": "SILENT, last seen 2984 min ago"
+   "state": "SILENT, last seen 2985 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "126 min ago",
-   "logAgeSec": 7616
+   "committedAgo": "128 min ago",
+   "logAgeSec": 7680
   },
   {
    "job": "gun-feel-levers",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 556
+   "committedAgo": "10 min ago",
+   "logAgeSec": 620
   },
   {
    "job": "stop-fence-line",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "97 min ago",
-   "logAgeSec": 5850
+   "committedAgo": "98 min ago",
+   "logAgeSec": 5914
   },
   {
    "job": "trellis2-mac-poc",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "83 min ago",
-   "logAgeSec": 5024
+   "committedAgo": "84 min ago",
+   "logAgeSec": 5088
   },
   {
    "job": "stalker-face-r4",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "49 min ago",
-   "logAgeSec": 2948
+   "committedAgo": "50 min ago",
+   "logAgeSec": 3012
   },
   {
    "job": "train-ram-r2",
@@ -129,8 +129,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "232 min ago",
-   "logAgeSec": 13923
+   "committedAgo": "233 min ago",
+   "logAgeSec": 13987
   },
   {
    "job": "meta-starter-evidence",
@@ -162,7 +162,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c7132279",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -173,7 +173,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "1117cd63",
-   "committedAgo": "53 minutes ago",
+   "committedAgo": "54 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "75a874f4",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "87 minutes ago",
    "logAgeSec": null
   },
   {
