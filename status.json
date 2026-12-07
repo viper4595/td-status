@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:23:11Z",
- "main": "eb3a2553",
+ "updated": "2026-12-07T16:24:15Z",
+ "main": "14febb6f",
  "kiroSessions": 5,
  "kiroMax": 5,
  "agents": [
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on crew-rebalance (CHECKPOINT)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 33,
+   "ageMin": 34,
    "role": "working on gun-feel-levers (CLAIMED)",
-   "state": "ALIVE, last seen 33 min ago"
+   "state": "ALIVE, last seen 34 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 10,
+   "ageMin": 11,
    "role": "working on stop-ground-concept (RECEIVED)",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on biome-forest (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2860,
+   "ageMin": 2861,
    "role": "idle",
-   "state": "SILENT, last seen 2860 min ago"
+   "state": "SILENT, last seen 2861 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 601
+   "committedAgo": "11 min ago",
+   "logAgeSec": 665
   },
   {
    "job": "crew-rebalance",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 174
+   "committedAgo": "3 min ago",
+   "logAgeSec": 238
   },
   {
    "job": "gun-feel-levers",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "33 min ago",
-   "logAgeSec": 2022
+   "committedAgo": "34 min ago",
+   "logAgeSec": 2086
   },
   {
    "job": "biome-forest",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 86
+   "committedAgo": "2 min ago",
+   "logAgeSec": 150
   },
   {
    "job": "train-ram-r2",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "108 min ago",
-   "logAgeSec": 6481
+   "committedAgo": "109 min ago",
+   "logAgeSec": 6545
   },
   {
    "job": "agenthub-windows",
@@ -155,17 +155,6 @@
    "logAgeSec": null
   },
   {
-   "job": "stalker-face-r2",
-   "what": "Do",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-chest",
    "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
    "stage": "queued",
@@ -177,6 +166,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stalker-face-r2",
+   "what": "Do",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "14febb6f",
+   "committedAgo": "47 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "city-disorder",
    "what": "Where the rows come from",
    "stage": "done",
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5df909f4",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e53b93b7",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "6b8892fd",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "eece8c1a",
-   "committedAgo": "37 minutes ago",
+   "committedAgo": "38 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c0e2bcbb",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f8baf42f",
-   "committedAgo": "69 minutes ago",
+   "committedAgo": "70 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "95e8c9cb",
-   "committedAgo": "73 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +261,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "06fbc032",
-   "committedAgo": "78 minutes ago",
+   "committedAgo": "79 minutes ago",
    "logAgeSec": null
   },
   {
@@ -316,17 +316,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "49a25257",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-feel-audit",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "a412a3bd",
    "committedAgo": "2 hours ago",
    "logAgeSec": null
   }
