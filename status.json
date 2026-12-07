@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T13:35:52Z",
- "main": "82fd2d57",
+ "updated": "2026-12-07T13:36:56Z",
+ "main": "ae0b6b1d",
  "kiroSessions": 5,
  "kiroMax": 5,
  "agents": [
@@ -12,57 +12,57 @@
   },
   {
    "who": "Director (Claude, cloud)",
-   "role": "design decisions; one topic per session",
+   "role": "design decisions (memos in docs/design)",
    "machine": "Cloud",
-   "state": "idle (relic-evolution decision done 2026-12-05)"
+   "state": "active (stops-first, biomes, train-home, gun-feel memos 2026-12-07)"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 20,
+   "ageMin": 21,
    "role": "working on travel-diag-default (CHECKPOINT)",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "working on gun-feel-audit (CLAIMED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 31,
+   "ageMin": 32,
    "role": "working on mood-grade-compare (CLAIMED)",
-   "state": "ALIVE, last seen 31 min ago"
+   "state": "ALIVE, last seen 32 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "working on stalker-face (CLAIMED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on vegetation-kit (RECEIVED)",
+   "role": "working on vegetation-kit (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2692,
+   "ageMin": 2694,
    "role": "idle",
-   "state": "SILENT, last seen 2692 min ago"
+   "state": "SILENT, last seen 2694 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "3273 min ago",
-   "logAgeSec": 196396
+   "committedAgo": "3274 min ago",
+   "logAgeSec": 196460
   },
   {
    "job": "mood-grade-compare",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "31 min ago",
-   "logAgeSec": 1869
+   "committedAgo": "32 min ago",
+   "logAgeSec": 1933
   },
   {
    "job": "travel-diag-default",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1213
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1277
   },
   {
    "job": "stalker-face",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 509
+   "committedAgo": "9 min ago",
+   "logAgeSec": 573
   },
   {
    "job": "gun-feel-audit",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 509
+   "committedAgo": "9 min ago",
+   "logAgeSec": 573
   },
   {
    "job": "vegetation-kit",
@@ -130,7 +130,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 25
+   "logAgeSec": 11
   },
   {
    "job": "cozy-cars",
@@ -265,17 +265,6 @@
    "logAgeSec": null
   },
   {
-   "job": "zombie-normal-rebuild-r2",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker (cloud)",
-   "state": "done",
-   "commit": "67960772",
-   "committedAgo": "27 seconds ago",
-   "logAgeSec": null
-  },
-  {
    "job": "cling-run-attack-all",
    "what": "",
    "stage": "done",
@@ -283,7 +272,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "4c2d499e",
-   "committedAgo": "52 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -305,6 +294,17 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "23393f59",
+   "committedAgo": "2 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "zombie-normal-rebuild-r2",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "ccf5bb40",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   },
@@ -415,17 +415,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e547796f",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "main-gate-3",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "66dd86be",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
