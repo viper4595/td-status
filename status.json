@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:11:14Z",
+ "updated": "2026-12-07T16:12:21Z",
  "main": "e53b93b7",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 23,
+   "ageMin": 24,
    "role": "working on crew-rebalance (CLAIMED)",
-   "state": "ALIVE, last seen 23 min ago"
+   "state": "ALIVE, last seen 24 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "working on gun-feel-levers (CLAIMED)",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 9,
-   "role": "working on stop-ground-concept (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 55,
+   "ageMin": 56,
    "role": "working on stalker-face-r2 (CLAIMED)",
-   "state": "SILENT, last seen 55 min ago"
+   "state": "SILENT, last seen 56 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "working on city-disorder (RECEIVED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2848,
+   "ageMin": 2849,
    "role": "idle",
-   "state": "SILENT, last seen 2848 min ago"
+   "state": "SILENT, last seen 2849 min ago"
   }
  ],
  "jobs": [
@@ -74,19 +74,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "55 min ago",
-   "logAgeSec": 3346
-  },
-  {
-   "job": "stop-ground-concept",
-   "what": "Target: the user's concept docs/reference/stops/user_concept_stop_city_2026-12-02.png",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Blender Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 563
+   "committedAgo": "56 min ago",
+   "logAgeSec": 3413
   },
   {
    "job": "crew-rebalance",
@@ -96,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1420
+   "committedAgo": "24 min ago",
+   "logAgeSec": 1487
   },
   {
    "job": "gun-feel-levers",
@@ -107,8 +96,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "21 min ago",
-   "logAgeSec": 1305
+   "committedAgo": "22 min ago",
+   "logAgeSec": 1372
   },
   {
    "job": "city-disorder",
@@ -118,8 +107,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 912
+   "committedAgo": "16 min ago",
+   "logAgeSec": 979
   },
   {
    "job": "train-ram-r2",
@@ -129,8 +118,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "96 min ago",
-   "logAgeSec": 5764
+   "committedAgo": "97 min ago",
+   "logAgeSec": 5831
   },
   {
    "job": "agenthub-windows",
@@ -177,6 +166,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stop-ground-concept",
+   "what": "Target: the user's concept docs/reference/stops/user_concept_stop_city_2026-12-02.png",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "world-grime",
    "what": "Do (flag --grime, default OFF until the user approves; reuse the overgrown pools, no new draw-call explosion)",
    "stage": "done",
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "e53b93b7",
-   "committedAgo": "22 minutes ago",
+   "committedAgo": "23 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "6b8892fd",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "eece8c1a",
-   "committedAgo": "25 minutes ago",
+   "committedAgo": "26 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c0e2bcbb",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "32 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "f8baf42f",
-   "committedAgo": "57 minutes ago",
+   "committedAgo": "58 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "95e8c9cb",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "06fbc032",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
