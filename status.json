@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:14:38Z",
+ "updated": "2026-12-07T14:15:42Z",
  "main": "03285923",
  "kiroSessions": 5,
  "kiroMax": 5,
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on travel-diag-default (CHECKPOINT)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on camp-r1 (RECEIVED)",
+   "role": "working on camp-r1 (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on golden-mix-grade (CLAIMED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 25,
+   "ageMin": 27,
    "role": "working on stalker-face (CHECKPOINT)",
-   "state": "ALIVE, last seen 25 min ago"
+   "state": "ALIVE, last seen 27 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on overgrown-city (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2731,
+   "ageMin": 2732,
    "role": "idle",
-   "state": "SILENT, last seen 2731 min ago"
+   "state": "SILENT, last seen 2732 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "3312 min ago",
-   "logAgeSec": 198722
+   "committedAgo": "3313 min ago",
+   "logAgeSec": 198786
   },
   {
    "job": "travel-diag-default",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "58 min ago",
-   "logAgeSec": 3539
+   "committedAgo": "60 min ago",
+   "logAgeSec": 3603
   },
   {
    "job": "stalker-face",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "25 min ago",
-   "logAgeSec": 1557
+   "committedAgo": "27 min ago",
+   "logAgeSec": 1621
   },
   {
    "job": "golden-mix-grade",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 33
+   "committedAgo": "1 min ago",
+   "logAgeSec": 97
   },
   {
    "job": "overgrown-city",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 41
+   "committedAgo": "1 min ago",
+   "logAgeSec": 105
   },
   {
    "job": "camp-r1",
@@ -130,7 +130,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 11
+   "logAgeSec": 35
   },
   {
    "job": "cozy-cars",
@@ -272,7 +272,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "fc9d5e67",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -283,7 +283,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "88a5bf54",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -294,7 +294,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "49a25257",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -305,7 +305,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a412a3bd",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -316,7 +316,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "4c2d499e",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
