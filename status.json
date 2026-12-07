@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:25:47Z",
+ "updated": "2026-12-07T17:26:52Z",
  "main": "62aa5dfa",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -20,49 +20,49 @@
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on mac-shutdown (BLOCKED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Kiro Local Gameplay Sonnet",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "working on gun-feel-levers (RECEIVED)",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on wrapup (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Kiro Local Model Art Blender Sonnet",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "working on ai3d-normalize-script (CLAIMED)",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Kiro Local Model Art Sonnet",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on trellis2-mac-poc (CLAIMED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Kiro Local UI Systems Sonnet",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 2922,
+   "ageMin": 2923,
    "role": "idle",
-   "state": "SILENT, last seen 2922 min ago"
+   "state": "SILENT, last seen 2923 min ago"
   }
  ],
  "jobs": [
@@ -74,8 +74,8 @@
    "owner": "Kiro Local Gameplay Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "65 min ago",
-   "logAgeSec": 3930
+   "committedAgo": "66 min ago",
+   "logAgeSec": 3995
   },
   {
    "job": "gun-feel-levers",
@@ -85,8 +85,8 @@
    "owner": "Kiro Local Gameplay Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "60 min ago",
-   "logAgeSec": 3605
+   "committedAgo": "61 min ago",
+   "logAgeSec": 3670
   },
   {
    "job": "stop-fence-line",
@@ -96,8 +96,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "36 min ago",
-   "logAgeSec": 2164
+   "committedAgo": "37 min ago",
+   "logAgeSec": 2229
   },
   {
    "job": "ai3d-normalize-script",
@@ -107,8 +107,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet (Window)",
    "state": "running",
    "commit": "",
-   "committedAgo": "27 min ago",
-   "logAgeSec": 1646
+   "committedAgo": "28 min ago",
+   "logAgeSec": 1711
   },
   {
    "job": "trellis2-mac-poc",
@@ -118,8 +118,8 @@
    "owner": "Kiro Local Model Art Sonnet",
    "state": "running",
    "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1338
+   "committedAgo": "23 min ago",
+   "logAgeSec": 1403
   },
   {
    "job": "train-ram-r2",
@@ -129,8 +129,8 @@
    "owner": "Kiro Local Model Art Blender Sonnet",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "170 min ago",
-   "logAgeSec": 10237
+   "committedAgo": "171 min ago",
+   "logAgeSec": 10302
   },
   {
    "job": "agenthub-windows",
@@ -184,7 +184,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "75a874f4",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "66814896",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "9b22ac31",
-   "committedAgo": "59 minutes ago",
+   "committedAgo": "60 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "14febb6f",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "5df909f4",
-   "committedAgo": "68 minutes ago",
+   "committedAgo": "69 minutes ago",
    "logAgeSec": null
   },
   {
