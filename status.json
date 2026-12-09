@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:16:39Z",
+ "updated": "2026-12-09T15:17:25Z",
  "main": "5a844f44",
  "kiroSessions": 5,
  "kiroMax": 5,
@@ -14,33 +14,33 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 15,
-   "role": "working on dome-bot (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on main-gate-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 187,
+   "ageMin": 188,
    "role": "idle",
-   "state": "SILENT, last seen 187 min ago"
+   "state": "SILENT, last seen 188 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -68,8 +68,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "b5a922e3",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 29
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 4
   },
   {
    "job": "stop-street-layout",
@@ -79,19 +79,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "52278aa1",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 443
-  },
-  {
-   "job": "dome-bot",
-   "what": "Job: dome-bot (budget 30 credits; Producer, 2026-12-09, open item of car-upgrades-rows-r2)",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Mac Gameplay",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 914
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 489
   },
   {
    "job": "main-gate-1209",
@@ -101,8 +90,19 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 563
+   "committedAgo": "10 min ago",
+   "logAgeSec": 609
+  },
+  {
+   "job": "dome-bot",
+   "what": "Job: dome-bot (budget 30 credits; Producer, 2026-12-09, open item of car-upgrades-rows-r2)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "meta-starter-evidence",
@@ -168,7 +168,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 66117
+   "logAgeSec": 66163
   },
   {
    "job": "location-tonight",
@@ -178,8 +178,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "56 minutes ago",
-   "logAgeSec": 3385
+   "committedAgo": "57 minutes ago",
+   "logAgeSec": 3432
   },
   {
    "job": "status-local-agents",
@@ -189,8 +189,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "9 minutes ago",
-   "logAgeSec": 551
+   "committedAgo": "10 minutes ago",
+   "logAgeSec": 597
   },
   {
    "job": "stop-fence-line",
@@ -200,8 +200,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "34 minutes ago",
-   "logAgeSec": 2058
+   "committedAgo": "35 minutes ago",
+   "logAgeSec": 2104
   },
   {
    "job": "camp-r1",
@@ -212,7 +212,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 171014
+   "logAgeSec": 171060
   },
   {
    "job": "gun-feel-audit",
@@ -223,7 +223,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 177369
+   "logAgeSec": 177415
   },
   {
    "job": "gore-r2",
@@ -233,7 +233,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
