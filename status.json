@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:50:46Z",
- "main": "7b15c58e",
+ "updated": "2026-12-09T15:51:29Z",
+ "main": "fa2f40b6",
  "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
@@ -15,16 +15,16 @@
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on track-obstacles (RECEIVED)",
+   "role": "working on track-obstacles (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "idle",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Windows Manager",
@@ -59,9 +59,9 @@
    "progress": 0.7,
    "owner": "Windows Model Art",
    "state": "running",
-   "commit": "01b701e6",
-   "committedAgo": "11 minutes ago",
-   "logAgeSec": 630
+   "commit": "0e9b00d2",
+   "committedAgo": "21 seconds ago",
+   "logAgeSec": 21
   },
   {
    "job": "track-obstacles",
@@ -72,7 +72,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 2
+   "logAgeSec": 12
   },
   {
    "job": "stop-chest",
@@ -83,18 +83,7 @@
    "state": "idle",
    "commit": "11590267",
    "committedAgo": "26 minutes ago",
-   "logAgeSec": 1530
-  },
-  {
-   "job": "leftovers-1209",
-   "what": "Job: leftovers-1209 (budget 20 credits; Producer, 2026-12-09)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 1574
   },
   {
    "job": "meta-starter-evidence",
@@ -171,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 68165
+   "logAgeSec": 68208
   },
   {
    "job": "location-tonight",
@@ -182,7 +171,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 5433
+   "logAgeSec": 5477
   },
   {
    "job": "status-local-agents",
@@ -192,8 +181,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "43 minutes ago",
-   "logAgeSec": 2598
+   "committedAgo": "44 minutes ago",
+   "logAgeSec": 2642
   },
   {
    "job": "stop-fence-line",
@@ -203,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "68 minutes ago",
-   "logAgeSec": 4106
+   "committedAgo": "69 minutes ago",
+   "logAgeSec": 4149
   },
   {
    "job": "camp-r1",
@@ -215,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 173061
+   "logAgeSec": 173105
   },
   {
    "job": "gun-feel-audit",
@@ -226,7 +215,18 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 179417
+   "logAgeSec": 179460
+  },
+  {
+   "job": "leftovers-1209",
+   "what": "Job: leftovers-1209 (budget 20 credits; Producer, 2026-12-09)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "520c361c",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "main-gate-1209",
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -258,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -368,17 +368,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "a514a34d",
-   "committedAgo": "21 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-roads-look-r3",
-   "what": "stop-roads-look-r3 (user concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "538606be",
    "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
