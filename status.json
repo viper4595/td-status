@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:42:22Z",
+ "updated": "2026-12-09T16:43:10Z",
  "main": "ae7a11a6",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -14,9 +14,9 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac Manager",
@@ -30,9 +30,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -47,7 +47,7 @@
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on status-credits (RECEIVED)",
+   "role": "working on status-credits (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -61,7 +61,7 @@
    "state": "running",
    "commit": "050cfb5a",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 92
+   "logAgeSec": 139
   },
   {
    "job": "stop-chest",
@@ -71,8 +71,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "f3542518",
-   "committedAgo": "34 minutes ago",
-   "logAgeSec": 2060
+   "committedAgo": "35 minutes ago",
+   "logAgeSec": 2107
   },
   {
    "job": "stop-street-layout",
@@ -82,8 +82,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "5b9c14ae",
-   "committedAgo": "22 minutes ago",
-   "logAgeSec": 1306
+   "committedAgo": "23 minutes ago",
+   "logAgeSec": 1354
   },
   {
    "job": "meta-starter-evidence",
@@ -171,7 +171,18 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 71259
+   "logAgeSec": 71306
+  },
+  {
+   "job": "track-obstacles",
+   "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows sub-agent",
+   "state": "done",
+   "commit": "ae7a11a6",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": 91
   },
   {
    "job": "location-tonight",
@@ -182,7 +193,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 8528
+   "logAgeSec": 8575
   },
   {
    "job": "status-local-agents",
@@ -193,7 +204,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 5693
+   "logAgeSec": 5741
   },
   {
    "job": "stop-fence-line",
@@ -204,7 +215,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 7200
+   "logAgeSec": 7248
   },
   {
    "job": "camp-r1",
@@ -215,7 +226,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176157
+   "logAgeSec": 176204
   },
   {
    "job": "gun-feel-audit",
@@ -226,18 +237,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 182513
-  },
-  {
-   "job": "track-obstacles",
-   "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "e018d902",
-   "committedAgo": "21 minutes ago",
-   "logAgeSec": null
+   "logAgeSec": 182560
   },
   {
    "job": "leftovers-1209",
@@ -258,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
@@ -269,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ab3d75c1",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
@@ -380,6 +380,17 @@
    "state": "done",
    "commit": "740845e7",
    "committedAgo": "21 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "car-upgrades-ui-r2",
+   "what": "car-upgrades-ui-r2: dome toggle button + upgrade readability (flag --car-upgrades stays OFF)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "a514a34d",
+   "committedAgo": "22 hours ago",
    "logAgeSec": null
   }
  ]
