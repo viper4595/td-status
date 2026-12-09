@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:22:38Z",
+ "updated": "2026-12-09T16:23:21Z",
  "main": "6f198345",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,47 +14,36 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 53,
+   "ageMin": 54,
    "role": "idle",
-   "state": "SILENT, last seen 53 min ago"
+   "state": "SILENT, last seen 54 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "stop-chest",
-   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows sub-agent running",
-   "state": "running",
-   "commit": "f3542518",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 877
-  },
   {
    "job": "stop-street-layout",
    "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
@@ -63,8 +52,19 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "5b9c14ae",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 123
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 166
+  },
+  {
+   "job": "stop-chest",
+   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows sub-agent",
+   "state": "idle",
+   "commit": "f3542518",
+   "committedAgo": "15 minutes ago",
+   "logAgeSec": 920
   },
   {
    "job": "meta-starter-evidence",
@@ -152,7 +152,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 70077
+   "logAgeSec": 70120
   },
   {
    "job": "location-tonight",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 7345
+   "logAgeSec": 7388
   },
   {
    "job": "status-local-agents",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "75 minutes ago",
-   "logAgeSec": 4510
+   "committedAgo": "76 minutes ago",
+   "logAgeSec": 4553
   },
   {
    "job": "stop-fence-line",
@@ -185,7 +185,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 6018
+   "logAgeSec": 6061
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174973
+   "logAgeSec": 175016
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 181328
+   "logAgeSec": 181371
   },
   {
    "job": "leftovers-1209",
@@ -217,7 +217,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "520c361c",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ab3d75c1",
-   "committedAgo": "65 minutes ago",
+   "committedAgo": "66 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "82 minutes ago",
+   "committedAgo": "83 minutes ago",
    "logAgeSec": null
   },
   {
