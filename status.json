@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T15:08:43Z",
- "main": "9efddbb8",
- "kiroSessions": 5,
+ "updated": "2026-12-09T15:09:25Z",
+ "main": "5c323789",
+ "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
   {
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on dome-bot (CLAIMED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on main-gate-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
@@ -41,14 +41,6 @@
    "ageMin": 180,
    "role": "idle",
    "state": "SILENT, last seen 180 min ago"
-  },
-  {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 0,
-   "role": "working on stalker-orb-gold",
-   "state": "running"
   },
   {
    "who": "Windows Model Art",
@@ -67,9 +59,9 @@
    "progress": 0.3,
    "owner": "Windows Model Art",
    "state": "running",
-   "commit": "8c22c600",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 615
+   "commit": "52278aa1",
+   "committedAgo": "10 seconds ago",
+   "logAgeSec": 10
   },
   {
    "job": "dome-bot",
@@ -79,8 +71,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 438
+   "committedAgo": "8 min ago",
+   "logAgeSec": 480
   },
   {
    "job": "main-gate-1209",
@@ -90,8 +82,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 87
+   "committedAgo": "2 min ago",
+   "logAgeSec": 129
   },
   {
    "job": "meta-starter-evidence",
@@ -179,7 +171,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65642
+   "logAgeSec": 65685
   },
   {
    "job": "location-tonight",
@@ -190,7 +182,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "49 minutes ago",
-   "logAgeSec": 2910
+   "logAgeSec": 2952
   },
   {
    "job": "status-local-agents",
@@ -200,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "75 seconds ago",
-   "logAgeSec": 75
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": 118
   },
   {
    "job": "stop-fence-line",
@@ -211,8 +203,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "26 minutes ago",
-   "logAgeSec": 1583
+   "committedAgo": "27 minutes ago",
+   "logAgeSec": 1625
   },
   {
    "job": "camp-r1",
@@ -223,7 +215,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 170538
+   "logAgeSec": 170580
   },
   {
    "job": "gun-feel-audit",
@@ -234,7 +226,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176893
+   "logAgeSec": 176936
   },
   {
    "job": "gore-r2",
@@ -244,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
