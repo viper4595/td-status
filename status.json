@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:26:51Z",
+ "updated": "2026-12-09T15:27:34Z",
  "main": "ebe5e404",
  "kiroSessions": 5,
  "kiroMax": 5,
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "working on leftovers-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "idle",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 19,
-   "role": "working on main-gate-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 19 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -69,7 +69,7 @@
    "state": "running",
    "commit": "11590267",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 95
+   "logAgeSec": 139
   },
   {
    "job": "stop-street-layout",
@@ -80,18 +80,7 @@
    "state": "running",
    "commit": "028ce6de",
    "committedAgo": "5 minutes ago",
-   "logAgeSec": 279
-  },
-  {
-   "job": "main-gate-1209",
-   "what": "Job: main-gate-1209 (budget 25 credits; Producer, 2026-12-09)",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Mac UI Systems",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1175
+   "logAgeSec": 323
   },
   {
    "job": "leftovers-1209",
@@ -101,8 +90,19 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 418
+   "committedAgo": "7 min ago",
+   "logAgeSec": 461
+  },
+  {
+   "job": "main-gate-1209",
+   "what": "Job: main-gate-1209 (budget 25 credits; Producer, 2026-12-09)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "meta-starter-evidence",
@@ -168,7 +168,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 66730
+   "logAgeSec": 66773
   },
   {
    "job": "location-tonight",
@@ -179,7 +179,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "67 minutes ago",
-   "logAgeSec": 3998
+   "logAgeSec": 4042
   },
   {
    "job": "status-local-agents",
@@ -189,8 +189,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "19 minutes ago",
-   "logAgeSec": 1163
+   "committedAgo": "20 minutes ago",
+   "logAgeSec": 1207
   },
   {
    "job": "stop-fence-line",
@@ -201,7 +201,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "45 minutes ago",
-   "logAgeSec": 2671
+   "logAgeSec": 2714
   },
   {
    "job": "camp-r1",
@@ -212,7 +212,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 171626
+   "logAgeSec": 171670
   },
   {
    "job": "gun-feel-audit",
@@ -223,7 +223,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 177982
+   "logAgeSec": 178025
   },
   {
    "job": "dome-bot",
@@ -244,7 +244,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "26 minutes ago",
+   "committedAgo": "27 minutes ago",
    "logAgeSec": null
   },
   {
