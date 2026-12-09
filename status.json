@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:00:12Z",
+ "updated": "2026-12-09T15:00:55Z",
  "main": "2581a984",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 23,
-   "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 23 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 171,
+   "ageMin": 172,
    "role": "idle",
-   "state": "SILENT, last seen 171 min ago"
+   "state": "SILENT, last seen 172 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -61,22 +61,22 @@
    "state": "running",
    "commit": "8c22c600",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 104
-  },
-  {
-   "job": "gore-r2",
-   "what": "Job: gore-r2 (budget 40 credits; Producer, 2026-12-09, open items of gore-pass / gore-settings, Mac Gameplay handoff 2026-12-09)",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Mac Gameplay",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1385
+   "logAgeSec": 147
   },
   {
    "job": "dome-bot",
    "what": "Job: dome-bot (budget 30 credits; Producer, 2026-12-09, open item of car-upgrades-rows-r2)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "gore-r2",
+   "what": "Job: gore-r2 (budget 40 credits; Producer, 2026-12-09, open items of gore-pass / gore-settings, Mac Gameplay handoff 2026-12-09)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -171,7 +171,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65132
+   "logAgeSec": 65174
   },
   {
    "job": "location-tonight",
@@ -181,8 +181,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "40 minutes ago",
-   "logAgeSec": 2399
+   "committedAgo": "41 minutes ago",
+   "logAgeSec": 2442
   },
   {
    "job": "status-local-agents",
@@ -192,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "2581a984",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 137
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 180
   },
   {
    "job": "stop-fence-line",
@@ -203,8 +203,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 1072
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 1115
   },
   {
    "job": "camp-r1",
@@ -215,7 +215,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 170027
+   "logAgeSec": 170070
   },
   {
    "job": "gun-feel-audit",
@@ -226,7 +226,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176383
+   "logAgeSec": 176425
   },
   {
    "job": "stalker-spit",
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
