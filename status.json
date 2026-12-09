@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T15:12:58Z",
- "main": "bf16b82e",
- "kiroSessions": 4,
+ "updated": "2026-12-09T15:13:42Z",
+ "main": "5a844f44",
+ "kiroSessions": 5,
  "kiroMax": 5,
  "agents": [
   {
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "working on dome-bot (CLAIMED)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "working on main-gate-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows Manager",
@@ -41,6 +41,14 @@
    "ageMin": 184,
    "role": "idle",
    "state": "SILENT, last seen 184 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "working on stop-chest",
+   "state": "running"
   },
   {
    "who": "Windows Model Art",
@@ -55,13 +63,13 @@
   {
    "job": "stop-chest",
    "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows sub-agent running",
+   "stage": "claimed",
+   "progress": 0.1,
+   "owner": "Windows Gameplay",
    "state": "running",
-   "commit": "bf16b82e",
-   "committedAgo": "9 seconds ago",
-   "logAgeSec": 4
+   "commit": "b5a922e3",
+   "committedAgo": "28 seconds ago",
+   "logAgeSec": 28
   },
   {
    "job": "stop-street-layout",
@@ -72,7 +80,7 @@
    "state": "running",
    "commit": "52278aa1",
    "committedAgo": "4 minutes ago",
-   "logAgeSec": 223
+   "logAgeSec": 267
   },
   {
    "job": "dome-bot",
@@ -82,8 +90,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 693
+   "committedAgo": "12 min ago",
+   "logAgeSec": 737
   },
   {
    "job": "main-gate-1209",
@@ -93,8 +101,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 342
+   "committedAgo": "6 min ago",
+   "logAgeSec": 386
   },
   {
    "job": "meta-starter-evidence",
@@ -160,7 +168,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65897
+   "logAgeSec": 65941
   },
   {
    "job": "location-tonight",
@@ -171,7 +179,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "53 minutes ago",
-   "logAgeSec": 3165
+   "logAgeSec": 3209
   },
   {
    "job": "status-local-agents",
@@ -182,7 +190,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "6 minutes ago",
-   "logAgeSec": 331
+   "logAgeSec": 375
   },
   {
    "job": "stop-fence-line",
@@ -193,7 +201,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "31 minutes ago",
-   "logAgeSec": 1838
+   "logAgeSec": 1882
   },
   {
    "job": "camp-r1",
@@ -204,7 +212,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 170793
+   "logAgeSec": 170837
   },
   {
    "job": "gun-feel-audit",
@@ -215,7 +223,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 177149
+   "logAgeSec": 177193
   },
   {
    "job": "gore-r2",
@@ -225,7 +233,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +244,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
