@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:42:05Z",
+ "updated": "2026-12-09T14:42:47Z",
  "main": "d166e661",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,17 +14,17 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -38,9 +38,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 153,
+   "ageMin": 154,
    "role": "idle",
-   "state": "SILENT, last seen 153 min ago"
+   "state": "SILENT, last seen 154 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "11 minutes ago",
-   "logAgeSec": 65
+   "committedAgo": "12 minutes ago",
+   "logAgeSec": 108
   },
   {
    "job": "stop-rail-houses",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "31 min ago",
-   "logAgeSec": 1868
+   "logAgeSec": 1910
   },
   {
    "job": "gore-r2",
@@ -74,8 +74,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 298
+   "committedAgo": "5 min ago",
+   "logAgeSec": 340
   },
   {
    "job": "dome-bot",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 64045
+   "logAgeSec": 64088
   },
   {
    "job": "location-tonight",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "22 minutes ago",
-   "logAgeSec": 1313
+   "committedAgo": "23 minutes ago",
+   "logAgeSec": 1355
   },
   {
    "job": "stop-fence-line",
@@ -183,9 +183,9 @@
    "progress": 1.0,
    "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "15f03578",
-   "committedAgo": "9 minutes ago",
-   "logAgeSec": 3
+   "commit": "65a1dbfd",
+   "committedAgo": "28 seconds ago",
+   "logAgeSec": 28
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168940
+   "logAgeSec": 168983
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175296
+   "logAgeSec": 175338
   },
   {
    "job": "scene-forest-halt",
