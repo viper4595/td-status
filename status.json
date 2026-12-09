@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:27:16Z",
- "main": "42e7cbdb",
+ "updated": "2026-12-09T14:27:58Z",
+ "main": "27d774cb",
  "kiroSessions": 2,
  "kiroMax": 5,
  "agents": [
@@ -22,17 +22,17 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 16,
+   "ageMin": 17,
    "role": "working on stop-rail-houses (CHECKPOINT)",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 138,
+   "ageMin": 139,
    "role": "idle",
-   "state": "SILENT, last seen 138 min ago"
+   "state": "SILENT, last seen 139 min ago"
   }
  ],
  "jobs": [
@@ -44,8 +44,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "16 min ago",
-   "logAgeSec": 979
+   "committedAgo": "17 min ago",
+   "logAgeSec": 1021
   },
   {
    "job": "meta-starter-evidence",
@@ -133,7 +133,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63157
+   "logAgeSec": 63199
   },
   {
    "job": "location-tonight",
@@ -143,8 +143,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 425
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 466
   },
   {
    "job": "camp-r1",
@@ -155,7 +155,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168051
+   "logAgeSec": 168093
   },
   {
    "job": "gun-feel-audit",
@@ -166,7 +166,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174407
+   "logAgeSec": 174449
   },
   {
    "job": "stop-fence-line",
