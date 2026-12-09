@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:44:12Z",
- "main": "edee1f56",
+ "updated": "2026-12-09T14:44:54Z",
+ "main": "a1223813",
  "kiroSessions": 3,
  "kiroMax": 5,
  "agents": [
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 33,
-   "role": "working on stop-rail-houses (CHECKPOINT)",
-   "state": "ALIVE, last seen 33 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 155,
+   "ageMin": 156,
    "role": "idle",
-   "state": "SILENT, last seen 155 min ago"
+   "state": "SILENT, last seen 156 min ago"
   }
  ],
  "jobs": [
@@ -52,19 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 192
-  },
-  {
-   "job": "stop-rail-houses",
-   "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac Model Art",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "33 min ago",
-   "logAgeSec": 1995
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 234
   },
   {
    "job": "gore-r2",
@@ -75,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 425
+   "logAgeSec": 467
   },
   {
    "job": "dome-bot",
@@ -144,6 +133,17 @@
    "logAgeSec": null
   },
   {
+   "job": "stop-rail-houses",
+   "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "train-ram-r2",
    "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
    "stage": "queued",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 64172
+   "logAgeSec": 64214
   },
   {
    "job": "location-tonight",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": 1439
+   "committedAgo": "25 minutes ago",
+   "logAgeSec": 1481
   },
   {
    "job": "stop-fence-line",
@@ -184,8 +184,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 112
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 154
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 169067
+   "logAgeSec": 169109
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175422
+   "logAgeSec": 175464
   },
   {
    "job": "scene-forest-halt",
