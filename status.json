@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:07:29Z",
+ "updated": "2026-12-09T16:08:12Z",
  "main": "fa2f40b6",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,9 +14,9 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-obstacles (CHECKPOINT)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
@@ -30,9 +30,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 238,
+   "ageMin": 239,
    "role": "idle",
-   "state": "SILENT, last seen 238 min ago"
+   "state": "SILENT, last seen 239 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -53,6 +53,17 @@
  ],
  "jobs": [
   {
+   "job": "stop-chest",
+   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows Gameplay",
+   "state": "running",
+   "commit": "f3542518",
+   "committedAgo": "12 seconds ago",
+   "logAgeSec": 12
+  },
+  {
    "job": "track-obstacles",
    "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
    "stage": "working",
@@ -60,19 +71,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 33
-  },
-  {
-   "job": "stop-chest",
-   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows Gameplay",
-   "state": "idle",
-   "commit": "11590267",
-   "committedAgo": "42 minutes ago",
-   "logAgeSec": 2534
+   "committedAgo": "1 min ago",
+   "logAgeSec": 76
   },
   {
    "job": "stop-street-layout",
@@ -82,8 +82,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "0e9b00d2",
-   "committedAgo": "16 minutes ago",
-   "logAgeSec": 981
+   "committedAgo": "17 minutes ago",
+   "logAgeSec": 1024
   },
   {
    "job": "meta-starter-evidence",
@@ -160,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 69168
+   "logAgeSec": 69211
   },
   {
    "job": "location-tonight",
@@ -171,7 +171,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 6436
+   "logAgeSec": 6479
   },
   {
    "job": "status-local-agents",
@@ -181,8 +181,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "60 minutes ago",
-   "logAgeSec": 3602
+   "committedAgo": "61 minutes ago",
+   "logAgeSec": 3645
   },
   {
    "job": "stop-fence-line",
@@ -192,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "85 minutes ago",
-   "logAgeSec": 5109
+   "committedAgo": "86 minutes ago",
+   "logAgeSec": 5152
   },
   {
    "job": "camp-r1",
@@ -204,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174064
+   "logAgeSec": 174107
   },
   {
    "job": "gun-feel-audit",
@@ -215,7 +215,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 180420
+   "logAgeSec": 180463
   },
   {
    "job": "leftovers-1209",
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -247,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ab3d75c1",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -269,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "73 minutes ago",
+   "committedAgo": "74 minutes ago",
    "logAgeSec": null
   },
   {
