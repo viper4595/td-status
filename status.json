@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:08:12Z",
+ "updated": "2026-12-09T16:08:55Z",
  "main": "fa2f40b6",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on track-obstacles (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on track-obstacles (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 38,
+   "ageMin": 39,
    "role": "idle",
-   "state": "SILENT, last seen 38 min ago"
+   "state": "SILENT, last seen 39 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 239,
+   "ageMin": 240,
    "role": "idle",
-   "state": "SILENT, last seen 239 min ago"
+   "state": "SILENT, last seen 240 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -60,19 +60,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "f3542518",
-   "committedAgo": "12 seconds ago",
-   "logAgeSec": 12
-  },
-  {
-   "job": "track-obstacles",
-   "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac Gameplay",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 76
+   "committedAgo": "55 seconds ago",
+   "logAgeSec": 55
   },
   {
    "job": "stop-street-layout",
@@ -80,10 +69,21 @@
    "stage": "reporting",
    "progress": 0.7,
    "owner": "Windows Model Art",
-   "state": "idle",
-   "commit": "0e9b00d2",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 1024
+   "state": "running",
+   "commit": "14e988f7",
+   "committedAgo": "3 seconds ago",
+   "logAgeSec": 3
+  },
+  {
+   "job": "track-obstacles",
+   "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Gameplay",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 28
   },
   {
    "job": "meta-starter-evidence",
@@ -160,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 69211
+   "logAgeSec": 69255
   },
   {
    "job": "location-tonight",
@@ -171,7 +171,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 6479
+   "logAgeSec": 6523
   },
   {
    "job": "status-local-agents",
@@ -182,7 +182,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "61 minutes ago",
-   "logAgeSec": 3645
+   "logAgeSec": 3688
   },
   {
    "job": "stop-fence-line",
@@ -192,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "86 minutes ago",
-   "logAgeSec": 5152
+   "committedAgo": "87 minutes ago",
+   "logAgeSec": 5196
   },
   {
    "job": "camp-r1",
@@ -204,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174107
+   "logAgeSec": 174151
   },
   {
    "job": "gun-feel-audit",
@@ -215,7 +215,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 180463
+   "logAgeSec": 180506
   },
   {
    "job": "leftovers-1209",
@@ -225,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "520c361c",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -247,7 +247,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ab3d75c1",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
@@ -258,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
@@ -269,7 +269,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
