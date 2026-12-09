@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:01:37Z",
- "main": "2581a984",
+ "updated": "2026-12-09T15:02:20Z",
+ "main": "2686e4e3",
  "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
@@ -22,17 +22,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 172,
+   "ageMin": 173,
    "role": "idle",
-   "state": "SILENT, last seen 172 min ago"
+   "state": "SILENT, last seen 173 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -60,8 +60,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "8c22c600",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 189
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 232
   },
   {
    "job": "dome-bot",
@@ -72,18 +72,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 12
-  },
-  {
-   "job": "gore-r2",
-   "what": "Job: gore-r2 (budget 40 credits; Producer, 2026-12-09, open items of gore-pass / gore-settings, Mac Gameplay handoff 2026-12-09)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 55
   },
   {
    "job": "meta-starter-evidence",
@@ -171,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65217
+   "logAgeSec": 65259
   },
   {
    "job": "location-tonight",
@@ -181,8 +170,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "41 minutes ago",
-   "logAgeSec": 2484
+   "committedAgo": "42 minutes ago",
+   "logAgeSec": 2527
   },
   {
    "job": "status-local-agents",
@@ -193,7 +182,7 @@
    "state": "done",
    "commit": "2581a984",
    "committedAgo": "4 minutes ago",
-   "logAgeSec": 223
+   "logAgeSec": 265
   },
   {
    "job": "stop-fence-line",
@@ -203,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "19 minutes ago",
-   "logAgeSec": 1157
+   "committedAgo": "20 minutes ago",
+   "logAgeSec": 1200
   },
   {
    "job": "camp-r1",
@@ -215,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 170112
+   "logAgeSec": 170155
   },
   {
    "job": "gun-feel-audit",
@@ -226,7 +215,18 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176468
+   "logAgeSec": 176510
+  },
+  {
+   "job": "gore-r2",
+   "what": "Job: gore-r2 (budget 40 credits; Producer, 2026-12-09, open items of gore-pass / gore-settings, Mac Gameplay handoff 2026-12-09)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "734440ab",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "stalker-spit",
@@ -368,17 +368,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "0b22d9a9",
-   "committedAgo": "21 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-roads-look-r2",
-   "what": "stop-roads-look-r2 (user concept, BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png, ..._b_crossing.png)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "098e2c80",
    "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
