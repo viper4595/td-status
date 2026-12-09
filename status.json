@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T14:53:48Z",
- "main": "e17acc0c",
- "kiroSessions": 6,
+ "updated": "2026-12-09T14:54:31Z",
+ "main": "03a31e75",
+ "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
   {
@@ -14,25 +14,17 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 16,
+   "ageMin": 17,
    "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 9,
-   "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Windows Manager",
@@ -57,28 +49,9 @@
    "ageMin": 0,
    "role": "working on stop-street-layout",
    "state": "running"
-  },
-  {
-   "who": "Windows UI Systems",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 0,
-   "role": "working on status-stopped-peers",
-   "state": "running"
   }
  ],
  "jobs": [
-  {
-   "job": "stalker-spit",
-   "what": "Job: stalker-spit (budget 40 credits; Producer, 2026-12-09, from producer-2026-12-08 handoff)",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows Gameplay",
-   "state": "running",
-   "commit": "3f901d3c",
-   "committedAgo": "23 minutes ago",
-   "logAgeSec": 768
-  },
   {
    "job": "stop-street-layout",
    "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
@@ -87,8 +60,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "31fb74b1",
-   "committedAgo": "8 minutes ago",
-   "logAgeSec": 271
+   "committedAgo": "9 minutes ago",
+   "logAgeSec": 314
   },
   {
    "job": "gore-r2",
@@ -98,8 +71,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "16 min ago",
-   "logAgeSec": 1001
+   "committedAgo": "17 min ago",
+   "logAgeSec": 1044
   },
   {
    "job": "dome-bot",
@@ -198,7 +171,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 64747
+   "logAgeSec": 64791
   },
   {
    "job": "location-tonight",
@@ -209,7 +182,18 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "34 minutes ago",
-   "logAgeSec": 2015
+   "logAgeSec": 2058
+  },
+  {
+   "job": "stalker-spit",
+   "what": "Job: stalker-spit (budget 40 credits; Producer, 2026-12-09, from producer-2026-12-08 handoff)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows sub-agent",
+   "state": "done",
+   "commit": "b409baef",
+   "committedAgo": "21 seconds ago",
+   "logAgeSec": 21
   },
   {
    "job": "stop-fence-line",
@@ -219,19 +203,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "11 minutes ago",
-   "logAgeSec": 688
-  },
-  {
-   "job": "status-local-agents",
-   "what": "Job: status-local-agents (budget 15 credits; Producer, 2026-12-09)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows sub-agent",
-   "state": "done",
-   "commit": "51018881",
-   "committedAgo": "37 seconds ago",
-   "logAgeSec": 37
+   "committedAgo": "12 minutes ago",
+   "logAgeSec": 731
   },
   {
    "job": "camp-r1",
@@ -242,7 +215,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 169643
+   "logAgeSec": 169687
   },
   {
    "job": "gun-feel-audit",
@@ -253,7 +226,18 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175999
+   "logAgeSec": 176042
+  },
+  {
+   "job": "status-local-agents",
+   "what": "Job: status-local-agents (budget 15 credits; Producer, 2026-12-09)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "8b04be7d",
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "scene-forest-halt",
@@ -396,17 +380,6 @@
    "state": "done",
    "commit": "098e2c80",
    "committedAgo": "20 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "windows-ai3d-buildtools",
-   "what": "Job: windows-ai3d-buildtools (Model/Art, Windows worker; budget 40 credits; branch pc/windows-ai3d-buildtools; user approved the...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "647b042a",
-   "committedAgo": "21 hours ago",
    "logAgeSec": null
   }
  ]
