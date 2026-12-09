@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:45:37Z",
+ "updated": "2026-12-09T14:46:20Z",
  "main": "1a87ec81",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,17 +14,17 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 0,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -38,9 +38,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 156,
+   "ageMin": 157,
    "role": "idle",
-   "state": "SILENT, last seen 156 min ago"
+   "state": "SILENT, last seen 157 min ago"
   }
  ],
  "jobs": [
@@ -52,19 +52,19 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 276
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 320
   },
   {
    "job": "stop-street-layout",
    "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
-   "stage": "claimed",
-   "progress": 0.1,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "31fb74b1",
-   "committedAgo": "7 seconds ago",
-   "logAgeSec": 7
+   "committedAgo": "51 seconds ago",
+   "logAgeSec": 5
   },
   {
    "job": "gore-r2",
@@ -74,8 +74,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 510
+   "committedAgo": "9 min ago",
+   "logAgeSec": 553
   },
   {
    "job": "dome-bot",
@@ -174,7 +174,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 64256
+   "logAgeSec": 64299
   },
   {
    "job": "location-tonight",
@@ -184,8 +184,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "25 minutes ago",
-   "logAgeSec": 1523
+   "committedAgo": "26 minutes ago",
+   "logAgeSec": 1567
   },
   {
    "job": "stop-fence-line",
@@ -195,8 +195,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 197
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 240
   },
   {
    "job": "camp-r1",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 169152
+   "logAgeSec": 169195
   },
   {
    "job": "gun-feel-audit",
@@ -218,7 +218,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175507
+   "logAgeSec": 175551
   },
   {
    "job": "scene-forest-halt",
