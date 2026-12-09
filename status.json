@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:30:02Z",
- "main": "27d774cb",
+ "updated": "2026-12-09T14:30:45Z",
+ "main": "7f44c96d",
  "kiroSessions": 2,
  "kiroMax": 5,
  "agents": [
@@ -30,12 +30,23 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 141,
+   "ageMin": 142,
    "role": "idle",
-   "state": "SILENT, last seen 141 min ago"
+   "state": "SILENT, last seen 142 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "stalker-spit",
+   "what": "Job: stalker-spit (budget 40 credits; Producer, 2026-12-09, from producer-2026-12-08 handoff)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows sub-agent running",
+   "state": "running",
+   "commit": "7f44c96d",
+   "committedAgo": "33 seconds ago",
+   "logAgeSec": 17
+  },
   {
    "job": "stop-rail-houses",
    "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
@@ -45,7 +56,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1145
+   "logAgeSec": 1188
   },
   {
    "job": "meta-starter-evidence",
@@ -92,17 +103,6 @@
    "logAgeSec": null
   },
   {
-   "job": "scene-forest-halt",
-   "what": "scene-forest-halt (design: docs/design/biomes.md job 3; builds on scene-recipe --scenes, TrainScenes row forest_halt, the...",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-chest",
    "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
    "stage": "queued",
@@ -133,7 +133,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63323
+   "logAgeSec": 63364
   },
   {
    "job": "location-tonight",
@@ -143,8 +143,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 591
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 632
   },
   {
    "job": "camp-r1",
@@ -155,7 +155,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168217
+   "logAgeSec": 168259
   },
   {
    "job": "gun-feel-audit",
@@ -166,7 +166,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174573
+   "logAgeSec": 174615
   },
   {
    "job": "stop-fence-line",
@@ -177,6 +177,17 @@
    "state": "done",
    "commit": "6b301ed5",
    "committedAgo": "21 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-forest-halt",
+   "what": "scene-forest-halt (design: docs/design/biomes.md job 3; builds on scene-recipe --scenes, TrainScenes row forest_halt, the...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "9d842aa1",
+   "committedAgo": "18 hours ago",
    "logAgeSec": null
   },
   {
@@ -308,17 +319,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "098e2c80",
-   "committedAgo": "20 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "windows-ai3d-buildtools",
-   "what": "Job: windows-ai3d-buildtools (Model/Art, Windows worker; budget 40 credits; branch pc/windows-ai3d-buildtools; user approved the...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "647b042a",
    "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
