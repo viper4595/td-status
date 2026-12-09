@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:12:14Z",
- "main": "5c323789",
+ "updated": "2026-12-09T15:12:58Z",
+ "main": "bf16b82e",
  "kiroSessions": 4,
  "kiroMax": 5,
  "agents": [
@@ -14,33 +14,33 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 10,
+   "ageMin": 11,
    "role": "working on dome-bot (CLAIMED)",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on main-gate-1209 (CLAIMED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 183,
+   "ageMin": 184,
    "role": "idle",
-   "state": "SILENT, last seen 183 min ago"
+   "state": "SILENT, last seen 184 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -53,6 +53,17 @@
  ],
  "jobs": [
   {
+   "job": "stop-chest",
+   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows sub-agent running",
+   "state": "running",
+   "commit": "bf16b82e",
+   "committedAgo": "9 seconds ago",
+   "logAgeSec": 4
+  },
+  {
    "job": "stop-street-layout",
    "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
    "stage": "working",
@@ -60,8 +71,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "52278aa1",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 179
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 223
   },
   {
    "job": "dome-bot",
@@ -71,8 +82,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 649
+   "committedAgo": "11 min ago",
+   "logAgeSec": 693
   },
   {
    "job": "main-gate-1209",
@@ -82,8 +93,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 298
+   "committedAgo": "5 min ago",
+   "logAgeSec": 342
   },
   {
    "job": "meta-starter-evidence",
@@ -130,30 +141,8 @@
    "logAgeSec": null
   },
   {
-   "job": "stop-chest",
-   "what": "Reward chest at stops that opens after the last wave, replacing the auto reward pop-up",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-rail-houses",
    "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "train-ram-r2",
-   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -171,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65854
+   "logAgeSec": 65897
   },
   {
    "job": "location-tonight",
@@ -181,8 +170,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "52 minutes ago",
-   "logAgeSec": 3122
+   "committedAgo": "53 minutes ago",
+   "logAgeSec": 3165
   },
   {
    "job": "status-local-agents",
@@ -192,8 +181,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "5 minutes ago",
-   "logAgeSec": 287
+   "committedAgo": "6 minutes ago",
+   "logAgeSec": 331
   },
   {
    "job": "stop-fence-line",
@@ -203,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "30 minutes ago",
-   "logAgeSec": 1795
+   "committedAgo": "31 minutes ago",
+   "logAgeSec": 1838
   },
   {
    "job": "camp-r1",
@@ -215,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 170750
+   "logAgeSec": 170793
   },
   {
    "job": "gun-feel-audit",
@@ -226,7 +215,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 177105
+   "logAgeSec": 177149
   },
   {
    "job": "gore-r2",
@@ -236,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -247,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
