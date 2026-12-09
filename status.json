@@ -1,140 +1,99 @@
 {
- "updated": "2026-12-07T18:38:00Z",
- "main": "2653c858",
+ "updated": "2026-12-09T14:25:14Z",
+ "main": "7be8d8f1",
  "kiroSessions": 2,
  "kiroMax": 5,
  "agents": [
   {
-   "who": "Producer (Claude, cloud)",
+   "who": "Producer (Kiro IDE)",
    "role": "plans, starts jobs, reviews, merges",
-   "machine": "Cloud",
+   "machine": "Windows",
    "state": "active"
   },
   {
-   "who": "Director (Claude, cloud)",
-   "role": "design decisions (memos in docs/design)",
-   "machine": "Cloud",
-   "state": "active (stops-first, biomes, train-home, gun-feel memos 2026-12-07)"
-  },
-  {
-   "who": "Kiro Local Gameplay Sonnet",
+   "who": "Mac Manager",
    "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 75,
-   "role": "working on mac-shutdown (BLOCKED)",
-   "state": "SILENT, last seen 75 min ago"
-  },
-  {
-   "who": "Kiro Local Gameplay Sonnet",
-   "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 20,
-   "role": "working on gun-feel-levers (CHECKPOINT)",
-   "state": "ALIVE, last seen 20 min ago"
-  },
-  {
-   "who": "Kiro Local Model Art Blender Sonnet",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 81,
-   "role": "working on wrapup (RECEIVED)",
-   "state": "SILENT, last seen 81 min ago"
-  },
-  {
-   "who": "Kiro Local Model Art Blender Sonnet",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 9,
-   "role": "working on win-shutdown (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
-  },
-  {
-   "who": "Kiro Local Model Art Sonnet",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 81,
-   "role": "working on trellis2-mac-poc (CLAIMED)",
-   "state": "SILENT, last seen 81 min ago"
-  },
-  {
-   "who": "Kiro Local UI Systems Sonnet",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 2995,
+   "ageMin": 18,
    "role": "idle",
-   "state": "SILENT, last seen 2995 min ago"
+   "state": "ALIVE, last seen 18 min ago"
+  },
+  {
+   "who": "Mac Model Art",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 14,
+   "role": "working on stop-rail-houses (CHECKPOINT)",
+   "state": "ALIVE, last seen 14 min ago"
+  },
+  {
+   "who": "Windows Manager",
+   "machine": "Windows",
+   "live": "SILENT",
+   "ageMin": 136,
+   "role": "idle",
+   "state": "SILENT, last seen 136 min ago"
   }
  ],
  "jobs": [
   {
-   "job": "crew-rebalance",
-   "what": "Teach bots to rescue and assign crew, tune crew numbers so the crew-rule-on game reaches the win-rate targets",
+   "job": "stop-rail-houses",
+   "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
    "stage": "working",
    "progress": 0.5,
-   "owner": "Kiro Local Gameplay Sonnet",
+   "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "137 min ago",
-   "logAgeSec": 8263
-  },
-  {
-   "job": "gun-feel-levers",
-   "what": "Do (flag --gunfeel, default OFF until the user approves the clips; no soak, numbers unchanged)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Kiro Local Gameplay Sonnet (Window)",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1203
-  },
-  {
-   "job": "stop-fence-line",
-   "what": "Do",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Kiro Local Model Art Blender Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "108 min ago",
-   "logAgeSec": 6497
-  },
-  {
-   "job": "trellis2-mac-poc",
-   "what": "Do",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Sonnet",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "94 min ago",
-   "logAgeSec": 5671
-  },
-  {
-   "job": "stalker-face-r4",
-   "what": "Do",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Blender Sonnet (Window)",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "59 min ago",
-   "logAgeSec": 3595
-  },
-  {
-   "job": "train-ram-r2",
-   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
-   "stage": "blocked",
-   "progress": 0.2,
-   "owner": "Kiro Local Model Art Blender Sonnet",
-   "state": "blocked",
-   "commit": "",
-   "committedAgo": "242 min ago",
-   "logAgeSec": 14570
+   "committedAgo": "14 min ago",
+   "logAgeSec": 857
   },
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "playable-build-tonight",
+   "what": "Job: playable-build-tonight (Windows Gameplay worker; budget 30 credits; branch pc/playable-build-tonight; the user ASKED for a...",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-dalat-r1",
+   "what": "scene-dalat-r1: Da Lat pine-mist halt, first slice (parts only, no balance, no new flag unless needed)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-dalat-r2",
+   "what": "scene-dalat-r2 (target docs/reference/scenes/concept_dalat_station_a.png; r1 merged: parts + stage dalat_a)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-forest-halt",
+   "what": "scene-forest-halt (design: docs/design/biomes.md job 3; builds on scene-recipe --scenes, TrainScenes row forest_halt, the...",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -155,135 +114,212 @@
    "logAgeSec": null
   },
   {
-   "job": "agenthub-windows",
-   "what": "Do",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "c7132279",
-   "committedAgo": "41 minutes ago",
+   "job": "train-ram-r2",
+   "what": "Real 3D plough for the ram, and a root-cause fix of an early wagon-wreck in a smoke test",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
    "logAgeSec": null
   },
   {
-   "job": "ai3d-normalize-script",
-   "what": "Do",
+   "job": "hero-bot",
+   "what": "",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro worker",
+   "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "1117cd63",
-   "committedAgo": "64 minutes ago",
-   "logAgeSec": null
+   "commit": "5d1284a7",
+   "committedAgo": "18 hours ago",
+   "logAgeSec": 63036
   },
   {
-   "job": "biome-forest",
-   "what": "Do (slice 1: how the track looks while travelling through a forest; no stop layout or gameplay change)",
+   "job": "location-tonight",
+   "what": "location-tonight: ONE playable location for the user's play test tonight (2026-12-09), built ONLY from assets already in the repo",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro worker",
+   "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "75a874f4",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-ground-concept",
-   "what": "Target: the user's concept docs/reference/stops/user_concept_stop_city_2026-12-02.png",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "66814896",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gpu-vram-audit",
-   "what": "Do",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "9b22ac31",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stalker-face-r2",
-   "what": "Do",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "14febb6f",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "city-disorder",
-   "what": "Where the rows come from",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "5df909f4",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "world-grime",
-   "what": "Do (flag --grime, default OFF until the user approves; reuse the overgrown pools, no new draw-call explosion)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "e53b93b7",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
+   "commit": "74eb8384",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 303
   },
   {
    "job": "camp-r1",
    "what": "",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro worker",
+   "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "6b8892fd",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
+   "commit": "46c9d470",
+   "committedAgo": "2 days ago",
+   "logAgeSec": 167929
   },
   {
-   "job": "pace-split-exp",
+   "job": "gun-feel-audit",
    "what": "",
    "stage": "done",
    "progress": 1.0,
-   "owner": "Kiro worker",
+   "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "eece8c1a",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
+   "commit": "b0ed0908",
+   "committedAgo": "2 days ago",
+   "logAgeSec": 174285
   },
   {
-   "job": "dirty-grade",
+   "job": "stop-fence-line",
    "what": "Do",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker",
    "state": "done",
-   "commit": "c0e2bcbb",
-   "committedAgo": "3 hours ago",
+   "commit": "6b301ed5",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
-   "job": "stalker-face",
-   "what": "",
+   "job": "all-flags-smoke",
+   "what": "all-flags-smoke: every feature flag ON together (no balance, crashes and cost only)",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker",
    "state": "done",
-   "commit": "f8baf42f",
-   "committedAgo": "3 hours ago",
+   "commit": "1d917086",
+   "committedAgo": "18 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "weather-fog-rain",
+   "what": "weather-fog-rain (design: docs/design/biomes.md job 2; builds on scene-recipe, flag --scenes)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "06cf5f39",
+   "committedAgo": "18 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "gore-settings",
+   "what": "gore-settings: Gore setting + --gore default decision support (design: docs/design/hero-water-gun.md section 6)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "2d99b214",
+   "committedAgo": "18 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "hero-spray",
+   "what": "Job: hero-spray (Gameplay, Windows Gameplay worker after hero-walkway; budget 100 credits; branch claude/hero-spray)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "98cfff0e",
+   "committedAgo": "18 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-recipe",
+   "what": "scene-recipe: scene data, draw rule, route-card fields (design: docs/design/biomes.md, \"Scene recipe\" and \"Choosing scenes along...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "c3f95ce4",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "gore-pass",
+   "what": "gore-pass: readable gore (user 2026-12-08: gorier kills, I (Producer) choose the amount; design: docs/design/hero-water-gun.md...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "db8e54e9",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-rail-tiles",
+   "what": "stop-roads-look-r3 could only move near blocks to 7 m; the gravel strip between fence and first block row and the flat platform...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "740845e7",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "car-upgrades-ui-r2",
+   "what": "car-upgrades-ui-r2: dome toggle button + upgrade readability (flag --car-upgrades stays OFF)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "a514a34d",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-roads-look-r3",
+   "what": "stop-roads-look-r3 (user concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "538606be",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "car-upgrades-rows-r2",
+   "what": "car-upgrades-rows-r2: reward/shop wiring + plasma dome row (flag --car-upgrades stays OFF)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "198b2403",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "hero-walkway",
+   "what": "Job: hero-walkway (UI/Systems, Mac UI Systems worker; budget 80 credits; branch claude/hero-walkway)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "0b22d9a9",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-roads-look-r2",
+   "what": "stop-roads-look-r2 (user concept, BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png, ..._b_crossing.png)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "098e2c80",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "windows-ai3d-buildtools",
+   "what": "Job: windows-ai3d-buildtools (Model/Art, Windows worker; budget 40 credits; branch pc/windows-ai3d-buildtools; user approved the...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "647b042a",
+   "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
  ]
