@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:41:21Z",
+ "updated": "2026-12-09T14:42:05Z",
  "main": "d166e661",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 30,
+   "ageMin": 31,
    "role": "working on stop-rail-houses (CHECKPOINT)",
-   "state": "ALIVE, last seen 30 min ago"
+   "state": "ALIVE, last seen 31 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 152,
+   "ageMin": 153,
    "role": "idle",
-   "state": "SILENT, last seen 152 min ago"
+   "state": "SILENT, last seen 153 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 17
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 65
   },
   {
    "job": "stop-rail-houses",
@@ -63,8 +63,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "30 min ago",
-   "logAgeSec": 1824
+   "committedAgo": "31 min ago",
+   "logAgeSec": 1868
   },
   {
    "job": "gore-r2",
@@ -75,7 +75,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 254
+   "logAgeSec": 298
   },
   {
    "job": "dome-bot",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63996
+   "logAgeSec": 64045
   },
   {
    "job": "location-tonight",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "21 minutes ago",
-   "logAgeSec": 1264
+   "committedAgo": "22 minutes ago",
+   "logAgeSec": 1313
   },
   {
    "job": "stop-fence-line",
@@ -185,7 +185,7 @@
    "state": "done",
    "commit": "15f03578",
    "committedAgo": "9 minutes ago",
-   "logAgeSec": 0
+   "logAgeSec": 3
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168894
+   "logAgeSec": 168940
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175250
+   "logAgeSec": 175296
   },
   {
    "job": "scene-forest-halt",
