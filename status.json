@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:58:04Z",
+ "updated": "2026-12-09T14:58:46Z",
  "main": "2581a984",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -14,25 +14,25 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 20,
+   "ageMin": 21,
    "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 169,
+   "ageMin": 170,
    "role": "idle",
-   "state": "SILENT, last seen 169 min ago"
+   "state": "SILENT, last seen 170 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -59,9 +59,9 @@
    "progress": 0.3,
    "owner": "Windows Model Art",
    "state": "running",
-   "commit": "31fb74b1",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 527
+   "commit": "8c22c600",
+   "committedAgo": "19 seconds ago",
+   "logAgeSec": 19
   },
   {
    "job": "gore-r2",
@@ -71,8 +71,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1257
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1299
   },
   {
    "job": "dome-bot",
@@ -171,7 +171,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 65003
+   "logAgeSec": 65046
   },
   {
    "job": "location-tonight",
@@ -181,19 +181,19 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "38 minutes ago",
-   "logAgeSec": 2271
+   "committedAgo": "39 minutes ago",
+   "logAgeSec": 2313
   },
   {
-   "job": "stalker-spit",
-   "what": "Job: stalker-spit (budget 40 credits; Producer, 2026-12-09, from producer-2026-12-08 handoff)",
+   "job": "status-local-agents",
+   "what": "Job: status-local-agents (budget 15 credits; Producer, 2026-12-09)",
    "stage": "done",
    "progress": 1.0,
    "owner": "Windows sub-agent",
    "state": "done",
-   "commit": "b409baef",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 233
+   "commit": "2581a984",
+   "committedAgo": "52 seconds ago",
+   "logAgeSec": 52
   },
   {
    "job": "stop-fence-line",
@@ -204,7 +204,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "16 minutes ago",
-   "logAgeSec": 944
+   "logAgeSec": 986
   },
   {
    "job": "camp-r1",
@@ -215,7 +215,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 169899
+   "logAgeSec": 169941
   },
   {
    "job": "gun-feel-audit",
@@ -226,17 +226,17 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176254
+   "logAgeSec": 176297
   },
   {
-   "job": "status-local-agents",
-   "what": "Job: status-local-agents (budget 15 credits; Producer, 2026-12-09)",
+   "job": "stalker-spit",
+   "what": "Job: stalker-spit (budget 40 credits; Producer, 2026-12-09, from producer-2026-12-08 handoff)",
    "stage": "done",
    "progress": 1.0,
    "owner": "Kiro worker",
    "state": "done",
-   "commit": "8b04be7d",
-   "committedAgo": "8 minutes ago",
+   "commit": "b409baef",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
