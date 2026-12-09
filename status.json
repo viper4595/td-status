@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:05:01Z",
+ "updated": "2026-12-09T17:05:48Z",
  "main": "9defcc4f",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -23,25 +23,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 95,
+   "ageMin": 96,
    "role": "idle",
-   "state": "SILENT, last seen 95 min ago"
+   "state": "SILENT, last seen 96 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "96f97452",
-   "committedAgo": "57 seconds ago",
-   "logAgeSec": 57
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": 104
   },
   {
    "job": "stop-street-layout",
@@ -64,8 +64,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "96f97452",
-   "committedAgo": "58 seconds ago",
-   "logAgeSec": 58
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": 104
   },
   {
    "job": "stop-chest-r2",
@@ -76,7 +76,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 424
+   "logAgeSec": 471
   },
   {
    "job": "stop-chest",
@@ -86,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "f3542518",
-   "committedAgo": "57 minutes ago",
-   "logAgeSec": 3419
+   "committedAgo": "58 minutes ago",
+   "logAgeSec": 3465
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -97,8 +97,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "050cfb5a",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": 1452
+   "committedAgo": "25 minutes ago",
+   "logAgeSec": 1498
   },
   {
    "job": "meta-starter-evidence",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 72618
+   "logAgeSec": 72665
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "20 minutes ago",
-   "logAgeSec": 1174
+   "logAgeSec": 1221
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "3 hours ago",
-   "logAgeSec": 9887
+   "logAgeSec": 9933
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 7052
+   "logAgeSec": 7099
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 8560
+   "logAgeSec": 8606
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 177516
+   "logAgeSec": 177563
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 183872
+   "logAgeSec": 183918
   },
   {
    "job": "leftovers-1209",
@@ -251,7 +251,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "520c361c",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
