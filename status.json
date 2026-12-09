@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T14:33:09Z",
+ "updated": "2026-12-09T14:33:56Z",
  "main": "15f03578",
- "kiroSessions": 2,
+ "kiroSessions": 3,
  "kiroMax": 5,
  "agents": [
   {
@@ -9,6 +9,14 @@
    "role": "plans, starts jobs, reviews, merges",
    "machine": "Windows",
    "state": "active"
+  },
+  {
+   "who": "Mac Gameplay",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
@@ -30,9 +38,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 144,
+   "ageMin": 145,
    "role": "idle",
-   "state": "SILENT, last seen 144 min ago"
+   "state": "SILENT, last seen 145 min ago"
   }
  ],
  "jobs": [
@@ -44,8 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 1
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 17
   },
   {
    "job": "stop-rail-houses",
@@ -56,18 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1332
-  },
-  {
-   "job": "stalker-face-r4",
-   "what": "Experiment first (user, 2026-12-08: \"verify that multi-view input improves the model\")",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows sub-agent",
-   "state": "idle",
-   "commit": "fd56e2fe",
-   "committedAgo": "36 minutes ago",
-   "logAgeSec": 2168
+   "logAgeSec": 1379
   },
   {
    "job": "dome-bot",
@@ -166,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63507
+   "logAgeSec": 63553
   },
   {
    "job": "location-tonight",
@@ -176,8 +173,19 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 775
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 821
+  },
+  {
+   "job": "stop-fence-line",
+   "what": "Do",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows sub-agent",
+   "state": "done",
+   "commit": "15f03578",
+   "committedAgo": "69 seconds ago",
+   "logAgeSec": 0
   },
   {
    "job": "camp-r1",
@@ -188,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168404
+   "logAgeSec": 168448
   },
   {
    "job": "gun-feel-audit",
@@ -199,18 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174759
-  },
-  {
-   "job": "stop-fence-line",
-   "what": "Do",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "6b301ed5",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": null
+   "logAgeSec": 174804
   },
   {
    "job": "scene-forest-halt",
@@ -352,6 +349,17 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "098e2c80",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "windows-ai3d-buildtools",
+   "what": "Job: windows-ai3d-buildtools (Model/Art, Windows worker; budget 40 credits; branch pc/windows-ai3d-buildtools; user approved the...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "647b042a",
    "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
