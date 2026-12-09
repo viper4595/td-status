@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:37:09Z",
+ "updated": "2026-12-09T14:37:53Z",
  "main": "9b009866",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -38,9 +38,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 148,
+   "ageMin": 149,
    "role": "idle",
-   "state": "SILENT, last seen 148 min ago"
+   "state": "SILENT, last seen 149 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 200
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 244
   },
   {
    "job": "stop-rail-houses",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "26 min ago",
-   "logAgeSec": 1572
+   "logAgeSec": 1616
   },
   {
    "job": "gore-r2",
@@ -75,7 +75,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 2
+   "logAgeSec": 46
   },
   {
    "job": "dome-bot",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63748
+   "logAgeSec": 63791
   },
   {
    "job": "location-tonight",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 1016
+   "committedAgo": "18 minutes ago",
+   "logAgeSec": 1059
   },
   {
    "job": "stop-fence-line",
@@ -184,8 +184,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "15f03578",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 10
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 42
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168644
+   "logAgeSec": 168687
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174999
+   "logAgeSec": 175043
   },
   {
    "job": "scene-forest-halt",
