@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:52:28Z",
+ "updated": "2026-12-09T16:53:14Z",
  "main": "86554f81",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -15,9 +15,9 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on stop-chest-r2 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,9 +31,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -54,7 +54,18 @@
    "state": "running",
    "commit": "050cfb5a",
    "committedAgo": "12 minutes ago",
-   "logAgeSec": 698
+   "logAgeSec": 745
+  },
+  {
+   "job": "stop-chest-r2",
+   "what": "Job: stop-chest-r2 (budget 20 credits; Producer, 2026-12-09; open items of stop-chest)",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Gameplay",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 34
   },
   {
    "job": "stop-chest",
@@ -64,8 +75,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "f3542518",
-   "committedAgo": "44 minutes ago",
-   "logAgeSec": 2664
+   "committedAgo": "45 minutes ago",
+   "logAgeSec": 2712
   },
   {
    "job": "stop-street-layout",
@@ -75,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "5b9c14ae",
-   "committedAgo": "32 minutes ago",
-   "logAgeSec": 1912
+   "committedAgo": "33 minutes ago",
+   "logAgeSec": 1959
   },
   {
    "job": "meta-starter-evidence",
@@ -123,17 +134,6 @@
    "logAgeSec": null
   },
   {
-   "job": "stop-chest-r2",
-   "what": "Job: stop-chest-r2 (budget 20 credits; Producer, 2026-12-09; open items of stop-chest)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "stop-rail-houses",
    "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
    "stage": "queued",
@@ -164,7 +164,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 71863
+   "logAgeSec": 71912
   },
   {
    "job": "track-obstacles",
@@ -174,8 +174,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "d2f2dea7",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 420
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 468
   },
   {
    "job": "location-tonight",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "3 hours ago",
-   "logAgeSec": 9132
+   "logAgeSec": 9180
   },
   {
    "job": "status-local-agents",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 6298
+   "logAgeSec": 6346
   },
   {
    "job": "stop-fence-line",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 7806
+   "logAgeSec": 7853
   },
   {
    "job": "camp-r1",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 176763
+   "logAgeSec": 176809
   },
   {
    "job": "gun-feel-audit",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 183119
+   "logAgeSec": 183165
   },
   {
    "job": "leftovers-1209",
@@ -251,7 +251,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
