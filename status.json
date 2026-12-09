@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:06:46Z",
+ "updated": "2026-12-09T16:07:29Z",
  "main": "fa2f40b6",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,17 +14,17 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
-   "role": "working on track-obstacles (CLAIMED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "ageMin": 0,
+   "role": "working on track-obstacles (CHECKPOINT)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 37,
+   "ageMin": 38,
    "role": "idle",
-   "state": "SILENT, last seen 37 min ago"
+   "state": "SILENT, last seen 38 min ago"
   },
   {
    "who": "Windows Manager",
@@ -55,13 +55,13 @@
   {
    "job": "track-obstacles",
    "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "working",
+   "progress": 0.5,
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 929
+   "committedAgo": "0 min ago",
+   "logAgeSec": 33
   },
   {
    "job": "stop-chest",
@@ -72,7 +72,7 @@
    "state": "idle",
    "commit": "11590267",
    "committedAgo": "42 minutes ago",
-   "logAgeSec": 2490
+   "logAgeSec": 2534
   },
   {
    "job": "stop-street-layout",
@@ -83,7 +83,7 @@
    "state": "idle",
    "commit": "0e9b00d2",
    "committedAgo": "16 minutes ago",
-   "logAgeSec": 937
+   "logAgeSec": 981
   },
   {
    "job": "meta-starter-evidence",
@@ -160,7 +160,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 69125
+   "logAgeSec": 69168
   },
   {
    "job": "location-tonight",
@@ -171,7 +171,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 6393
+   "logAgeSec": 6436
   },
   {
    "job": "status-local-agents",
@@ -181,8 +181,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "cd7444e8",
-   "committedAgo": "59 minutes ago",
-   "logAgeSec": 3558
+   "committedAgo": "60 minutes ago",
+   "logAgeSec": 3602
   },
   {
    "job": "stop-fence-line",
@@ -192,8 +192,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "65a1dbfd",
-   "committedAgo": "84 minutes ago",
-   "logAgeSec": 5066
+   "committedAgo": "85 minutes ago",
+   "logAgeSec": 5109
   },
   {
    "job": "camp-r1",
@@ -204,7 +204,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 174021
+   "logAgeSec": 174064
   },
   {
    "job": "gun-feel-audit",
@@ -215,7 +215,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 180377
+   "logAgeSec": 180420
   },
   {
    "job": "leftovers-1209",
@@ -225,7 +225,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "520c361c",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
@@ -236,7 +236,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "c09ce329",
-   "committedAgo": "39 minutes ago",
+   "committedAgo": "40 minutes ago",
    "logAgeSec": null
   },
   {
@@ -258,7 +258,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "734440ab",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
