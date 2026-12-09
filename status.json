@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:38:38Z",
+ "updated": "2026-12-09T14:39:27Z",
  "main": "d166e661",
  "kiroSessions": 3,
  "kiroMax": 5,
@@ -14,33 +14,33 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on gore-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "working on stop-rail-houses (CHECKPOINT)",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 149,
+   "ageMin": 150,
    "role": "idle",
-   "state": "SILENT, last seen 149 min ago"
+   "state": "SILENT, last seen 150 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "3f901d3c",
-   "committedAgo": "8 minutes ago",
-   "logAgeSec": 289
+   "committedAgo": "9 minutes ago",
+   "logAgeSec": 5
   },
   {
    "job": "stop-rail-houses",
@@ -63,8 +63,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "27 min ago",
-   "logAgeSec": 1661
+   "committedAgo": "28 min ago",
+   "logAgeSec": 1710
   },
   {
    "job": "gore-r2",
@@ -74,8 +74,8 @@
    "owner": "Mac Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 91
+   "committedAgo": "2 min ago",
+   "logAgeSec": 140
   },
   {
    "job": "dome-bot",
@@ -163,7 +163,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 63837
+   "logAgeSec": 63883
   },
   {
    "job": "location-tonight",
@@ -173,8 +173,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 1105
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 1150
   },
   {
    "job": "stop-fence-line",
@@ -184,8 +184,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "15f03578",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 87
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 0
   },
   {
    "job": "camp-r1",
@@ -196,7 +196,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "2 days ago",
-   "logAgeSec": 168733
+   "logAgeSec": 168781
   },
   {
    "job": "gun-feel-audit",
@@ -207,7 +207,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "2 days ago",
-   "logAgeSec": 175088
+   "logAgeSec": 175137
   },
   {
    "job": "scene-forest-halt",
@@ -250,7 +250,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "2d99b214",
-   "committedAgo": "18 hours ago",
+   "committedAgo": "19 hours ago",
    "logAgeSec": null
   },
   {
