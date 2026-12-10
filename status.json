@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T13:46:15Z",
+ "updated": "2026-12-10T13:47:05Z",
  "main": "ac43f794",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 3242,
+ "ideCredits": 3246,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,49 +15,49 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on model-compare-test (CHECKPOINT)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Mac UI Systems Claude Sonnet 5.5",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on agenthub-docs-by-os (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on placement-audit (CLAIMED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on stop-chest-r2 (ALIVE)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 22,
+   "ageMin": 23,
    "role": "idle",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +69,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "6d65bb8d",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 761
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 811
   },
   {
    "job": "model-compare-test",
@@ -80,8 +80,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 435
+   "committedAgo": "8 min ago",
+   "logAgeSec": 485
   },
   {
    "job": "track-obstacle-art",
@@ -91,19 +91,19 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 569
+   "committedAgo": "10 min ago",
+   "logAgeSec": 619
   },
   {
-   "job": "agenthub-docs-by-os",
-   "what": "Job: agenthub-docs-by-os (budget 12 credits; user 2026-12-10; docs + steering only, no script changes)",
+   "job": "placement-audit",
+   "what": "Job: placement-audit (budget 15 credits; user 2026-12-10; docs only, no code)",
    "stage": "claimed",
    "progress": 0.2,
    "owner": "Mac UI Systems Claude Sonnet 5.5",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 105
+   "committedAgo": "0 min ago",
+   "logAgeSec": 2
   },
   {
    "job": "stop-chest-r2",
@@ -114,7 +114,7 @@
    "state": "idle",
    "commit": "e311698b",
    "committedAgo": "42 minutes ago",
-   "logAgeSec": 1236
+   "logAgeSec": 1285
   },
   {
    "job": "status-relay-inbox",
@@ -124,8 +124,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "49 minutes ago",
-   "logAgeSec": 2952
+   "committedAgo": "50 minutes ago",
+   "logAgeSec": 3001
   },
   {
    "job": "stop-street-layout",
@@ -135,8 +135,19 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "42 minutes ago",
-   "logAgeSec": 2537
+   "committedAgo": "43 minutes ago",
+   "logAgeSec": 2586
+  },
+  {
+   "job": "agenthub-docs-by-os",
+   "what": "Job: agenthub-docs-by-os (budget 12 credits; user 2026-12-10; docs + steering only, no script changes)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -152,17 +163,6 @@
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "placement-audit",
-   "what": "Job: placement-audit (budget 15 credits; user 2026-12-10; docs only, no code)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -213,7 +213,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 147090
+   "logAgeSec": 147139
   },
   {
    "job": "track-obstacles",
@@ -224,7 +224,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 75647
+   "logAgeSec": 75697
   },
   {
    "job": "location-tonight",
@@ -235,7 +235,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 84360
+   "logAgeSec": 84409
   },
   {
    "job": "status-local-agents",
@@ -246,7 +246,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 81527
+   "logAgeSec": 81576
   },
   {
    "job": "stop-fence-line",
@@ -257,7 +257,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 83034
+   "logAgeSec": 83084
   },
   {
    "job": "camp-r1",
@@ -268,7 +268,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 251990
+   "logAgeSec": 252040
   },
   {
    "job": "gun-feel-audit",
@@ -279,7 +279,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 258346
+   "logAgeSec": 258396
   },
   {
    "job": "leftovers-1209",
@@ -311,7 +311,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "ab3d75c1",
-   "committedAgo": "22 hours ago",
+   "committedAgo": "23 hours ago",
    "logAgeSec": null
   },
   {
