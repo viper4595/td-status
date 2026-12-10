@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:10:24Z",
+ "updated": "2026-12-10T15:11:10Z",
  "main": "251c3918",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3546,
+ "ideCredits": 3549,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,65 +15,65 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on stop-street-layout-r2 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on stop-street-layout-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on track-obstacle-art (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "stop-street-layout-r2",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Director Opus",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 21
+  },
   {
    "job": "track-obstacle-art",
    "what": "Job: track-obstacle-art (after track-obstacles checkpoint OK; budget 40 credits)",
    "stage": "reporting",
    "progress": 0.7,
    "owner": "Windows Model Art",
-   "state": "running",
+   "state": "idle",
    "commit": "8e047640",
-   "committedAgo": "30 minutes ago",
-   "logAgeSec": 873
-  },
-  {
-   "job": "stop-street-layout-r2",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac Model Art",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 112
+   "committedAgo": "31 minutes ago",
+   "logAgeSec": 919
   },
   {
    "job": "meta-starter-evidence",
@@ -116,7 +116,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ab0ec1fc",
-   "committedAgo": "13 minutes ago",
+   "committedAgo": "14 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -160,7 +160,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
