@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:33:03Z",
+ "updated": "2026-12-10T15:33:51Z",
  "main": "5ba3309c",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3655,
+ "ideCredits": 3661,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,25 +15,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on stop-street-layout-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Model Art Claude Sonnet 5.5",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-obstacle-corpse-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
@@ -48,7 +48,7 @@
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on urgent-prefix-exact (ALIVE)",
+   "role": "working on urgent-prefix-exact (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -61,8 +61,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 289
+   "committedAgo": "5 min ago",
+   "logAgeSec": 337
   },
   {
    "job": "track-obstacle-corpse-r2",
@@ -73,7 +73,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 122
+   "logAgeSec": 170
+  },
+  {
+   "job": "urgent-prefix-exact",
+   "what": "Job: urgent-prefix-exact (budget 8 credits; user 2026-12-10)",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Windows UI Systems",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 24
   },
   {
    "job": "meta-starter-evidence",
@@ -98,17 +109,6 @@
    "logAgeSec": null
   },
   {
-   "job": "urgent-prefix-exact",
-   "what": "Job: urgent-prefix-exact (budget 8 credits; user 2026-12-10)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "track-obstacle-art",
    "what": "Job: track-obstacle-art (after track-obstacles checkpoint OK; budget 40 credits)",
    "stage": "done",
@@ -116,7 +116,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ab0ec1fc",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -149,7 +149,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "89 minutes ago",
+   "committedAgo": "2 hours ago",
    "logAgeSec": null
   },
   {
@@ -193,7 +193,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "281fde8c",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "3 hours ago",
    "logAgeSec": null
   },
   {
