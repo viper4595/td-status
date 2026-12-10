@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:08:05Z",
+ "updated": "2026-12-10T15:08:53Z",
  "main": "26a8a1cf",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3533,
+ "ideCredits": 3539,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,9 +23,9 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 0,
    "role": "working on stop-street-layout-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -53,8 +53,19 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "8e047640",
-   "committedAgo": "28 minutes ago",
-   "logAgeSec": 734
+   "committedAgo": "29 minutes ago",
+   "logAgeSec": 782
+  },
+  {
+   "job": "stop-street-layout-r2",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "Mac Model Art",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 21
   },
   {
    "job": "meta-starter-evidence",
@@ -97,7 +108,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ab0ec1fc",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -108,7 +119,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -119,7 +130,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -130,7 +141,7 @@
    "owner": "Mac UI Systems Claude Sonnet 5.5",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "68 minutes ago",
+   "committedAgo": "69 minutes ago",
    "logAgeSec": null
   },
   {
@@ -141,7 +152,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
