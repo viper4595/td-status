@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T12:49:21Z",
- "main": "5d33dea5",
+ "updated": "2026-12-10T12:50:08Z",
+ "main": "e8b56098",
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 2995,
+ "ideCredits": 2998,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -22,7 +22,7 @@
    "state": "running",
    "commit": "f0d254cd",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 47
+   "logAgeSec": 94
   },
   {
    "job": "stop-street-layout",
@@ -33,7 +33,7 @@
    "state": "running",
    "commit": "a14be178",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 236
+   "logAgeSec": 283
   },
   {
    "job": "stop-street-layout",
@@ -44,7 +44,7 @@
    "state": "idle",
    "commit": "a14be178",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 959
+   "logAgeSec": 1006
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -124,6 +124,17 @@
    "logAgeSec": null
   },
   {
+   "job": "zombie-paint-poc",
+   "what": "Job: zombie-paint-poc (budget 30 credits; user approved 2026-12-10; Windows Model Art, sonnet; checkpoint first)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "hero-bot",
    "what": "",
    "stage": "done",
@@ -132,7 +143,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 143678
+   "logAgeSec": 143725
   },
   {
    "job": "track-obstacles",
@@ -143,7 +154,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 72234
+   "logAgeSec": 72281
   },
   {
    "job": "location-tonight",
@@ -153,8 +164,8 @@
    "owner": "Windows sub-agent",
    "state": "done",
    "commit": "74eb8384",
-   "committedAgo": "22 hours ago",
-   "logAgeSec": 80946
+   "committedAgo": "23 hours ago",
+   "logAgeSec": 80994
   },
   {
    "job": "status-local-agents",
@@ -165,7 +176,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 78112
+   "logAgeSec": 78159
   },
   {
    "job": "stop-fence-line",
@@ -176,7 +187,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 79619
+   "logAgeSec": 79666
   },
   {
    "job": "camp-r1",
@@ -187,7 +198,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 248576
+   "logAgeSec": 248623
   },
   {
    "job": "gun-feel-audit",
@@ -198,7 +209,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 254932
+   "logAgeSec": 254978
   },
   {
    "job": "leftovers-1209",
