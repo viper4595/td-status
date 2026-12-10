@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T13:41:14Z",
+ "updated": "2026-12-10T13:42:06Z",
  "main": "ac43f794",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 3221,
+ "ideCredits": 3224,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,49 +15,49 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
-  },
-  {
-   "who": "Mac UI Systems",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 2,
-   "role": "working on model-compare-test (CHECKPOINT)",
-   "state": "ALIVE, last seen 2 min ago"
-  },
-  {
-   "who": "Mac UI Systems Claude Sonnet 5.5",
-   "machine": "Mac",
-   "live": "ALIVE",
    "ageMin": 0,
    "role": "idle",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
+   "who": "Mac UI Systems",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 3,
+   "role": "working on model-compare-test (CHECKPOINT)",
+   "state": "ALIVE, last seen 3 min ago"
+  },
+  {
+   "who": "Mac UI Systems Claude Sonnet 5.5",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 1,
+   "role": "idle",
+   "state": "ALIVE, last seen 1 min ago"
+  },
+  {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on stop-chest-r2 (ALIVE)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 17,
+   "ageMin": 18,
    "role": "idle",
-   "state": "ALIVE, last seen 17 min ago"
+   "state": "ALIVE, last seen 18 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +69,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "6d65bb8d",
-   "committedAgo": "8 minutes ago",
-   "logAgeSec": 459
+   "committedAgo": "9 minutes ago",
+   "logAgeSec": 511
   },
   {
    "job": "model-compare-test",
@@ -80,8 +80,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 134
+   "committedAgo": "3 min ago",
+   "logAgeSec": 186
   },
   {
    "job": "track-obstacle-art",
@@ -91,8 +91,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 268
+   "committedAgo": "5 min ago",
+   "logAgeSec": 320
   },
   {
    "job": "stop-chest-r2",
@@ -102,8 +102,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e311698b",
-   "committedAgo": "36 minutes ago",
-   "logAgeSec": 932
+   "committedAgo": "37 minutes ago",
+   "logAgeSec": 985
   },
   {
    "job": "status-relay-inbox",
@@ -113,8 +113,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "44 minutes ago",
-   "logAgeSec": 2650
+   "committedAgo": "45 minutes ago",
+   "logAgeSec": 2702
   },
   {
    "job": "stop-street-layout",
@@ -124,19 +124,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "37 minutes ago",
-   "logAgeSec": 2235
-  },
-  {
-   "job": "stop-street-layout",
-   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Windows sub-agent",
-   "state": "idle",
-   "commit": "281fde8c",
-   "committedAgo": "37 minutes ago",
-   "logAgeSec": 2236
+   "committedAgo": "38 minutes ago",
+   "logAgeSec": 2287
   },
   {
    "job": "agenthub-docs-by-os",
@@ -224,7 +213,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 146785
+   "logAgeSec": 146839
   },
   {
    "job": "track-obstacles",
@@ -235,7 +224,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 75344
+   "logAgeSec": 75397
   },
   {
    "job": "location-tonight",
@@ -246,7 +235,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 84056
+   "logAgeSec": 84109
   },
   {
    "job": "status-local-agents",
@@ -257,7 +246,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 81225
+   "logAgeSec": 81277
   },
   {
    "job": "stop-fence-line",
@@ -268,7 +257,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82732
+   "logAgeSec": 82784
   },
   {
    "job": "camp-r1",
@@ -279,7 +268,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 251689
+   "logAgeSec": 251741
   },
   {
    "job": "gun-feel-audit",
@@ -290,7 +279,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 258045
+   "logAgeSec": 258096
   },
   {
    "job": "leftovers-1209",
