@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:49:41Z",
+ "updated": "2026-12-10T14:50:27Z",
  "main": "a9dca4df",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3484,
+ "ideCredits": 3488,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,33 +15,33 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
-   "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "ALIVE",
    "ageMin": 1,
    "role": "idle",
    "state": "ALIVE, last seen 1 min ago"
   },
   {
+   "who": "Mac Model Art",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "working on stop-street-layout-r2 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on director-role (CLAIMED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -62,7 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 662
+   "logAgeSec": 708
   },
   {
    "job": "director-role",
@@ -72,8 +72,19 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 232
+   "committedAgo": "4 min ago",
+   "logAgeSec": 278
+  },
+  {
+   "job": "stop-street-layout-r2",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Model Art",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 29
   },
   {
    "job": "meta-starter-evidence",
@@ -89,17 +100,6 @@
   {
    "job": "playable-build-tonight",
    "what": "Job: playable-build-tonight (Windows Gameplay worker; budget 30 credits; branch pc/playable-build-tonight; the user ASKED for a...",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-street-layout-r2",
-   "what": "",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -127,7 +127,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "45 minutes ago",
+   "committedAgo": "46 minutes ago",
    "logAgeSec": null
   },
   {
@@ -149,7 +149,7 @@
    "owner": "Mac UI Systems Claude Sonnet 5.5",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -171,7 +171,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "6d65bb8d",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
