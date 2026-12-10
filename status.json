@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:31:33Z",
- "main": "3ddcb4eb",
+ "updated": "2026-12-10T15:32:18Z",
+ "main": "5ba3309c",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3651,
+ "ideCredits": 3652,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -31,9 +31,9 @@
    "who": "Mac Model Art Claude Sonnet 5.5",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-obstacle-corpse-r2 (CLAIMED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
@@ -53,8 +53,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 199
+   "committedAgo": "4 min ago",
+   "logAgeSec": 244
   },
   {
    "job": "track-obstacle-corpse-r2",
@@ -64,8 +64,8 @@
    "owner": "Mac Model Art Claude Sonnet 5.5",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 32
+   "committedAgo": "1 min ago",
+   "logAgeSec": 77
   },
   {
    "job": "meta-starter-evidence",
@@ -90,6 +90,17 @@
    "logAgeSec": null
   },
   {
+   "job": "urgent-prefix-exact",
+   "what": "Job: urgent-prefix-exact (budget 8 credits; user 2026-12-10)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "track-obstacle-art",
    "what": "Job: track-obstacle-art (after track-obstacles checkpoint OK; budget 40 credits)",
    "stage": "done",
@@ -97,7 +108,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -119,7 +130,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "54 minutes ago",
+   "committedAgo": "55 minutes ago",
    "logAgeSec": null
   },
   {
@@ -130,7 +141,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
