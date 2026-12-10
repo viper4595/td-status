@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:39:26Z",
- "main": "fe4abe0e",
+ "updated": "2026-12-10T14:40:13Z",
+ "main": "d13067ba",
  "kiroSessions": 2,
  "kiroMax": 5,
- "ideCredits": 3437,
+ "ideCredits": 3441,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 40,
+   "ageMin": 41,
    "role": "idle",
-   "state": "SILENT, last seen 40 min ago"
+   "state": "SILENT, last seen 41 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
@@ -39,9 +39,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 47
+   "committedAgo": "1 min ago",
+   "logAgeSec": 94
   },
   {
    "job": "meta-starter-evidence",
@@ -79,17 +79,6 @@
    "logAgeSec": null
   },
   {
-   "job": "status-jobs-fresh",
-   "what": "Job: status-jobs-fresh (budget 10 credits; user 2026-12-10; Mac UI Systems, sonnet)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "track-obstacle-corpse-r2",
    "what": "Job: track-obstacle-corpse-r2 (budget 20 credits; Producer 2026-12-10; follow-up of track-obstacle-art)",
    "stage": "queued",
@@ -101,6 +90,17 @@
    "logAgeSec": null
   },
   {
+   "job": "status-jobs-fresh",
+   "what": "Job: status-jobs-fresh (budget 10 credits; user 2026-12-10; Mac UI Systems, sonnet)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "4e785ede",
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "model-compare-test",
    "what": "Job: model-compare-test (user decision 2026-12-10; budget: pilot <= 30 credits, then the Producer sets the rest; credits on the...",
    "stage": "done",
@@ -108,7 +108,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "35 minutes ago",
+   "committedAgo": "36 minutes ago",
    "logAgeSec": null
   },
   {
@@ -119,7 +119,7 @@
    "owner": "Mac UI Systems Claude Sonnet 5.5",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -130,7 +130,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "45 minutes ago",
+   "committedAgo": "46 minutes ago",
    "logAgeSec": null
   },
   {
@@ -141,7 +141,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "6d65bb8d",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -241,17 +241,6 @@
    "state": "done",
    "commit": "8b04be7d",
    "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-fence-line",
-   "what": "Do",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "6b301ed5",
-   "committedAgo": "25 hours ago",
    "logAgeSec": null
   }
  ]
