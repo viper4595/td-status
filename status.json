@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T16:25:31Z",
+ "updated": "2026-12-10T16:26:22Z",
  "main": "5c89e884",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3807,
+ "ideCredits": 3810,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on stop-street-layout-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 16,
+   "ageMin": 17,
    "role": "idle",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -39,9 +39,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 17,
+   "ageMin": 18,
    "role": "idle",
-   "state": "ALIVE, last seen 17 min ago"
+   "state": "ALIVE, last seen 18 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 10
+   "committedAgo": "1 min ago",
+   "logAgeSec": 61
   },
   {
    "job": "meta-starter-evidence",
@@ -86,7 +86,7 @@
    "owner": "Mac Model Art Claude Sonnet 5.5",
    "state": "done",
    "commit": "3b304390",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
@@ -97,7 +97,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3653516a",
-   "committedAgo": "48 minutes ago",
+   "committedAgo": "49 minutes ago",
    "logAgeSec": null
   },
   {
@@ -108,7 +108,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "70 minutes ago",
+   "committedAgo": "71 minutes ago",
    "logAgeSec": null
   },
   {
