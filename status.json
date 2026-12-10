@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T13:33:52Z",
- "main": "213bb41f",
+ "updated": "2026-12-10T13:34:43Z",
+ "main": "d6821776",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3184,
+ "ideCredits": 3190,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,32 +23,32 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "working on model-compare-test (RECEIVED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 16,
+   "ageMin": 17,
    "role": "working on stop-chest-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "idle",
+   "role": "working on zombie-paint-poc (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
@@ -61,8 +61,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "6d65bb8d",
-   "committedAgo": "16 seconds ago",
-   "logAgeSec": 16
+   "committedAgo": "68 seconds ago",
+   "logAgeSec": 68
   },
   {
    "job": "stop-chest-r2",
@@ -72,8 +72,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1070
+   "committedAgo": "18 min ago",
+   "logAgeSec": 1121
   },
   {
    "job": "model-compare-test",
@@ -83,8 +83,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 512
+   "committedAgo": "9 min ago",
+   "logAgeSec": 563
   },
   {
    "job": "status-relay-inbox",
@@ -94,8 +94,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "37 minutes ago",
-   "logAgeSec": 2207
+   "committedAgo": "38 minutes ago",
+   "logAgeSec": 2259
   },
   {
    "job": "stop-street-layout",
@@ -105,8 +105,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "30 minutes ago",
-   "logAgeSec": 1792
+   "committedAgo": "31 minutes ago",
+   "logAgeSec": 1843
   },
   {
    "job": "stop-street-layout",
@@ -116,8 +116,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "30 minutes ago",
-   "logAgeSec": 1793
+   "committedAgo": "31 minutes ago",
+   "logAgeSec": 1844
   },
   {
    "job": "agenthub-docs-by-os",
@@ -216,7 +216,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 146344
+   "logAgeSec": 146396
   },
   {
    "job": "track-obstacles",
@@ -227,7 +227,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 74902
+   "logAgeSec": 74954
   },
   {
    "job": "location-tonight",
@@ -238,7 +238,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 83614
+   "logAgeSec": 83666
   },
   {
    "job": "status-local-agents",
@@ -249,7 +249,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 80782
+   "logAgeSec": 80833
   },
   {
    "job": "stop-fence-line",
@@ -260,7 +260,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82289
+   "logAgeSec": 82341
   },
   {
    "job": "camp-r1",
@@ -271,7 +271,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 251246
+   "logAgeSec": 251298
   },
   {
    "job": "gun-feel-audit",
@@ -282,7 +282,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 257602
+   "logAgeSec": 257653
   },
   {
    "job": "leftovers-1209",
