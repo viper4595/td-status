@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T13:59:20Z",
- "main": "3407e8e0",
+ "updated": "2026-12-10T14:00:09Z",
+ "main": "9597bb2c",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3305,
+ "ideCredits": 3310,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 20,
+   "ageMin": 21,
    "role": "working on model-compare-test (CHECKPOINT)",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Windows Manager",
@@ -39,9 +39,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
-   "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "ageMin": 0,
+   "role": "working on track-obstacle-art (CHECKPOINT)",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "f0517727",
-   "committedAgo": "5 minutes ago",
-   "logAgeSec": 304
+   "committedAgo": "6 minutes ago",
+   "logAgeSec": 354
   },
   {
    "job": "model-compare-test",
@@ -64,19 +64,19 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1220
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1269
   },
   {
    "job": "track-obstacle-art",
    "what": "Job: track-obstacle-art (after track-obstacles checkpoint OK; budget 40 credits)",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "working",
+   "progress": 0.5,
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 241
+   "committedAgo": "0 min ago",
+   "logAgeSec": 6
   },
   {
    "job": "zombie-paint-poc",
@@ -86,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "6d65bb8d",
-   "committedAgo": "26 minutes ago",
-   "logAgeSec": 1545
+   "committedAgo": "27 minutes ago",
+   "logAgeSec": 1595
   },
   {
    "job": "status-relay-inbox",
@@ -97,8 +97,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "62 minutes ago",
-   "logAgeSec": 3736
+   "committedAgo": "63 minutes ago",
+   "logAgeSec": 3786
   },
   {
    "job": "stop-street-layout",
@@ -108,8 +108,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "55 minutes ago",
-   "logAgeSec": 3321
+   "committedAgo": "56 minutes ago",
+   "logAgeSec": 3370
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 147873
+   "logAgeSec": 147924
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 76431
+   "logAgeSec": 76481
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "24 hours ago",
-   "logAgeSec": 85143
+   "logAgeSec": 85193
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82311
+   "logAgeSec": 82360
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 83818
+   "logAgeSec": 83868
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 252775
+   "logAgeSec": 252824
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,18 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 259131
+   "logAgeSec": 259180
+  },
+  {
+   "job": "agenthub-docs-by-os",
+   "what": "Job: agenthub-docs-by-os (budget 12 credits; user 2026-12-10; docs + steering only, no script changes)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Kiro worker",
+   "state": "done",
+   "commit": "9597bb2c",
+   "committedAgo": "27 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "leftovers-1209",
@@ -383,17 +394,6 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "740845e7",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "car-upgrades-ui-r2",
-   "what": "car-upgrades-ui-r2: dome toggle button + upgrade readability (flag --car-upgrades stays OFF)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Kiro worker",
-   "state": "done",
-   "commit": "a514a34d",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
