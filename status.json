@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:29:17Z",
- "main": "3358a1cc",
- "kiroSessions": 5,
+ "updated": "2026-12-10T15:30:02Z",
+ "main": "305e6a73",
+ "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3638,
+ "ideCredits": 3643,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -42,17 +42,20 @@
    "ageMin": 0,
    "role": "idle",
    "state": "ALIVE, last seen 0 min ago"
-  },
-  {
-   "who": "Windows Model Art",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 0,
-   "role": "working on track-obstacle-corpse-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "track-obstacle-corpse-r2",
+   "what": "Job: track-obstacle-corpse-r2 (budget 35 credits; Producer 2026-12-10; follow-up of track-obstacle-art)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows Model Art",
+   "state": "running",
+   "commit": "a80f2f61",
+   "committedAgo": "89 seconds ago",
+   "logAgeSec": 89
+  },
   {
    "job": "stop-street-layout-r2",
    "what": "",
@@ -62,18 +65,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 63
-  },
-  {
-   "job": "track-obstacle-corpse-r2",
-   "what": "Job: track-obstacle-corpse-r2 (budget 35 credits; Producer 2026-12-10; follow-up of track-obstacle-art)",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Windows Model Art",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 58
+   "logAgeSec": 108
   },
   {
    "job": "meta-starter-evidence",
@@ -105,7 +97,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -116,7 +108,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ab0ec1fc",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +130,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
