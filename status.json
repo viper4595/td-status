@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T12:50:55Z",
- "main": "e8b56098",
+ "updated": "2026-12-10T12:51:43Z",
+ "main": "32bb1125",
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3001,
+ "ideCredits": 3004,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -22,7 +22,7 @@
    "state": "running",
    "commit": "f0d254cd",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 141
+   "logAgeSec": 189
   },
   {
    "job": "stop-street-layout",
@@ -33,7 +33,7 @@
    "state": "running",
    "commit": "a14be178",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 329
+   "logAgeSec": 377
   },
   {
    "job": "stop-street-layout",
@@ -44,7 +44,7 @@
    "state": "idle",
    "commit": "a14be178",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 1053
+   "logAgeSec": 1101
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -102,6 +102,17 @@
    "logAgeSec": null
   },
   {
+   "job": "status-relay-inbox",
+   "what": "Job: status-relay-inbox (budget 10 credits; user 2026-12-10; Windows UI/Systems, sonnet)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "stop-rail-houses",
    "what": "stop-rail-houses (user decision 2026-12-09, concept BINDING: docs/reference/scenes/user_original_concept_a_rail_through_blocks.png)",
    "stage": "queued",
@@ -143,7 +154,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 143771
+   "logAgeSec": 143819
   },
   {
    "job": "track-obstacles",
@@ -154,7 +165,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 72328
+   "logAgeSec": 72376
   },
   {
    "job": "location-tonight",
@@ -165,7 +176,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 81040
+   "logAgeSec": 81088
   },
   {
    "job": "status-local-agents",
@@ -176,7 +187,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 78206
+   "logAgeSec": 78254
   },
   {
    "job": "stop-fence-line",
@@ -187,7 +198,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 79713
+   "logAgeSec": 79761
   },
   {
    "job": "camp-r1",
@@ -198,7 +209,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 248670
+   "logAgeSec": 248718
   },
   {
    "job": "gun-feel-audit",
@@ -209,7 +220,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 255025
+   "logAgeSec": 255073
   },
   {
    "job": "leftovers-1209",
