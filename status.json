@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:58:05Z",
- "main": "5a67be01",
+ "updated": "2026-12-10T14:58:50Z",
+ "main": "c17d7bcb",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3514,
+ "ideCredits": 3516,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,25 +15,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "working on stop-street-layout-r2 (CHECKPOINT)",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
@@ -47,9 +47,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   }
  ],
  "jobs": [
@@ -61,19 +61,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1166
-  },
-  {
-   "job": "director-role",
-   "what": "Job: director-role (user decision 2026-12-10; budget 40 credits; docs + small scripts, no game code)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "committedAgo": "20 min ago",
+   "logAgeSec": 1211
   },
   {
    "job": "meta-starter-evidence",
@@ -109,6 +98,17 @@
    "logAgeSec": null
   },
   {
+   "job": "director-role",
+   "what": "Job: director-role (user decision 2026-12-10; budget 40 credits; docs + small scripts, no game code)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "ab0ec1fc",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "status-jobs-fresh",
    "what": "Job: status-jobs-fresh (budget 10 credits; user 2026-12-10; Mac UI Systems, sonnet)",
    "stage": "done",
@@ -116,7 +116,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +127,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "54 minutes ago",
+   "committedAgo": "55 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Mac UI Systems Claude Sonnet 5.5",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
@@ -149,7 +149,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -248,17 +248,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "b409baef",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-local-agents",
-   "what": "Job: status-local-agents (budget 15 credits; Producer, 2026-12-09)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "8b04be7d",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
