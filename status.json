@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T13:08:14Z",
+ "updated": "2026-12-10T13:09:03Z",
  "main": "535b4597",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3076,
+ "ideCredits": 3082,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,33 +15,33 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on stop-chest-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on zombie-paint-poc (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "e89c312a",
-   "committedAgo": "11 minutes ago",
-   "logAgeSec": 670
+   "committedAgo": "12 minutes ago",
+   "logAgeSec": 719
   },
   {
    "job": "stop-street-layout",
@@ -64,8 +64,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "281fde8c",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 255
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 304
   },
   {
    "job": "stop-street-layout",
@@ -75,8 +75,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "281fde8c",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 256
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 305
   },
   {
    "job": "stop-chest-r2",
@@ -86,8 +86,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 15
+   "committedAgo": "1 min ago",
+   "logAgeSec": 64
   },
   {
    "job": "zombie-paint-poc",
@@ -97,8 +97,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 106
+   "committedAgo": "2 min ago",
+   "logAgeSec": 155
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 144808
+   "logAgeSec": 144858
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 73365
+   "logAgeSec": 73415
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82077
+   "logAgeSec": 82127
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 79245
+   "logAgeSec": 79294
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 80752
+   "logAgeSec": 80802
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 249709
+   "logAgeSec": 249758
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 256064
+   "logAgeSec": 256114
   },
   {
    "job": "leftovers-1209",
