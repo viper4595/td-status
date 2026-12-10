@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:54:16Z",
+ "updated": "2026-12-10T14:55:02Z",
  "main": "a9dca4df",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3498,
+ "ideCredits": 3500,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -31,9 +31,9 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
-   "role": "working on director-role (CHECKPOINT)",
-   "state": "ALIVE, last seen 3 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -47,9 +47,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   }
  ],
  "jobs": [
@@ -61,19 +61,19 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 937
+   "committedAgo": "16 min ago",
+   "logAgeSec": 983
   },
   {
    "job": "director-role",
    "what": "Job: director-role (user decision 2026-12-10; budget 40 credits; docs + small scripts, no game code)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac UI Systems",
-   "state": "running",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 194
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "meta-starter-evidence",
@@ -127,7 +127,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -149,7 +149,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
@@ -160,7 +160,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "6d65bb8d",
-   "committedAgo": "81 minutes ago",
+   "committedAgo": "82 minutes ago",
    "logAgeSec": null
   },
   {
