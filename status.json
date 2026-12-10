@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:04:22Z",
+ "updated": "2026-12-10T14:05:12Z",
  "main": "9597bb2c",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3321,
+ "ideCredits": 3324,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 25,
-   "role": "working on model-compare-test (CHECKPOINT)",
-   "state": "ALIVE, last seen 25 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -53,19 +53,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "f0517727",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 605
-  },
-  {
-   "job": "model-compare-test",
-   "what": "Job: model-compare-test (user decision 2026-12-10; budget: pilot <= 30 credits, then the Producer sets the rest; credits on the...",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac UI Systems",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "25 min ago",
-   "logAgeSec": 1522
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 657
   },
   {
    "job": "track-obstacle-art",
@@ -76,7 +65,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 68
+   "logAgeSec": 118
+  },
+  {
+   "job": "model-compare-test",
+   "what": "Job: model-compare-test (user decision 2026-12-10; budget: pilot <= 30 credits, then the Producer sets the rest; credits on the...",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "Windows sub-agent",
+   "state": "idle",
+   "commit": "95e6c929",
+   "committedAgo": "43 minutes ago",
+   "logAgeSec": 2558
   },
   {
    "job": "zombie-paint-poc",
@@ -86,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "6d65bb8d",
-   "committedAgo": "31 minutes ago",
-   "logAgeSec": 1846
+   "committedAgo": "32 minutes ago",
+   "logAgeSec": 1897
   },
   {
    "job": "status-relay-inbox",
@@ -97,8 +97,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "67 minutes ago",
-   "logAgeSec": 4037
+   "committedAgo": "68 minutes ago",
+   "logAgeSec": 4088
   },
   {
    "job": "stop-street-layout",
@@ -108,8 +108,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "60 minutes ago",
-   "logAgeSec": 3623
+   "committedAgo": "61 minutes ago",
+   "logAgeSec": 3673
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 148174
+   "logAgeSec": 148226
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 76732
+   "logAgeSec": 76784
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "24 hours ago",
-   "logAgeSec": 85445
+   "logAgeSec": 85496
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82613
+   "logAgeSec": 82663
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 84120
+   "logAgeSec": 84171
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 253077
+   "logAgeSec": 253127
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 259433
+   "logAgeSec": 259482
   },
   {
    "job": "agenthub-docs-by-os",
@@ -251,7 +251,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
