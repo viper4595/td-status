@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T14:40:13Z",
+ "updated": "2026-12-10T14:41:01Z",
  "main": "d13067ba",
  "kiroSessions": 2,
  "kiroMax": 5,
- "ideCredits": 3441,
+ "ideCredits": 3444,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,25 +23,25 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on track-obstacle-art (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 94
+   "committedAgo": "2 min ago",
+   "logAgeSec": 142
   },
   {
    "job": "meta-starter-evidence",
@@ -108,7 +108,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3856db59",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -130,7 +130,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "f0517727",
-   "committedAgo": "46 minutes ago",
+   "committedAgo": "47 minutes ago",
    "logAgeSec": null
   },
   {
@@ -141,7 +141,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "6d65bb8d",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
