@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T12:37:12Z",
+ "updated": "2026-12-10T12:38:02Z",
  "main": "2924a02f",
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 2963,
+ "ideCredits": 2965,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -22,29 +22,29 @@
    "state": "running",
    "commit": "f0d254cd",
    "committedAgo": "20 hours ago",
+   "logAgeSec": 0
+  },
+  {
+   "job": "stop-street-layout",
+   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Windows sub-agent running",
+   "state": "running",
+   "commit": "a14be178",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": 279
+  },
+  {
+   "job": "stop-street-layout",
+   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Windows sub-agent running",
+   "state": "running",
+   "commit": "a14be178",
+   "committedAgo": "20 hours ago",
    "logAgeSec": 5
-  },
-  {
-   "job": "stop-street-layout",
-   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "Windows sub-agent running",
-   "state": "running",
-   "commit": "a14be178",
-   "committedAgo": "20 hours ago",
-   "logAgeSec": 230
-  },
-  {
-   "job": "stop-street-layout",
-   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "Windows sub-agent running",
-   "state": "running",
-   "commit": "a14be178",
-   "committedAgo": "20 hours ago",
-   "logAgeSec": 30
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -132,7 +132,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 142948
+   "logAgeSec": 142997
   },
   {
    "job": "track-obstacles",
@@ -143,7 +143,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "20 hours ago",
-   "logAgeSec": 71505
+   "logAgeSec": 71554
   },
   {
    "job": "location-tonight",
@@ -154,7 +154,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 80217
+   "logAgeSec": 80267
   },
   {
    "job": "status-local-agents",
@@ -165,7 +165,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 77383
+   "logAgeSec": 77432
   },
   {
    "job": "stop-fence-line",
@@ -176,7 +176,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "22 hours ago",
-   "logAgeSec": 78890
+   "logAgeSec": 78940
   },
   {
    "job": "camp-r1",
@@ -187,7 +187,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 247847
+   "logAgeSec": 247897
   },
   {
    "job": "gun-feel-audit",
@@ -198,7 +198,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 254203
+   "logAgeSec": 254252
   },
   {
    "job": "leftovers-1209",
