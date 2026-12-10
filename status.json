@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T15:38:31Z",
- "main": "5ba3309c",
+ "updated": "2026-12-10T15:39:17Z",
+ "main": "fe44719d",
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3673,
+ "ideCredits": 3679,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -47,9 +47,9 @@
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -61,8 +61,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 617
+   "committedAgo": "11 min ago",
+   "logAgeSec": 663
   },
   {
    "job": "track-obstacle-corpse-r2",
@@ -72,8 +72,8 @@
    "owner": "Mac Model Art Claude Sonnet 5.5",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 450
+   "committedAgo": "8 min ago",
+   "logAgeSec": 496
   },
   {
    "job": "meta-starter-evidence",
@@ -105,8 +105,8 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3653516a",
-   "committedAgo": "52 seconds ago",
-   "logAgeSec": 52
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "track-obstacle-art",
@@ -116,7 +116,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +138,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "4e785ede",
-   "committedAgo": "61 minutes ago",
+   "committedAgo": "62 minutes ago",
    "logAgeSec": null
   },
   {
@@ -249,17 +249,6 @@
    "state": "done",
    "commit": "ab3d75c1",
    "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gore-r2",
-   "what": "Job: gore-r2 (budget 40 credits; Producer, 2026-12-09, open items of gore-pass / gore-settings, Mac Gameplay handoff 2026-12-09)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Gameplay",
-   "state": "done",
-   "commit": "734440ab",
-   "committedAgo": "25 hours ago",
    "logAgeSec": null
   }
  ]
