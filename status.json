@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:12:39Z",
+ "updated": "2026-12-10T14:13:28Z",
  "main": "f8f4c9ff",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -15,33 +15,33 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on grade-translate-vi (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 16,
+   "ageMin": 17,
    "role": "idle",
-   "state": "ALIVE, last seen 16 min ago"
+   "state": "ALIVE, last seen 17 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on track-obstacle-art (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -54,7 +54,7 @@
    "state": "running",
    "commit": "ac0dcb8e",
    "committedAgo": "4 minutes ago",
-   "logAgeSec": 209
+   "logAgeSec": 258
   },
   {
    "job": "stop-chest-r2",
@@ -64,8 +64,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "f0517727",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 1105
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 1154
   },
   {
    "job": "model-compare-test",
@@ -75,8 +75,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "95e6c929",
-   "committedAgo": "50 minutes ago",
-   "logAgeSec": 3006
+   "committedAgo": "51 minutes ago",
+   "logAgeSec": 3054
   },
   {
    "job": "zombie-paint-poc",
@@ -86,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "6d65bb8d",
-   "committedAgo": "39 minutes ago",
-   "logAgeSec": 2345
+   "committedAgo": "40 minutes ago",
+   "logAgeSec": 2394
   },
   {
    "job": "status-relay-inbox",
@@ -98,7 +98,7 @@
    "state": "idle",
    "commit": "e89c312a",
    "committedAgo": "76 minutes ago",
-   "logAgeSec": 4536
+   "logAgeSec": 4585
   },
   {
    "job": "stop-street-layout",
@@ -108,8 +108,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "69 minutes ago",
-   "logAgeSec": 4121
+   "committedAgo": "70 minutes ago",
+   "logAgeSec": 4169
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 148674
+   "logAgeSec": 148723
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 77231
+   "logAgeSec": 77280
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "24 hours ago",
-   "logAgeSec": 85944
+   "logAgeSec": 85993
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 83111
+   "logAgeSec": 83160
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "24 hours ago",
-   "logAgeSec": 84618
+   "logAgeSec": 84667
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 253575
+   "logAgeSec": 253624
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 259930
+   "logAgeSec": 259979
   },
   {
    "job": "agenthub-docs-by-os",
@@ -251,7 +251,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "13 minutes ago",
+   "committedAgo": "14 minutes ago",
    "logAgeSec": null
   },
   {
