@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:01:47Z",
+ "updated": "2026-12-10T14:02:36Z",
  "main": "9597bb2c",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -15,33 +15,33 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 22,
+   "ageMin": 23,
    "role": "working on model-compare-test (CHECKPOINT)",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-obstacle-art (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -54,7 +54,7 @@
    "state": "running",
    "commit": "f0517727",
    "committedAgo": "8 minutes ago",
-   "logAgeSec": 453
+   "logAgeSec": 501
   },
   {
    "job": "track-obstacle-art",
@@ -64,8 +64,8 @@
    "owner": "Windows sub-agent running",
    "state": "running",
    "commit": "b139e240",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 106
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 154
   },
   {
    "job": "model-compare-test",
@@ -75,8 +75,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1367
+   "committedAgo": "23 min ago",
+   "logAgeSec": 1416
   },
   {
    "job": "zombie-paint-poc",
@@ -86,8 +86,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "6d65bb8d",
-   "committedAgo": "28 minutes ago",
-   "logAgeSec": 1693
+   "committedAgo": "29 minutes ago",
+   "logAgeSec": 1742
   },
   {
    "job": "status-relay-inbox",
@@ -97,8 +97,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "e89c312a",
-   "committedAgo": "65 minutes ago",
-   "logAgeSec": 3884
+   "committedAgo": "66 minutes ago",
+   "logAgeSec": 3933
   },
   {
    "job": "stop-street-layout",
@@ -108,8 +108,8 @@
    "owner": "Windows sub-agent",
    "state": "idle",
    "commit": "281fde8c",
-   "committedAgo": "58 minutes ago",
-   "logAgeSec": 3469
+   "committedAgo": "59 minutes ago",
+   "logAgeSec": 3517
   },
   {
    "job": "agenthub-win-wmi-start",
@@ -175,7 +175,7 @@
    "state": "done",
    "commit": "5d1284a7",
    "committedAgo": "2 days ago",
-   "logAgeSec": 148022
+   "logAgeSec": 148071
   },
   {
    "job": "track-obstacles",
@@ -186,7 +186,7 @@
    "state": "done",
    "commit": "d2f2dea7",
    "committedAgo": "21 hours ago",
-   "logAgeSec": 76579
+   "logAgeSec": 76628
   },
   {
    "job": "location-tonight",
@@ -197,7 +197,7 @@
    "state": "done",
    "commit": "74eb8384",
    "committedAgo": "24 hours ago",
-   "logAgeSec": 85292
+   "logAgeSec": 85340
   },
   {
    "job": "status-local-agents",
@@ -208,7 +208,7 @@
    "state": "done",
    "commit": "cd7444e8",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 82459
+   "logAgeSec": 82507
   },
   {
    "job": "stop-fence-line",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "65a1dbfd",
    "committedAgo": "23 hours ago",
-   "logAgeSec": 83966
+   "logAgeSec": 84015
   },
   {
    "job": "camp-r1",
@@ -230,7 +230,7 @@
    "state": "done",
    "commit": "46c9d470",
    "committedAgo": "3 days ago",
-   "logAgeSec": 252923
+   "logAgeSec": 252971
   },
   {
    "job": "gun-feel-audit",
@@ -241,7 +241,7 @@
    "state": "done",
    "commit": "b0ed0908",
    "committedAgo": "3 days ago",
-   "logAgeSec": 259278
+   "logAgeSec": 259327
   },
   {
    "job": "agenthub-docs-by-os",
@@ -251,7 +251,7 @@
    "owner": "Kiro worker",
    "state": "done",
    "commit": "9597bb2c",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
