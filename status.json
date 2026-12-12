@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:17:00Z",
+ "updated": "2026-12-12T12:17:46Z",
  "main": "169f3ac8",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 4174,
+ "ideCredits": 4175,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,17 +31,17 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 0,
    "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
@@ -55,9 +55,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "working on travel-street-greenery (CLAIMED)",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   }
  ],
  "jobs": [
@@ -66,11 +66,11 @@
    "what": "",
    "stage": "claimed",
    "progress": 0.2,
-   "owner": "Mac Director Opus",
+   "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 85
+   "committedAgo": "0 min ago",
+   "logAgeSec": 17
   },
   {
    "job": "travel-street-greenery",
@@ -80,8 +80,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 737
+   "committedAgo": "13 min ago",
+   "logAgeSec": 783
   },
   {
    "job": "flags-default-on",
@@ -92,7 +92,7 @@
    "state": "idle",
    "commit": "e8e54110",
    "committedAgo": "7 hours ago",
-   "logAgeSec": 24267
+   "logAgeSec": 24313
   },
   {
    "job": "meta-starter-evidence",
