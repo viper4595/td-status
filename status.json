@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:53:22Z",
+ "updated": "2026-12-12T13:54:06Z",
  "main": "a9e19ed5",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4406,
+ "ideCredits": 4420,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,44 +31,55 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 0,
+   "role": "working on director-alias-routing (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "idle",
+   "role": "working on director-alias-routing (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
-   "role": "working on platform-lamps-benches (ALIVE)",
-   "state": "ALIVE, last seen 3 min ago"
+   "ageMin": 0,
+   "role": "working on travel-street-greenery (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "director-alias-routing",
+   "what": "Intent",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac UI Systems",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 0
+  },
   {
    "job": "platform-lamps-benches",
    "what": "Intent",
@@ -77,19 +88,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "ed1b497a",
-   "committedAgo": "86 minutes ago",
-   "logAgeSec": 5179
-  },
-  {
-   "job": "director-alias-routing",
-   "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "committedAgo": "87 minutes ago",
+   "logAgeSec": 5223
   },
   {
    "job": "meta-starter-evidence",
@@ -143,7 +143,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "d0e68c15",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +154,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ae93a383",
-   "committedAgo": "7 minutes ago",
+   "committedAgo": "8 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -198,7 +198,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "59 minutes ago",
+   "committedAgo": "60 minutes ago",
    "logAgeSec": null
   },
   {
@@ -209,7 +209,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "86 minutes ago",
+   "committedAgo": "87 minutes ago",
    "logAgeSec": null
   },
   {
