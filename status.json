@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:44:24Z",
- "main": "c4b9dc0a",
+ "updated": "2026-12-12T12:45:11Z",
+ "main": "539c6f8e",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 4232,
+ "ideCredits": 4242,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "working on travel-street-greenery (RECEIVED)",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "idle",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -39,25 +39,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 16,
-   "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 16 min ago"
+   "ageMin": 0,
+   "role": "working on flags-default-on-gate (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "idle",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "working on platform-lamps-benches (CLAIMED)",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -70,7 +70,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 72
+   "logAgeSec": 119
   },
   {
    "job": "platform-lamps-benches",
@@ -80,8 +80,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 320
+   "committedAgo": "6 min ago",
+   "logAgeSec": 367
   },
   {
    "job": "meta-starter-evidence",
@@ -124,7 +124,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
