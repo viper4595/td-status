@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:33:39Z",
+ "updated": "2026-12-12T16:34:20Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "c73ba69b",
@@ -17,65 +17,65 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 98,
+   "ageMin": 99,
    "role": "idle",
-   "state": "SILENT, last seen 98 min ago"
+   "state": "SILENT, last seen 99 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 98,
+   "ageMin": 99,
    "role": "idle",
-   "state": "SILENT, last seen 98 min ago"
+   "state": "SILENT, last seen 99 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
+   "live": "SILENT",
+   "ageMin": 122,
+   "role": "idle",
+   "state": "SILENT, last seen 122 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
    "live": "SILENT",
    "ageMin": 121,
    "role": "idle",
    "state": "SILENT, last seen 121 min ago"
   },
   {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 120,
-   "role": "idle",
-   "state": "SILENT, last seen 120 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 98,
+   "ageMin": 99,
    "role": "idle",
-   "state": "SILENT, last seen 98 min ago"
+   "state": "SILENT, last seen 99 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 98,
+   "ageMin": 99,
    "role": "idle",
-   "state": "SILENT, last seen 98 min ago"
+   "state": "SILENT, last seen 99 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 98,
+   "ageMin": 99,
    "role": "idle",
-   "state": "SILENT, last seen 98 min ago"
+   "state": "SILENT, last seen 99 min ago"
   }
  ],
  "jobs": [
@@ -87,8 +87,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5943 min ago",
-   "logAgeSec": 356621
+   "committedAgo": "5944 min ago",
+   "logAgeSec": 356661
   },
   {
    "job": "playable-build-tonight",
@@ -98,8 +98,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5817 min ago",
-   "logAgeSec": 349061
+   "committedAgo": "5818 min ago",
+   "logAgeSec": 349101
   },
   {
    "job": "zombie-slide-no-anim",
@@ -110,7 +110,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "56 min ago",
-   "logAgeSec": 3376
+   "logAgeSec": 3417
   },
   {
    "job": "travel-street-greenery",
@@ -120,7 +120,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "ed153b6c",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -131,7 +131,7 @@
    "owner": "Mac Director Opus",
    "state": "done",
    "commit": "851265c1",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "57 minutes ago",
+   "committedAgo": "58 minutes ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c44dd30c",
-   "committedAgo": "61 minutes ago",
+   "committedAgo": "62 minutes ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "82 minutes ago",
+   "committedAgo": "83 minutes ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +175,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "88 minutes ago",
+   "committedAgo": "89 minutes ago",
    "logAgeSec": null
   },
   {
