@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T04:44:32Z",
- "main": "04520741",
+ "updated": "2026-12-12T04:45:26Z",
+ "main": "f8abe2ae",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3955,
+ "ideCredits": 3965,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,46 +15,46 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on flags-default-on (CLAIMED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on scene-nhatrang-r5 (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "working on watcher-peer-wake (CLAIMED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 0,
+   "role": "working on watcher-peer-wake (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
   {
    "job": "watcher-peer-wake",
    "what": "Intent",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "reporting",
+   "progress": 0.7,
    "owner": "Windows UI Systems",
    "state": "running",
-   "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 123
+   "commit": "8a436b64",
+   "committedAgo": "25 seconds ago",
+   "logAgeSec": 24
   },
   {
    "job": "scene-nhatrang-r5",
@@ -64,8 +64,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 117
+   "committedAgo": "2 min ago",
+   "logAgeSec": 170
   },
   {
    "job": "flags-default-on",
@@ -75,8 +75,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 57
+   "committedAgo": "1 min ago",
+   "logAgeSec": 110
   },
   {
    "job": "meta-starter-evidence",
