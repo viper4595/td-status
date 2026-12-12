@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T11:53:02Z",
- "main": "4a7aa40f",
+ "updated": "2026-12-12T11:53:48Z",
+ "main": "bd6a07f0",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4132,
+ "ideCredits": 4133,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,31 +31,20 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on scene-nhatrang-r5 (CLAIMED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "scene-nhatrang-r5",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Mac Model Art",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 89
-  },
   {
    "job": "flags-default-on",
    "what": "Intent",
@@ -65,7 +54,7 @@
    "state": "idle",
    "commit": "e8e54110",
    "committedAgo": "6 hours ago",
-   "logAgeSec": 22830
+   "logAgeSec": 22876
   },
   {
    "job": "meta-starter-evidence",
@@ -110,6 +99,17 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
+  },
+  {
+   "job": "scene-nhatrang-r5",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac Director Opus",
+   "state": "done",
+   "commit": "351cc609",
+   "committedAgo": "7 hours ago",
+   "logAgeSec": 24091
   },
   {
    "job": "watcher-peer-wake",
