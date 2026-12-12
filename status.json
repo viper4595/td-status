@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T05:00:11Z",
- "main": "2d84bad2",
+ "updated": "2026-12-12T05:00:57Z",
+ "main": "d5d0ba64",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4013,
+ "ideCredits": 4017,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,33 +15,33 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 17,
-   "role": "working on scene-nhatrang-r5 (CLAIMED)",
-   "state": "ALIVE, last seen 17 min ago"
+   "ageMin": 0,
+   "role": "working on scene-nhatrang-r5 (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 14,
+   "ageMin": 15,
    "role": "idle",
-   "state": "ALIVE, last seen 14 min ago"
+   "state": "ALIVE, last seen 15 min ago"
   }
  ],
  "jobs": [
@@ -54,18 +54,18 @@
    "state": "running",
    "commit": "7f7e49ae",
    "committedAgo": "17 minutes ago",
-   "logAgeSec": 823
+   "logAgeSec": 869
   },
   {
    "job": "scene-nhatrang-r5",
    "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
+   "stage": "reporting",
+   "progress": 0.7,
    "owner": "Windows Model Art",
    "state": "running",
-   "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1056
+   "commit": "e0b55a42",
+   "committedAgo": "51 seconds ago",
+   "logAgeSec": 51
   },
   {
    "job": "meta-starter-evidence",
@@ -119,7 +119,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
