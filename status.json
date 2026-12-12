@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T15:38:41Z",
+ "updated": "2026-12-12T15:39:22Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "a8a8a616",
  "kiroSessions": 1,
  "kiroMax": 5,
- "ideCredits": 2692,
+ "ideCredits": 2693,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,57 +25,57 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
+   "live": "SILENT",
+   "ageMin": 67,
+   "role": "idle",
+   "state": "SILENT, last seen 67 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
    "live": "SILENT",
    "ageMin": 66,
    "role": "idle",
    "state": "SILENT, last seen 66 min ago"
   },
   {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 65,
-   "role": "idle",
-   "state": "SILENT, last seen 65 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 43,
+   "ageMin": 44,
    "role": "idle",
-   "state": "SILENT, last seen 43 min ago"
+   "state": "SILENT, last seen 44 min ago"
   }
  ],
  "jobs": [
@@ -88,7 +88,7 @@
    "state": "running",
    "commit": "b4334925",
    "committedAgo": "7 minutes ago",
-   "logAgeSec": 398
+   "logAgeSec": 439
   },
   {
    "job": "zombie-slide-no-anim",
@@ -99,7 +99,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 77
+   "logAgeSec": 119
   },
   {
    "job": "meta-starter-evidence",
@@ -109,8 +109,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5888 min ago",
-   "logAgeSec": 353322
+   "committedAgo": "5889 min ago",
+   "logAgeSec": 353363
   },
   {
    "job": "playable-build-tonight",
@@ -120,8 +120,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5762 min ago",
-   "logAgeSec": 345762
+   "committedAgo": "5763 min ago",
+   "logAgeSec": 345803
   },
   {
    "job": "travel-street-greenery",
@@ -131,8 +131,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "",
-   "committedAgo": "21 min ago",
-   "logAgeSec": 1296
+   "committedAgo": "22 min ago",
+   "logAgeSec": 1338
   },
   {
    "job": "gun-front-idle",
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c44dd30c",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "27 minutes ago",
+   "committedAgo": "28 minutes ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +175,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -208,7 +208,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "8364c04c",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -230,7 +230,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "82 minutes ago",
+   "committedAgo": "83 minutes ago",
    "logAgeSec": null
   },
   {
