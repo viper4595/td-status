@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T04:56:20Z",
- "main": "f0fc35da",
+ "updated": "2026-12-12T04:57:07Z",
+ "main": "2d84bad2",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4003,
+ "ideCredits": 4007,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,36 +15,47 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
-   "role": "working on flags-default-on (CLAIMED)",
-   "state": "ALIVE, last seen 12 min ago"
+   "ageMin": 0,
+   "role": "working on flags-default-on (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "working on scene-nhatrang-r5 (CLAIMED)",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 10,
+   "ageMin": 11,
    "role": "idle",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "flags-default-on",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Windows Gameplay",
+   "state": "running",
+   "commit": "7f7e49ae",
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 639
+  },
   {
    "job": "scene-nhatrang-r5",
    "what": "",
@@ -53,19 +64,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 825
-  },
-  {
-   "job": "flags-default-on",
-   "what": "Intent",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Windows Gameplay",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 765
+   "committedAgo": "14 min ago",
+   "logAgeSec": 872
   },
   {
    "job": "meta-starter-evidence",
@@ -119,7 +119,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
