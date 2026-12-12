@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:54:45Z",
- "main": "be34f94c",
+ "updated": "2026-12-12T12:55:33Z",
+ "main": "429e7a12",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4267,
+ "ideCredits": 4269,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "working on travel-street-greenery (RECEIVED)",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,41 +31,41 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "working on scene-nhatrang-r5 (CHECKPOINT)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on watcher-inbox-offset (RECEIVED)",
+   "role": "working on watcher-inbox-offset (CLAIMED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on flags-default-on-gate (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "working on platform-lamps-benches (CLAIMED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   }
  ],
  "jobs": [
@@ -77,8 +77,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 692
+   "committedAgo": "12 min ago",
+   "logAgeSec": 741
   },
   {
    "job": "platform-lamps-benches",
@@ -88,8 +88,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 940
+   "committedAgo": "16 min ago",
+   "logAgeSec": 989
   },
   {
    "job": "watcher-inbox-offset",
@@ -100,18 +100,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 3
-  },
-  {
-   "job": "credit-savings-tools",
-   "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 37
   },
   {
    "job": "meta-starter-evidence",
@@ -144,6 +133,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "credit-savings-tools",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "89506845",
+   "committedAgo": "88 seconds ago",
    "logAgeSec": null
   },
   {
@@ -287,17 +287,6 @@
    "state": "done",
    "commit": "164bc3f8",
    "committedAgo": "29 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "track-obstacle-corpse-r2",
-   "what": "Job: track-obstacle-corpse-r2 (budget 35 credits; Producer 2026-12-10; follow-up of track-obstacle-art)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Model Art Claude Sonnet 5.5",
-   "state": "done",
-   "commit": "3b304390",
-   "committedAgo": "2 days ago",
    "logAgeSec": null
   }
  ]
