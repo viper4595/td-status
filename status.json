@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T04:46:15Z",
- "main": "f8abe2ae",
+ "updated": "2026-12-12T04:47:05Z",
+ "main": "47112185",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3975,
+ "ideCredits": 3977,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,33 +15,33 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on flags-default-on (CLAIMED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 0,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on scene-nhatrang-r5 (CLAIMED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 220
+   "committedAgo": "4 min ago",
+   "logAgeSec": 269
   },
   {
    "job": "flags-default-on",
@@ -64,8 +64,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 160
+   "committedAgo": "3 min ago",
+   "logAgeSec": 209
   },
   {
    "job": "meta-starter-evidence",
@@ -119,8 +119,8 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "17 seconds ago",
-   "logAgeSec": 16
+   "committedAgo": "71 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "blocked-track-looks",
@@ -262,17 +262,6 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3653516a",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "track-obstacle-art",
-   "what": "Job: track-obstacle-art (after track-obstacles checkpoint OK; budget 40 credits)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "5c0f50b7",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
