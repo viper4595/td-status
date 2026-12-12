@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:21:02Z",
- "main": "ece31bc4",
+ "updated": "2026-12-12T14:21:44Z",
+ "main": "03d6e21c",
  "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 2440,
+ "ideCredits": 2445,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 13,
-   "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "ageMin": 0,
+   "role": "working on nhatrang-street-polish (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,9 +31,9 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on nhatrang-street-polish (CHECKPOINT)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on nhatrang-street-polish (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac UI Systems",
@@ -47,17 +47,17 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -85,8 +85,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 338
+   "committedAgo": "6 min ago",
+   "logAgeSec": 380
   },
   {
    "job": "td-cleanup",
@@ -97,18 +97,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 365
+   "logAgeSec": 407
   },
   {
    "job": "nhatrang-street-polish",
    "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Mac Model Art",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Director Opus",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 94
+   "committedAgo": "0 min ago",
+   "logAgeSec": 2
   },
   {
    "job": "credit-guard",
@@ -119,18 +119,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 7
-  },
-  {
-   "job": "licence-audit-release",
-   "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 49
   },
   {
    "job": "meta-starter-evidence",
@@ -166,6 +155,17 @@
    "logAgeSec": null
   },
   {
+   "job": "licence-audit-release",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "7b478d3d",
+   "committedAgo": "41 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "td-cleanup-win",
    "what": "",
    "stage": "done",
@@ -173,7 +173,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c3497319",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "f650fc42",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "d0e68c15",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ae93a383",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "55 minutes ago",
+   "committedAgo": "56 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "70 minutes ago",
+   "committedAgo": "71 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +261,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "83 minutes ago",
+   "committedAgo": "84 minutes ago",
    "logAgeSec": null
   },
   {
@@ -272,7 +272,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
@@ -306,17 +306,6 @@
    "state": "done",
    "commit": "c2318166",
    "committedAgo": "25 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-yard-trees",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "dd29798b",
-   "committedAgo": "26 hours ago",
    "logAgeSec": null
   }
  ]
