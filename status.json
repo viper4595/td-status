@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T00:17:53Z",
- "main": "58bfdaa0",
- "kiroSessions": 4,
+ "updated": "2026-12-12T04:35:08Z",
+ "main": "ee8bf206",
+ "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3873,
+ "ideCredits": 3918,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -12,42 +12,40 @@
    "state": "active"
   },
   {
-   "who": "Mac Director Opus",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 2,
-   "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
-  },
-  {
-   "who": "Mac Manager",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 0,
-   "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 3,
-   "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 0,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "SILENT, last seen 35 min ago"
   }
  ],
  "jobs": [
   {
+   "job": "flags-default-on",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "platform-lamps-benches",
+   "what": "Intent",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -68,7 +66,7 @@
    "logAgeSec": null
   },
   {
-   "job": "stop-street-layout-r2",
+   "job": "scene-nhatrang-r5",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -79,6 +77,149 @@
    "logAgeSec": null
   },
   {
+   "job": "travel-street-greenery",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "watcher-peer-wake",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "blocked-track-looks",
+   "what": "Intent: the blocked track in front of the train looks different from run to run (red bus wreck, rubble heap, car pile, corpse...",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c2318166",
+   "committedAgo": "15 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-yard-trees",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "dd29798b",
+   "committedAgo": "16 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-street-b-c-blocks",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "583d0df5",
+   "committedAgo": "16 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "dalat-station-r3",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "e46f4a16",
+   "committedAgo": "16 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "dalat-station-ground",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "140a424a",
+   "committedAgo": "17 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-street-layout-r3",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "1ac3882d",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-nhatrang-r2",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "352d8348",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "first-run-hints",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "76ee2f4c",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-curved-rail",
+   "what": "Intent (user, 2026-12-11 \"\u0110\u01b0\u1eddng ray c\u00f2n th\u1eb3ng, s\u1eeda nha\"): at street_stop_a the train stands on a clearly curved rail like",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "7190a716",
+   "committedAgo": "19 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "scene-nhatrang-r1",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c67f532e",
+   "committedAgo": "20 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "stop-street-layout-r2",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac Director Opus",
+   "state": "done",
+   "commit": "164bc3f8",
+   "committedAgo": "21 hours ago",
+   "logAgeSec": null
+  },
+  {
    "job": "track-obstacle-corpse-r2",
    "what": "Job: track-obstacle-corpse-r2 (budget 35 credits; Producer 2026-12-10; follow-up of track-obstacle-art)",
    "stage": "done",
@@ -86,7 +227,7 @@
    "owner": "Mac Model Art Claude Sonnet 5.5",
    "state": "done",
    "commit": "3b304390",
-   "committedAgo": "8 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -97,7 +238,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3653516a",
-   "committedAgo": "9 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -108,128 +249,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "5c0f50b7",
-   "committedAgo": "9 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "director-role",
-   "what": "Job: director-role (user decision 2026-12-10; budget 40 credits; docs + small scripts, no game code)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "ab0ec1fc",
-   "committedAgo": "9 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-jobs-fresh",
-   "what": "Job: status-jobs-fresh (budget 10 credits; user 2026-12-10; Mac UI Systems, sonnet)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "4e785ede",
-   "committedAgo": "10 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "model-compare-test",
-   "what": "Job: model-compare-test (user decision 2026-12-10; budget: pilot <= 30 credits, then the Producer sets the rest; credits on the...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "3856db59",
-   "committedAgo": "10 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "agenthub-docs-by-os",
-   "what": "Job: agenthub-docs-by-os (budget 12 credits; user 2026-12-10; docs + steering only, no script changes)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems Claude Sonnet 5.5",
-   "state": "done",
-   "commit": "9597bb2c",
-   "committedAgo": "10 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-chest-r2",
-   "what": "Job: stop-chest-r2 (budget 20 credits; Producer, 2026-12-09; open items of stop-chest)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Gameplay",
-   "state": "done",
-   "commit": "f0517727",
-   "committedAgo": "10 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "zombie-paint-poc",
-   "what": "Job: zombie-paint-poc (budget 30 credits; user approved 2026-12-10; Windows Model Art, sonnet; checkpoint first)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "6d65bb8d",
-   "committedAgo": "11 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-street-layout",
-   "what": "Job: stop-street-layout (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Layout target\"; budget: checkpoint <=...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "281fde8c",
-   "committedAgo": "11 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-relay-inbox",
-   "what": "Job: status-relay-inbox (budget 10 credits; user 2026-12-10; Windows UI/Systems, sonnet)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows UI Systems",
-   "state": "done",
-   "commit": "e89c312a",
-   "committedAgo": "11 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "track-obstacles",
-   "what": "Job: track-obstacles (user decision 2026-12-09; rule docs/memory/gameplay/stops-kits.md \"Kinds\", blocked track; budget:...",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Gameplay",
-   "state": "done",
-   "commit": "e018d902",
-   "committedAgo": "32 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "leftovers-1209",
-   "what": "Job: leftovers-1209 (budget 20 credits; Producer, 2026-12-09)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Gameplay",
-   "state": "done",
-   "commit": "520c361c",
-   "committedAgo": "32 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "main-gate-1209",
-   "what": "Job: main-gate-1209 (budget 25 credits; Producer, 2026-12-09)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "c09ce329",
-   "committedAgo": "33 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   }
  ]
