@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:55:39Z",
+ "updated": "2026-12-12T15:56:20Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0a12d077",
@@ -25,57 +25,57 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
+   "live": "SILENT",
+   "ageMin": 84,
+   "role": "idle",
+   "state": "SILENT, last seen 84 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
    "live": "SILENT",
    "ageMin": 83,
    "role": "idle",
    "state": "SILENT, last seen 83 min ago"
   },
   {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 82,
-   "role": "idle",
-   "state": "SILENT, last seen 82 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   }
  ],
  "jobs": [
@@ -87,8 +87,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "eeb8d6ee",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 196
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 237
   },
   {
    "job": "travel-street-greenery",
@@ -98,8 +98,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 615
+   "committedAgo": "0 min ago",
+   "logAgeSec": 41
   },
   {
    "job": "meta-starter-evidence",
@@ -109,8 +109,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5905 min ago",
-   "logAgeSec": 354341
+   "committedAgo": "5906 min ago",
+   "logAgeSec": 354382
   },
   {
    "job": "playable-build-tonight",
@@ -120,8 +120,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5779 min ago",
-   "logAgeSec": 346781
+   "committedAgo": "5780 min ago",
+   "logAgeSec": 346822
   },
   {
    "job": "zombie-slide-no-anim",
@@ -132,7 +132,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1096
+   "logAgeSec": 1137
   },
   {
    "job": "gun-front-idle",
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c44dd30c",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "44 minutes ago",
+   "committedAgo": "45 minutes ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +175,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "50 minutes ago",
+   "committedAgo": "51 minutes ago",
    "logAgeSec": null
   },
   {
@@ -208,7 +208,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "8364c04c",
-   "committedAgo": "89 minutes ago",
+   "committedAgo": "2 hours ago",
    "logAgeSec": null
   },
   {
