@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:12:17Z",
+ "updated": "2026-12-12T12:13:04Z",
  "main": "aaad4ecb",
  "kiroSessions": 6,
  "kiroMax": 5,
@@ -23,9 +23,9 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 10,
+   "ageMin": 11,
    "role": "idle",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -39,25 +39,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "working on flags-default-on (RECEIVED)",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 10,
+   "ageMin": 11,
    "role": "idle",
-   "state": "ALIVE, last seen 10 min ago"
+   "state": "ALIVE, last seen 11 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on travel-street-greenery (CLAIMED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +69,8 @@
    "owner": "Mac Director Opus",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 23
+   "committedAgo": "1 min ago",
+   "logAgeSec": 69
   },
   {
    "job": "flags-default-on",
@@ -80,8 +80,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 571
+   "committedAgo": "10 min ago",
+   "logAgeSec": 617
   },
   {
    "job": "travel-street-greenery",
@@ -91,8 +91,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 454
+   "committedAgo": "8 min ago",
+   "logAgeSec": 500
   },
   {
    "job": "meta-starter-evidence",
