@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T04:39:42Z",
+ "updated": "2026-12-12T04:40:27Z",
  "main": "4d30b40b",
- "kiroSessions": 1,
+ "kiroSessions": 4,
  "kiroMax": 5,
  "ideCredits": 3926,
  "agents": [
@@ -12,7 +12,31 @@
    "state": "active"
   },
   {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
    "who": "Windows Manager",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Windows Model Art",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "working on track-obstacle-corpse-r2 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
@@ -194,7 +218,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "7190a716",
-   "committedAgo": "19 hours ago",
+   "committedAgo": "20 hours ago",
    "logAgeSec": null
   },
   {
