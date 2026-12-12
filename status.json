@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T05:00:57Z",
+ "updated": "2026-12-12T05:01:45Z",
  "main": "d5d0ba64",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4017,
+ "ideCredits": 4023,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Manager",
@@ -31,9 +31,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on scene-nhatrang-r5 (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
@@ -46,17 +46,6 @@
  ],
  "jobs": [
   {
-   "job": "flags-default-on",
-   "what": "Intent",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "Windows Gameplay",
-   "state": "running",
-   "commit": "7f7e49ae",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 869
-  },
-  {
    "job": "scene-nhatrang-r5",
    "what": "",
    "stage": "reporting",
@@ -64,8 +53,19 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "e0b55a42",
-   "committedAgo": "51 seconds ago",
-   "logAgeSec": 51
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": 97
+  },
+  {
+   "job": "flags-default-on",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "Windows Gameplay",
+   "state": "idle",
+   "commit": "7f7e49ae",
+   "committedAgo": "18 minutes ago",
+   "logAgeSec": 916
   },
   {
    "job": "meta-starter-evidence",
@@ -119,7 +119,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -152,7 +152,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "583d0df5",
-   "committedAgo": "16 hours ago",
+   "committedAgo": "17 hours ago",
    "logAgeSec": null
   },
   {
