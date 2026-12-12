@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:25:50Z",
- "main": "14f56ecb",
+ "updated": "2026-12-12T13:26:36Z",
+ "main": "c41d2851",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4347,
+ "ideCredits": 4352,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,25 +15,25 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "working on travel-street-greenery (RECEIVED)",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 14,
+   "ageMin": 15,
    "role": "idle",
-   "state": "ALIVE, last seen 14 min ago"
+   "state": "ALIVE, last seen 15 min ago"
   },
   {
    "who": "Mac UI Systems",
@@ -55,17 +55,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 20,
+   "ageMin": 21,
    "role": "idle",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "working on travel-street-greenery (ALIVE)",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   }
  ],
  "jobs": [
@@ -77,8 +77,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "42 min ago",
-   "logAgeSec": 2558
+   "committedAgo": "43 min ago",
+   "logAgeSec": 2604
   },
   {
    "job": "platform-lamps-benches",
@@ -88,19 +88,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "ed1b497a",
-   "committedAgo": "59 minutes ago",
-   "logAgeSec": 3527
-  },
-  {
-   "job": "kb-rag-step1",
-   "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "committedAgo": "60 minutes ago",
+   "logAgeSec": 3572
   },
   {
    "job": "meta-starter-evidence",
@@ -136,6 +125,17 @@
    "logAgeSec": null
   },
   {
+   "job": "kb-rag-step1",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "3e7c80d1",
+   "committedAgo": "62 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "research-unirig-polyhaven",
    "what": "Intent",
    "stage": "done",
@@ -143,7 +143,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +154,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -275,17 +275,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "76ee2f4c",
-   "committedAgo": "28 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-curved-rail",
-   "what": "Intent (user, 2026-12-11 \"\u0110\u01b0\u1eddng ray c\u00f2n th\u1eb3ng, s\u1eeda nha\"): at street_stop_a the train stands on a clearly curved rail like",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "7190a716",
    "committedAgo": "28 hours ago",
    "logAgeSec": null
   }
