@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:01:35Z",
+ "updated": "2026-12-12T14:02:19Z",
  "main": "f94f0af7",
- "kiroSessions": 7,
+ "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 4464,
+ "ideCredits": 4466,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,17 +15,17 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -39,17 +39,17 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Windows Manager",
@@ -66,6 +66,14 @@
    "ageMin": 2,
    "role": "working on travel-street-greenery (ALIVE)",
    "state": "ALIVE, last seen 2 min ago"
+  },
+  {
+   "who": "Windows UI Systems",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -78,7 +86,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 427
+   "logAgeSec": 471
   },
   {
    "job": "platform-lamps-benches",
@@ -88,8 +96,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 178
+   "committedAgo": "3 min ago",
+   "logAgeSec": 222
   },
   {
    "job": "director-alias-routing",
@@ -99,8 +107,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 150
+   "committedAgo": "3 min ago",
+   "logAgeSec": 194
   },
   {
    "job": "meta-starter-evidence",
@@ -165,7 +173,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ae93a383",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +184,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
