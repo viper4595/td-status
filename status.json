@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:10:45Z",
+ "updated": "2026-12-12T12:11:31Z",
  "main": "aaad4ecb",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 4162,
+ "ideCredits": 4163,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,41 +15,41 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on scene-nhatrang-r5 (CHECKPOINT)",
+   "role": "working on scene-nhatrang-r5 (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on flags-default-on (RECEIVED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 9,
    "role": "idle",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 9 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -64,13 +64,13 @@
   {
    "job": "scene-nhatrang-r5",
    "what": "",
-   "stage": "working",
-   "progress": 0.5,
+   "stage": "claimed",
+   "progress": 0.2,
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 30
+   "logAgeSec": 25
   },
   {
    "job": "flags-default-on",
@@ -80,8 +80,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 479
+   "committedAgo": "8 min ago",
+   "logAgeSec": 525
   },
   {
    "job": "travel-street-greenery",
@@ -92,7 +92,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 362
+   "logAgeSec": 408
   },
   {
    "job": "meta-starter-evidence",
