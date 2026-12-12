@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:23:07Z",
- "main": "03d6e21c",
+ "updated": "2026-12-12T14:23:48Z",
+ "main": "2ec5f5c7",
  "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 2456,
+ "ideCredits": 2461,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -16,7 +16,7 @@
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "idle",
+   "role": "working on credit-pause (RECEIVED)",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
@@ -31,17 +31,17 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 0,
    "role": "working on nhatrang-street-polish (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -55,9 +55,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 15,
+   "ageMin": 16,
    "role": "idle",
-   "state": "ALIVE, last seen 15 min ago"
+   "state": "ALIVE, last seen 16 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -85,8 +85,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 463
+   "committedAgo": "8 min ago",
+   "logAgeSec": 504
   },
   {
    "job": "td-cleanup",
@@ -97,7 +97,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 490
+   "logAgeSec": 531
+  },
+  {
+   "job": "nhatrang-street-polish",
+   "what": "Intent",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Model Art",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 30
   },
   {
    "job": "credit-guard",
@@ -108,11 +119,11 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 132
+   "logAgeSec": 173
   },
   {
-   "job": "meta-starter-evidence",
-   "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
+   "job": "hunyuan-regeneration",
+   "what": "Intent",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -122,8 +133,8 @@
    "logAgeSec": null
   },
   {
-   "job": "nhatrang-street-polish",
-   "what": "Intent",
+   "job": "meta-starter-evidence",
+   "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -162,7 +173,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "7b478d3d",
-   "committedAgo": "2 minutes ago",
+   "committedAgo": "3 minutes ago",
    "logAgeSec": null
   },
   {
@@ -173,7 +184,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +195,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c3497319",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +217,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "f650fc42",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +228,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "d0e68c15",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +261,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +272,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
@@ -272,7 +283,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "89 minutes ago",
+   "committedAgo": "2 hours ago",
    "logAgeSec": null
   },
   {
