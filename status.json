@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:49:35Z",
+ "updated": "2026-12-12T15:50:16Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0a12d077",
@@ -25,57 +25,57 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
+   "live": "SILENT",
+   "ageMin": 78,
+   "role": "idle",
+   "state": "SILENT, last seen 78 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
    "live": "SILENT",
    "ageMin": 77,
    "role": "idle",
    "state": "SILENT, last seen 77 min ago"
   },
   {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 76,
-   "role": "idle",
-   "state": "SILENT, last seen 76 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   }
  ],
  "jobs": [
@@ -88,7 +88,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 251
+   "logAgeSec": 292
   },
   {
    "job": "zombie-slide-no-anim",
@@ -99,7 +99,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "12 min ago",
-   "logAgeSec": 732
+   "logAgeSec": 773
   },
   {
    "job": "hunyuan-regeneration",
@@ -110,7 +110,7 @@
    "state": "idle",
    "commit": "b4334925",
    "committedAgo": "18 minutes ago",
-   "logAgeSec": 1053
+   "logAgeSec": 1094
   },
   {
    "job": "meta-starter-evidence",
@@ -120,8 +120,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5899 min ago",
-   "logAgeSec": 353977
+   "committedAgo": "5900 min ago",
+   "logAgeSec": 354017
   },
   {
    "job": "playable-build-tonight",
@@ -131,8 +131,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5773 min ago",
-   "logAgeSec": 346417
+   "committedAgo": "5774 min ago",
+   "logAgeSec": 346458
   },
   {
    "job": "gun-front-idle",
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "13 minutes ago",
+   "committedAgo": "14 minutes ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c44dd30c",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "38 minutes ago",
+   "committedAgo": "39 minutes ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +175,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "44 minutes ago",
+   "committedAgo": "45 minutes ago",
    "logAgeSec": null
   },
   {
@@ -186,7 +186,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "869824a6",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
@@ -208,7 +208,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "8364c04c",
-   "committedAgo": "83 minutes ago",
+   "committedAgo": "84 minutes ago",
    "logAgeSec": null
   },
   {
