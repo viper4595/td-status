@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T11:49:59Z",
+ "updated": "2026-12-12T11:50:45Z",
  "main": "e987ff7f",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4129,
+ "ideCredits": 4130,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Mac Manager",
@@ -31,17 +31,17 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 357,
+   "ageMin": 358,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "SILENT, last seen 357 min ago"
+   "state": "SILENT, last seen 358 min ago"
   },
   {
    "who": "Windows Manager",
@@ -55,17 +55,17 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 357,
+   "ageMin": 358,
    "role": "idle",
-   "state": "SILENT, last seen 357 min ago"
+   "state": "SILENT, last seen 358 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 357,
+   "ageMin": 358,
    "role": "idle",
-   "state": "SILENT, last seen 357 min ago"
+   "state": "SILENT, last seen 358 min ago"
   }
  ],
  "jobs": [
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "e8e54110",
    "committedAgo": "6 hours ago",
-   "logAgeSec": 22646
+   "logAgeSec": 22692
   },
   {
    "job": "meta-starter-evidence",
@@ -133,7 +133,7 @@
    "state": "done",
    "commit": "351cc609",
    "committedAgo": "7 hours ago",
-   "logAgeSec": 23862
+   "logAgeSec": 23908
   },
   {
    "job": "watcher-peer-wake",
