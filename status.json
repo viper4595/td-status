@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T15:32:00Z",
+ "updated": "2026-12-12T15:32:41Z",
  "main": "4f01da07",
  "kiroSessions": 1,
  "kiroMax": 5,
- "ideCredits": 2675,
+ "ideCredits": 2678,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Mac Manager",
@@ -39,17 +39,17 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 59,
+   "ageMin": 60,
    "role": "idle",
-   "state": "SILENT, last seen 59 min ago"
+   "state": "SILENT, last seen 60 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 58,
+   "ageMin": 59,
    "role": "idle",
-   "state": "SILENT, last seen 58 min ago"
+   "state": "SILENT, last seen 59 min ago"
   },
   {
    "who": "Windows Manager",
@@ -84,20 +84,9 @@
    "progress": 0.7,
    "owner": "worker (not in the room) running",
    "state": "running",
-   "commit": "1e774750",
-   "committedAgo": "8 minutes ago",
-   "logAgeSec": 480
-  },
-  {
-   "job": "status-truth",
-   "what": "Intent",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "d23f8d48",
-   "committedAgo": "18 seconds ago",
-   "logAgeSec": 18
+   "commit": "b4334925",
+   "committedAgo": "39 seconds ago",
+   "logAgeSec": 39
   },
   {
    "job": "td-cleanup",
@@ -108,7 +97,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "77 min ago",
-   "logAgeSec": 4623
+   "logAgeSec": 4664
   },
   {
    "job": "gun-front-idle",
@@ -135,6 +124,17 @@
   {
    "job": "playable-build-tonight",
    "what": "Job: playable-build-tonight (Windows Gameplay worker; budget 30 credits; branch pc/playable-build-tonight; the user ASKED for a...",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-truth",
+   "what": "Intent",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -173,7 +173,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "26 minutes ago",
+   "committedAgo": "27 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "869824a6",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "1b7c1d67",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
@@ -228,7 +228,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "7b478d3d",
-   "committedAgo": "71 minutes ago",
+   "committedAgo": "72 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c3497319",
-   "committedAgo": "85 minutes ago",
+   "committedAgo": "86 minutes ago",
    "logAgeSec": null
   },
   {
