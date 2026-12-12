@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:46:01Z",
+ "updated": "2026-12-12T12:46:50Z",
  "main": "dba482d1",
- "kiroSessions": 6,
+ "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4246,
+ "ideCredits": 4247,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -31,17 +31,25 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on scene-nhatrang-r5 (CHECKPOINT)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
+  },
+  {
+   "who": "Mac UI Systems",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on flags-default-on-gate (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
@@ -55,9 +63,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "working on platform-lamps-benches (CLAIMED)",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +77,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 169
+   "committedAgo": "3 min ago",
+   "logAgeSec": 218
   },
   {
    "job": "platform-lamps-benches",
@@ -80,8 +88,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 417
+   "committedAgo": "7 min ago",
+   "logAgeSec": 466
   },
   {
    "job": "credit-savings-tools",
@@ -135,7 +143,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
