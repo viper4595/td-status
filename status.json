@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:02:19Z",
- "main": "f94f0af7",
+ "updated": "2026-12-12T14:03:04Z",
+ "main": "6e81ffcf",
  "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 4466,
+ "ideCredits": 4469,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,41 +15,41 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 0,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 0,
    "role": "idle",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 0,
    "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 0,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 8,
+   "ageMin": 0,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 8 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -63,9 +63,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 0,
    "role": "working on travel-street-greenery (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows UI Systems",
@@ -78,17 +78,6 @@
  ],
  "jobs": [
   {
-   "job": "scene-nhatrang-r5",
-   "what": "",
-   "stage": "claimed",
-   "progress": 0.2,
-   "owner": "Mac Model Art",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 471
-  },
-  {
    "job": "platform-lamps-benches",
    "what": "Intent",
    "stage": "claimed",
@@ -96,8 +85,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 222
+   "committedAgo": "4 min ago",
+   "logAgeSec": 267
   },
   {
    "job": "director-alias-routing",
@@ -108,7 +97,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 194
+   "logAgeSec": 239
   },
   {
    "job": "meta-starter-evidence",
@@ -155,6 +144,17 @@
    "logAgeSec": null
   },
   {
+   "job": "scene-nhatrang-r5",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac Model Art",
+   "state": "done",
+   "commit": "f650fc42",
+   "committedAgo": "57 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "rules-one-set-prompts",
    "what": "Intent",
    "stage": "done",
@@ -162,7 +162,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "d0e68c15",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
@@ -206,7 +206,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "68 minutes ago",
+   "committedAgo": "69 minutes ago",
    "logAgeSec": null
   },
   {
@@ -295,17 +295,6 @@
    "state": "done",
    "commit": "140a424a",
    "committedAgo": "27 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "stop-street-layout-r3",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "1ac3882d",
-   "committedAgo": "28 hours ago",
    "logAgeSec": null
   }
  ]
