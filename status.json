@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:08:07Z",
+ "updated": "2026-12-12T13:08:54Z",
  "main": "2bd216a0",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4301,
+ "ideCredits": 4302,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -55,17 +55,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
-   "role": "working on platform-lamps-benches (CLAIMED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "ageMin": 0,
+   "role": "working on travel-street-greenery (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -77,8 +77,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1495
+   "committedAgo": "25 min ago",
+   "logAgeSec": 1541
   },
   {
    "job": "platform-lamps-benches",
@@ -89,7 +89,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "29 min ago",
-   "logAgeSec": 1743
+   "logAgeSec": 1789
   },
   {
    "job": "meta-starter-evidence",
@@ -105,6 +105,17 @@
   {
    "job": "playable-build-tonight",
    "what": "Job: playable-build-tonight (Windows Gameplay worker; budget 30 credits; branch pc/playable-build-tonight; the user ASKED for a...",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "research-unirig-polyhaven",
+   "what": "Intent",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -132,7 +143,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -143,7 +154,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +165,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "41 minutes ago",
+   "committedAgo": "42 minutes ago",
    "logAgeSec": null
   },
   {
