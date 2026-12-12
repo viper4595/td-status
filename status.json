@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T05:34:51Z",
+ "updated": "2026-12-12T05:35:37Z",
  "main": "3cd27ffd",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 4101,
+ "ideCredits": 4102,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,25 +15,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 29,
+   "ageMin": 30,
    "role": "idle",
-   "state": "ALIVE, last seen 29 min ago"
+   "state": "ALIVE, last seen 30 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows UI Systems",
@@ -53,8 +53,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "e8e54110",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 139
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 185
   },
   {
    "job": "meta-starter-evidence",
@@ -109,7 +109,7 @@
    "state": "done",
    "commit": "351cc609",
    "committedAgo": "23 minutes ago",
-   "logAgeSec": 1355
+   "logAgeSec": 1400
   },
   {
    "job": "watcher-peer-wake",
@@ -119,7 +119,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
