@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:50:45Z",
+ "updated": "2026-12-12T11:51:31Z",
  "main": "e987ff7f",
  "kiroSessions": 4,
  "kiroMax": 5,
@@ -15,60 +15,71 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 0,
+   "role": "working on scene-nhatrang-r5 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 0,
+   "role": "working on scene-nhatrang-r5 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 358,
+   "ageMin": 359,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "SILENT, last seen 358 min ago"
+   "state": "SILENT, last seen 359 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 358,
+   "ageMin": 359,
    "role": "idle",
-   "state": "SILENT, last seen 358 min ago"
+   "state": "SILENT, last seen 359 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 358,
+   "ageMin": 359,
    "role": "idle",
-   "state": "SILENT, last seen 358 min ago"
+   "state": "SILENT, last seen 359 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "scene-nhatrang-r5",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Mac Model Art",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 27
+  },
   {
    "job": "flags-default-on",
    "what": "Intent",
@@ -78,7 +89,7 @@
    "state": "idle",
    "commit": "e8e54110",
    "committedAgo": "6 hours ago",
-   "logAgeSec": 22692
+   "logAgeSec": 22738
   },
   {
    "job": "meta-starter-evidence",
@@ -123,17 +134,6 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
-  },
-  {
-   "job": "scene-nhatrang-r5",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "351cc609",
-   "committedAgo": "7 hours ago",
-   "logAgeSec": 23908
   },
   {
    "job": "watcher-peer-wake",
