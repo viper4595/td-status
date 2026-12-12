@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:52:55Z",
+ "updated": "2026-12-12T14:53:34Z",
  "main": "65f8f777",
  "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 2540,
+ "ideCredits": 2544,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,28 +15,20 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 17,
+   "ageMin": 18,
    "role": "idle",
-   "state": "ALIVE, last seen 17 min ago"
+   "state": "ALIVE, last seen 18 min ago"
   },
   {
    "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 19,
-   "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
-  },
-  {
-   "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
    "ageMin": 20,
@@ -44,20 +36,28 @@
    "state": "ALIVE, last seen 20 min ago"
   },
   {
+   "who": "Mac UI Systems",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 21,
+   "role": "idle",
+   "state": "ALIVE, last seen 21 min ago"
+  },
+  {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -71,9 +71,9 @@
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 23,
+   "ageMin": 24,
    "role": "idle",
-   "state": "ALIVE, last seen 23 min ago"
+   "state": "ALIVE, last seen 24 min ago"
   }
  ],
  "jobs": [
@@ -85,8 +85,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "37 min ago",
-   "logAgeSec": 2277
+   "committedAgo": "38 min ago",
+   "logAgeSec": 2317
   },
   {
    "job": "nhatrang-street-polish",
@@ -96,8 +96,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "29 min ago",
-   "logAgeSec": 1776
+   "committedAgo": "30 min ago",
+   "logAgeSec": 1816
   },
   {
    "job": "hunyuan-regeneration",
@@ -162,7 +162,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "1b7c1d67",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "7b478d3d",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "d0e68c15",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ae93a383",
-   "committedAgo": "66 minutes ago",
+   "committedAgo": "67 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +261,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
