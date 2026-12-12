@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T16:13:06Z",
+ "updated": "2026-12-12T16:13:46Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0a12d077",
  "kiroSessions": 1,
  "kiroMax": 5,
- "ideCredits": 2723,
+ "ideCredits": 2724,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -17,33 +17,33 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 78,
+   "ageMin": 79,
    "role": "idle",
-   "state": "SILENT, last seen 78 min ago"
+   "state": "SILENT, last seen 79 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 78,
+   "ageMin": 79,
    "role": "idle",
-   "state": "SILENT, last seen 78 min ago"
+   "state": "SILENT, last seen 79 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 100,
+   "ageMin": 101,
    "role": "idle",
-   "state": "SILENT, last seen 100 min ago"
+   "state": "SILENT, last seen 101 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -57,39 +57,28 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 78,
+   "ageMin": 79,
    "role": "idle",
-   "state": "SILENT, last seen 78 min ago"
+   "state": "SILENT, last seen 79 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 78,
+   "ageMin": 79,
    "role": "idle",
-   "state": "SILENT, last seen 78 min ago"
+   "state": "SILENT, last seen 79 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 78,
+   "ageMin": 79,
    "role": "idle",
-   "state": "SILENT, last seen 78 min ago"
+   "state": "SILENT, last seen 79 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "hunyuan-regeneration",
-   "what": "Intent",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "Mac Director Opus",
-   "state": "running",
-   "commit": "5221bfc7",
-   "committedAgo": "9 minutes ago",
-   "logAgeSec": 520
-  },
   {
    "job": "travel-street-greenery",
    "what": "Intent",
@@ -98,8 +87,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 350
+   "committedAgo": "6 min ago",
+   "logAgeSec": 389
   },
   {
    "job": "meta-starter-evidence",
@@ -110,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5923 min ago",
-   "logAgeSec": 355387
+   "logAgeSec": 355427
   },
   {
    "job": "playable-build-tonight",
@@ -121,7 +110,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5797 min ago",
-   "logAgeSec": 347828
+   "logAgeSec": 347867
   },
   {
    "job": "zombie-slide-no-anim",
@@ -131,8 +120,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "35 min ago",
-   "logAgeSec": 2143
+   "committedAgo": "36 min ago",
+   "logAgeSec": 2182
+  },
+  {
+   "job": "hunyuan-regeneration",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac Director Opus",
+   "state": "done",
+   "commit": "66d2dd6a",
+   "committedAgo": "14 seconds ago",
+   "logAgeSec": 14
   },
   {
    "job": "gun-front-idle",
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c44dd30c",
-   "committedAgo": "41 minutes ago",
+   "committedAgo": "42 minutes ago",
    "logAgeSec": null
   },
   {
@@ -186,7 +186,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "869824a6",
-   "committedAgo": "73 minutes ago",
+   "committedAgo": "74 minutes ago",
    "logAgeSec": null
   },
   {
