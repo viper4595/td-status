@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T04:41:11Z",
- "main": "4d30b40b",
+ "updated": "2026-12-12T04:41:56Z",
+ "main": "04520741",
  "kiroSessions": 4,
  "kiroMax": 5,
- "ideCredits": 3928,
+ "ideCredits": 3931,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,9 +15,9 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
@@ -31,20 +31,42 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on track-obstacle-corpse-r2 (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on scene-nhatrang-r5 (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
-   "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "ageMin": 0,
+   "role": "working on watcher-peer-wake (RECEIVED)",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "watcher-peer-wake",
+   "what": "Intent",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Windows UI Systems",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 7
+  },
+  {
+   "job": "scene-nhatrang-r5",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Windows Model Art",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 2
+  },
   {
    "job": "flags-default-on",
    "what": "Intent",
@@ -90,29 +112,7 @@
    "logAgeSec": null
   },
   {
-   "job": "scene-nhatrang-r5",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "travel-street-greenery",
-   "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "watcher-peer-wake",
    "what": "Intent",
    "stage": "queued",
    "progress": 0,
@@ -174,7 +174,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "140a424a",
-   "committedAgo": "17 hours ago",
+   "committedAgo": "18 hours ago",
    "logAgeSec": null
   },
   {
