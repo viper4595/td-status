@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T15:46:51Z",
+ "updated": "2026-12-12T15:47:32Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "34d91e8c",
  "kiroSessions": 1,
  "kiroMax": 5,
- "ideCredits": 2711,
+ "ideCredits": 2713,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -41,17 +41,17 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 74,
+   "ageMin": 75,
    "role": "idle",
-   "state": "SILENT, last seen 74 min ago"
+   "state": "SILENT, last seen 75 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 73,
+   "ageMin": 74,
    "role": "idle",
-   "state": "SILENT, last seen 73 min ago"
+   "state": "SILENT, last seen 74 min ago"
   },
   {
    "who": "Windows Manager",
@@ -80,17 +80,6 @@
  ],
  "jobs": [
   {
-   "job": "hunyuan-regeneration",
-   "what": "Intent",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "b4334925",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 889
-  },
-  {
    "job": "travel-street-greenery",
    "what": "Intent",
    "stage": "working",
@@ -98,8 +87,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 86
+   "committedAgo": "2 min ago",
+   "logAgeSec": 128
   },
   {
    "job": "zombie-slide-no-anim",
@@ -109,8 +98,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 567
+   "committedAgo": "10 min ago",
+   "logAgeSec": 609
+  },
+  {
+   "job": "hunyuan-regeneration",
+   "what": "Intent",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "b4334925",
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 930
   },
   {
    "job": "meta-starter-evidence",
@@ -120,8 +120,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5896 min ago",
-   "logAgeSec": 353812
+   "committedAgo": "5897 min ago",
+   "logAgeSec": 353854
   },
   {
    "job": "playable-build-tonight",
@@ -131,8 +131,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5770 min ago",
-   "logAgeSec": 346252
+   "committedAgo": "5771 min ago",
+   "logAgeSec": 346294
   },
   {
    "job": "gun-front-idle",
@@ -142,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "314b54c5",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "35 minutes ago",
+   "committedAgo": "36 minutes ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +175,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "41 minutes ago",
+   "committedAgo": "42 minutes ago",
    "logAgeSec": null
   },
   {
@@ -197,7 +197,7 @@
    "owner": "Windows Model Art",
    "state": "done",
    "commit": "1b7c1d67",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
@@ -219,7 +219,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "7b478d3d",
-   "committedAgo": "86 minutes ago",
+   "committedAgo": "87 minutes ago",
    "logAgeSec": null
   },
   {
