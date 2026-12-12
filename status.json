@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T12:20:53Z",
+ "updated": "2026-12-12T12:21:40Z",
  "main": "169f3ac8",
  "kiroSessions": 6,
  "kiroMax": 5,
- "ideCredits": 4185,
+ "ideCredits": 4186,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -31,17 +31,17 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 6,
+   "ageMin": 7,
    "role": "working on flags-default-on (ALIVE)",
-   "state": "ALIVE, last seen 6 min ago"
+   "state": "ALIVE, last seen 7 min ago"
   },
   {
    "who": "Windows Manager",
@@ -55,9 +55,9 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on travel-street-greenery (ALIVE)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +69,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 204
+   "committedAgo": "4 min ago",
+   "logAgeSec": 251
   },
   {
    "job": "travel-street-greenery",
@@ -81,7 +81,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 10
+   "logAgeSec": 57
   },
   {
    "job": "flags-default-on",
@@ -92,7 +92,7 @@
    "state": "idle",
    "commit": "e8e54110",
    "committedAgo": "7 hours ago",
-   "logAgeSec": 24500
+   "logAgeSec": 24547
   },
   {
    "job": "meta-starter-evidence",
@@ -212,7 +212,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "352d8348",
-   "committedAgo": "26 hours ago",
+   "committedAgo": "27 hours ago",
    "logAgeSec": null
   },
   {
@@ -245,7 +245,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c67f532e",
-   "committedAgo": "27 hours ago",
+   "committedAgo": "28 hours ago",
    "logAgeSec": null
   },
   {
