@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:43:23Z",
+ "updated": "2026-12-12T13:44:10Z",
  "main": "3405e862",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4374,
+ "ideCredits": 4375,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,9 +23,9 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 22,
+   "ageMin": 23,
    "role": "idle",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Mac Model Art",
@@ -39,33 +39,33 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on stall-ignore-alive (CLAIMED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 26,
+   "ageMin": 27,
    "role": "idle",
-   "state": "ALIVE, last seen 26 min ago"
+   "state": "ALIVE, last seen 27 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on platform-lamps-benches (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -77,8 +77,8 @@
    "owner": "Mac Director Opus",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 41
+   "committedAgo": "1 min ago",
+   "logAgeSec": 88
   },
   {
    "job": "stall-ignore-alive",
@@ -88,8 +88,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 38
+   "committedAgo": "1 min ago",
+   "logAgeSec": 85
   },
   {
    "job": "platform-lamps-benches",
@@ -99,8 +99,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "ed1b497a",
-   "committedAgo": "76 minutes ago",
-   "logAgeSec": 4580
+   "committedAgo": "77 minutes ago",
+   "logAgeSec": 4627
   },
   {
    "job": "meta-starter-evidence",
@@ -143,7 +143,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +154,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "45 minutes ago",
+   "committedAgo": "46 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
