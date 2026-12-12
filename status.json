@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T15:30:37Z",
+ "updated": "2026-12-12T15:31:19Z",
  "main": "4f01da07",
  "kiroSessions": 1,
  "kiroMax": 5,
- "ideCredits": 2671,
+ "ideCredits": 2673,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,57 +23,57 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
+   "live": "SILENT",
+   "ageMin": 59,
+   "role": "idle",
+   "state": "SILENT, last seen 59 min ago"
+  },
+  {
+   "who": "Windows Gameplay",
+   "machine": "Windows",
    "live": "SILENT",
    "ageMin": 58,
    "role": "idle",
    "state": "SILENT, last seen 58 min ago"
   },
   {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 57,
-   "role": "idle",
-   "state": "SILENT, last seen 57 min ago"
-  },
-  {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   }
  ],
  "jobs": [
@@ -86,7 +86,7 @@
    "state": "running",
    "commit": "1e774750",
    "committedAgo": "7 minutes ago",
-   "logAgeSec": 397
+   "logAgeSec": 439
   },
   {
    "job": "status-truth",
@@ -97,7 +97,7 @@
    "state": "running",
    "commit": "4f01da07",
    "committedAgo": "5 minutes ago",
-   "logAgeSec": 18
+   "logAgeSec": 20
   },
   {
    "job": "td-cleanup",
@@ -107,8 +107,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "75 min ago",
-   "logAgeSec": 4540
+   "committedAgo": "76 min ago",
+   "logAgeSec": 4582
   },
   {
    "job": "gun-front-idle",
@@ -173,7 +173,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1fa53537",
-   "committedAgo": "19 minutes ago",
+   "committedAgo": "20 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +184,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "63ef8bd7",
-   "committedAgo": "25 minutes ago",
+   "committedAgo": "26 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +195,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "869824a6",
-   "committedAgo": "30 minutes ago",
+   "committedAgo": "31 minutes ago",
    "logAgeSec": null
   },
   {
@@ -217,7 +217,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "8364c04c",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -239,7 +239,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "09e095af",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
@@ -250,7 +250,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c3497319",
-   "committedAgo": "83 minutes ago",
+   "committedAgo": "84 minutes ago",
    "logAgeSec": null
   },
   {
@@ -261,7 +261,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "01a01faf",
-   "committedAgo": "87 minutes ago",
+   "committedAgo": "88 minutes ago",
    "logAgeSec": null
   },
   {
