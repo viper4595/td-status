@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:15:03Z",
+ "updated": "2026-12-12T13:15:49Z",
  "main": "94978d31",
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4320,
+ "ideCredits": 4324,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -31,9 +31,9 @@
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Mac UI Systems",
@@ -48,16 +48,16 @@
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "working on flags-default-on-gate (ALIVE)",
+   "role": "idle",
    "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Model Art",
@@ -77,8 +77,8 @@
    "owner": "Mac Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "31 min ago",
-   "logAgeSec": 1911
+   "committedAgo": "32 min ago",
+   "logAgeSec": 1957
   },
   {
    "job": "kb-rag-step1",
@@ -89,7 +89,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 180
+   "logAgeSec": 226
   },
   {
    "job": "platform-lamps-benches",
@@ -99,8 +99,8 @@
    "owner": "Windows Model Art",
    "state": "idle",
    "commit": "ed1b497a",
-   "committedAgo": "48 minutes ago",
-   "logAgeSec": 2880
+   "committedAgo": "49 minutes ago",
+   "logAgeSec": 2926
   },
   {
    "job": "meta-starter-evidence",
@@ -143,7 +143,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "a5903a4e",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +154,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "bfa44e8a",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "89506845",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "Windows Gameplay",
    "state": "done",
    "commit": "275d8a2a",
-   "committedAgo": "48 minutes ago",
+   "committedAgo": "49 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "ff2de1a4",
-   "committedAgo": "8 hours ago",
+   "committedAgo": "9 hours ago",
    "logAgeSec": null
   },
   {
