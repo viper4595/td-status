@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:07:36Z",
- "main": "647cd06c",
+ "updated": "2026-12-12T14:08:22Z",
+ "main": "5516b4e1",
  "kiroSessions": 8,
  "kiroMax": 5,
- "ideCredits": 4501,
+ "ideCredits": 4506,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -15,25 +15,25 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 0,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on scene-nhatrang-r5 (RECEIVED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac UI Systems",
@@ -47,9 +47,9 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on director-alias-routing (RECEIVED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
@@ -63,17 +63,17 @@
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on travel-street-greenery (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on td-cleanup-win (CLAIMED)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -85,8 +85,8 @@
    "owner": "Windows Model Art",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 539
+   "committedAgo": "9 min ago",
+   "logAgeSec": 585
   },
   {
    "job": "td-cleanup",
@@ -96,8 +96,8 @@
    "owner": "Mac UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 212
+   "committedAgo": "4 min ago",
+   "logAgeSec": 258
   },
   {
    "job": "meta-starter-evidence",
@@ -144,6 +144,17 @@
    "logAgeSec": null
   },
   {
+   "job": "td-cleanup-mac",
+   "what": "Job: td-cleanup-mac (the Mac half of td-cleanup, see .agents/queue/td-cleanup.md)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "c3497319",
+   "committedAgo": "71 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "director-alias-routing",
    "what": "Intent",
    "stage": "done",
@@ -151,7 +162,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "01a01faf",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
@@ -162,7 +173,7 @@
    "owner": "Mac Model Art",
    "state": "done",
    "commit": "f650fc42",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
@@ -184,7 +195,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ae93a383",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -195,7 +206,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e7c80d1",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
@@ -283,17 +294,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "583d0df5",
-   "committedAgo": "26 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "dalat-station-r3",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "e46f4a16",
    "committedAgo": "26 hours ago",
    "logAgeSec": null
   }
