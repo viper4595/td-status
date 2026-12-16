@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:40:03Z",
+ "updated": "2026-12-16T14:40:45Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "ae2d73aa",
@@ -11,7 +11,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3166,
+ "ideCredits": 3169,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,25 +23,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on fixed-map-design (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 20,
+   "ageMin": 21,
    "role": "idle",
-   "state": "ALIVE, last seen 20 min ago"
+   "state": "ALIVE, last seen 21 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "working on status-feeder-start (CLAIMED)",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -54,7 +54,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "16 min ago",
-   "logAgeSec": 964
+   "logAgeSec": 1006
   },
   {
    "job": "status-feeder-start",
@@ -64,8 +64,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 344
+   "committedAgo": "6 min ago",
+   "logAgeSec": 386
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -76,7 +76,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5043 min ago",
-   "logAgeSec": 302592
+   "logAgeSec": 302633
   },
   {
    "job": "meta-starter-evidence",
@@ -87,7 +87,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11590 min ago",
-   "logAgeSec": 695405
+   "logAgeSec": 695446
   },
   {
    "job": "playable-build-tonight",
@@ -98,7 +98,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11464 min ago",
-   "logAgeSec": 687845
+   "logAgeSec": 687886
   },
   {
    "job": "zombie-slide-no-anim",
@@ -108,8 +108,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "5702 min ago",
-   "logAgeSec": 342151
+   "committedAgo": "5703 min ago",
+   "logAgeSec": 342193
   },
   {
    "job": "fixed-map-design",
@@ -163,7 +163,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "d64c3b93",
-   "committedAgo": "86 minutes ago",
+   "committedAgo": "87 minutes ago",
    "logAgeSec": null
   },
   {
