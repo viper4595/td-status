@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T14:43:29Z",
+ "updated": "2026-12-16T14:44:10Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "45aa925e",
+ "main": "93ecb6ee",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -11,7 +11,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3183,
+ "ideCredits": 3188,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -40,22 +40,11 @@
    "machine": "Windows",
    "live": "ALIVE",
    "ageMin": 0,
-   "role": "idle",
+   "role": "working on status-feeder-start (ALIVE)",
    "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "status-feeder-start",
-   "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "Windows UI Systems",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 106
-  },
   {
    "job": "no-zombies-bug",
    "what": "Intent",
@@ -64,8 +53,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1170
+   "committedAgo": "20 min ago",
+   "logAgeSec": 1210
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -75,8 +64,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5046 min ago",
-   "logAgeSec": 302797
+   "committedAgo": "5047 min ago",
+   "logAgeSec": 302838
   },
   {
    "job": "meta-starter-evidence",
@@ -86,8 +75,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11593 min ago",
-   "logAgeSec": 695610
+   "committedAgo": "11594 min ago",
+   "logAgeSec": 695651
   },
   {
    "job": "playable-build-tonight",
@@ -97,8 +86,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11467 min ago",
-   "logAgeSec": 688050
+   "committedAgo": "11468 min ago",
+   "logAgeSec": 688091
   },
   {
    "job": "zombie-slide-no-anim",
@@ -108,8 +97,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "5705 min ago",
-   "logAgeSec": 342357
+   "committedAgo": "5706 min ago",
+   "logAgeSec": 342397
   },
   {
    "job": "fixed-map-design",
@@ -153,6 +142,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-feeder-start",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows UI Systems",
+   "state": "done",
+   "commit": "1d2abf08",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -295,17 +295,6 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e30ef4e",
-   "committedAgo": "4 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "gun-front-idle",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Gameplay",
-   "state": "done",
-   "commit": "3b6d3f3b",
    "committedAgo": "4 days ago",
    "logAgeSec": null
   }

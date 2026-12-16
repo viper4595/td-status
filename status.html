@@ -20,7 +20,7 @@ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{co
 <div class="wrap"><table id="ag"><thead><tr><th>Agent</th><th>Machine</th><th>Role</th><th>State</th></tr></thead><tbody id="agrows"></tbody></table></div>
 <details id="helpers" hidden><summary id="hsum"></summary><div id="hlist"></div></details><br>
 <div class="wrap"><table><thead><tr><th>State</th><th>Job</th><th>Owner</th><th>Last commit</th></tr></thead><tbody id="rows"></tbody></table></div>
-<p class="sub">Refreshes every 30 s. Data: job names and states only. Agents: listed while seen in the last 24 h; ALIVE = heard in the last 35 min, SILENT = quiet, STOPPED (grey) = a Manager stopped it on purpose; tools and viewers (Night Shutdown, Stall Timer, observers) are only counted under "helpers".</p>
+<p class="sub">Refreshes every 30 s. Data: job names and states only. Agents: listed while seen in the last 24 h; ALIVE = heard in the last 35 min, SILENT = quiet, STOPPED (grey) = a Manager stopped it on purpose; tools and viewers (Night Shutdown, Stall Timer, observers) are only counted under "helpers". <span id="feeder">Feeder updated: ?</span></p>
 </main>
 <script>
 // Set the raw URL of status.json in your public status repo (see .agents/handoff). It can also be passed as ?src=<url>.
@@ -49,6 +49,7 @@ function render(d){
   document.getElementById('ks').textContent='Kiro sessions: '+kiro+' of '+max;
   var ic=document.getElementById('ic'); if(typeof d.ideCredits==='number'){ic.textContent='IDE credits this month: '+d.ideCredits; ic.hidden=false;}else{ic.hidden=true;}
   document.getElementById('sub').className='sub'+(age>300?' err':'');
+  var fe=document.getElementById('feeder'); fe.textContent='Feeder updated '+new Date(Date.parse(d.updated)).toLocaleTimeString()+' ('+(age<120?age+' s':Math.round(age/60)+' min')+' ago)'+(age>(d.staleAfterSec||300)?' - the feeder is not running':'.'); fe.className=age>(d.staleAfterSec||300)?'err':'';
   var lim=d.staleAfterSec||300, st=document.getElementById('stale'), msg='';
   if(age>lim){msg='STALE: this data is '+(age<120?age+' s':Math.round(age/60)+' min')+' old (limit '+Math.round(lim/60)+' min). The status feed has stopped or the page cannot reach it: do not trust the job list.';}
   else if(d.fetchOk===false){msg='WARNING: the feed could not fetch origin (git); job states may be older than the data age shows.';}
