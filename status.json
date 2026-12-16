@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-12T17:10:05Z",
+ "updated": "2026-12-16T14:37:58Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "f16ad155",
+ "main": "20640719",
+ "helpers": [
+  "Stall Timer Mac",
+  "Stall Timer Windows",
+  "observer",
+  "web-tuyr"
+ ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 2773,
+ "ideCredits": 3157,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -14,71 +20,64 @@
    "state": "active"
   },
   {
-   "who": "Mac Director Opus",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 41,
-   "role": "idle",
-   "state": "SILENT, last seen 41 min ago"
-  },
-  {
-   "who": "Mac Manager",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 135,
-   "role": "idle",
-   "state": "SILENT, last seen 135 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 135,
-   "role": "idle",
-   "state": "SILENT, last seen 135 min ago"
-  },
-  {
-   "who": "Mac UI Systems",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 157,
-   "role": "idle",
-   "state": "SILENT, last seen 157 min ago"
-  },
-  {
    "who": "Windows Gameplay",
    "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 157,
-   "role": "idle",
-   "state": "SILENT, last seen 157 min ago"
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "working on track-straight-bug (ALIVE)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 18,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
-  },
-  {
-   "who": "Windows Model Art",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 1,
-   "role": "working on night-shutdown (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 18 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 3,
+   "role": "working on status-feeder-start (CLAIMED)",
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "no-zombies-bug",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "Windows Gameplay",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "13 min ago",
+   "logAgeSec": 839
+  },
+  {
+   "job": "status-feeder-start",
+   "what": "Intent",
+   "stage": "claimed",
+   "progress": 0.2,
+   "owner": "Windows UI Systems",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "3 min ago",
+   "logAgeSec": 219
+  },
+  {
+   "job": "agenthub-office-view-pixel",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "Mac UI Systems Opus",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "5041 min ago",
+   "logAgeSec": 302467
+  },
   {
    "job": "meta-starter-evidence",
    "what": "Job: meta-starter-evidence (measure only, no code change; budget 20)",
@@ -87,8 +86,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5980 min ago",
-   "logAgeSec": 358806
+   "committedAgo": "11588 min ago",
+   "logAgeSec": 695280
   },
   {
    "job": "playable-build-tonight",
@@ -98,172 +97,205 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5854 min ago",
-   "logAgeSec": 351246
+   "committedAgo": "11462 min ago",
+   "logAgeSec": 687720
   },
   {
    "job": "zombie-slide-no-anim",
    "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
+   "stage": "blocked",
+   "progress": 0.2,
+   "owner": "Mac Model Art",
+   "state": "blocked",
    "commit": "",
-   "committedAgo": "92 min ago",
-   "logAgeSec": 5561
+   "committedAgo": "5700 min ago",
+   "logAgeSec": 342026
+  },
+  {
+   "job": "night-shutdown-win-install",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "remove-train-horn",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "track-straight-bug",
+   "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-agent-list",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows UI Systems",
+   "state": "done",
+   "commit": "d64c3b93",
+   "committedAgo": "84 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "play-script",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Windows UI Systems",
+   "state": "done",
+   "commit": "3e777a91",
+   "committedAgo": "2 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-push-ua",
+   "what": "Job: status-push-ua (budget 2 Kiro credits; found while deploying agenthub-status-page-deploy)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "ce1c5aa7",
+   "committedAgo": "3 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "gun-front-idle-r2",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac Gameplay",
+   "state": "done",
+   "commit": "d98869d1",
+   "committedAgo": "3 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "agenthub-office-view",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems Opus",
+   "state": "done",
+   "commit": "d4a211fb",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "hub-background-reads",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems Opus",
+   "state": "done",
+   "commit": "8fc14a4d",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-truth-test-red",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "40325548",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "cc-copy-fold",
+   "what": "Job: cc-copy-fold (budget 10 Kiro credits; from ops-incidents-2026-12-12, fault 3)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "0ffa22f1",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "ops-online-announce",
+   "what": "Job: ops-online-announce (budget 10 Kiro credits; from ops-incidents-2026-12-12, fault 1 and the ONLINE noise)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "c0de1999",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "agenthub-status-page",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems Opus",
+   "state": "done",
+   "commit": "df58ca0d",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "night-shutdown-tool",
+   "what": "Job: night-shutdown-tool (budget 25 Kiro credits; from ops-incidents-2026-12-12, fault 2)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "25c2988a",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "wake-prompt-rules",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "58c91397",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "ops-incidents-2026-12-12",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "Mac UI Systems",
+   "state": "done",
+   "commit": "3e30ef4e",
+   "committedAgo": "4 days ago",
+   "logAgeSec": null
   },
   {
    "job": "gun-front-idle",
    "what": "Intent",
    "stage": "done",
    "progress": 1.0,
-   "owner": "worker",
+   "owner": "Mac Gameplay",
    "state": "done",
    "commit": "3b6d3f3b",
-   "committedAgo": "21 minutes ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "travel-street-greenery",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "ed153b6c",
-   "committedAgo": "43 minutes ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "hunyuan-regeneration",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "851265c1",
-   "committedAgo": "56 minutes ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-truth",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "c44dd30c",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "licence-rows",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "1fa53537",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "nhatrang-street-polish",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Model Art",
-   "state": "done",
-   "commit": "63ef8bd7",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "mcp-send-resolve-role",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "869824a6",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "platform-lamps-benches",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows Model Art",
-   "state": "done",
-   "commit": "1b7c1d67",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "credit-guard",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows UI Systems",
-   "state": "done",
-   "commit": "8364c04c",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "licence-audit-release",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "7b478d3d",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "td-cleanup-win",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows UI Systems",
-   "state": "done",
-   "commit": "09e095af",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "td-cleanup-mac",
-   "what": "Job: td-cleanup-mac (the Mac half of td-cleanup, see .agents/queue/td-cleanup.md)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "c3497319",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "director-alias-routing",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "01a01faf",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "scene-nhatrang-r5",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac Model Art",
-   "state": "done",
-   "commit": "f650fc42",
-   "committedAgo": "3 hours ago",
+   "committedAgo": "4 days ago",
    "logAgeSec": null
   }
  ]

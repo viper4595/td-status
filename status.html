@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Board Status</title>
+<style>
+:root{--bg:#fff;--fg:#1b1b1f;--mut:#6a6a74;--line:#e3e3e8;--ok:#1a7f4b;--warn:#b26a00;--bad:#b3261e;--panel:#f7f7f9}
+@media(prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mut:#9a9aa6;--line:#2c2c33;--ok:#4cc38a;--warn:#e0a13a;--bad:#f2766e;--panel:#1c1c21}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px system-ui,sans-serif;padding:16px max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left))}
+main{max-width:760px;margin:0 auto}h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 16px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500;font-size:13px}
+.s{font-weight:600}.queued{color:var(--mut);font-style:italic}.running{color:var(--warn)}.done{color:var(--ok)}.blocked{color:var(--bad)}.idle{color:var(--mut)}details{margin:6px 0 10px;color:var(--mut);font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.cd{flex:none;color:var(--mut);font-variant-numeric:tabular-nums;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--panel);white-space:nowrap}.cd.busy{color:var(--warn)}.err{color:var(--bad)}.what{display:block;color:var(--mut);font-size:12px;margin-top:2px}.bar{height:6px;background:var(--line);border-radius:3px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--warn)}.done .bar i,.bar.full i{background:var(--ok)}.wrap{overflow-x:auto}
+@media(max-width:600px){body{font-size:14px}th,td{padding:6px 6px}#ag td:nth-child(2){font-size:13px}}
+</style></head><body><main>
+<div class="top"><h1>Job Board Status</h1><div id="cd" class="cd" aria-live="off">…</div></div>
+<p class="sub" id="sub">Loading…</p>
+<p class="s err" id="stale" role="alert" style="margin:0 0 8px" hidden></p>
+<p class="s" id="ks" style="margin:0 0 8px"></p>
+<p class="sub" id="ic" style="margin:0 0 8px" hidden></p>
+<div class="wrap"><table id="ag"><thead><tr><th>Agent</th><th>Machine</th><th>Role</th><th>State</th></tr></thead><tbody id="agrows"></tbody></table></div>
+<details id="helpers" hidden><summary id="hsum"></summary><div id="hlist"></div></details><br>
+<div class="wrap"><table><thead><tr><th>State</th><th>Job</th><th>Owner</th><th>Last commit</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="sub">Refreshes every 30 s. Data: job names and states only. Agents: listed while seen in the last 24 h; ALIVE = heard in the last 35 min, SILENT = quiet, STOPPED (grey) = a Manager stopped it on purpose; tools and viewers (Night Shutdown, Stall Timer, observers) are only counted under "helpers".</p>
+</main>
+<script>
+// Set the raw URL of status.json in your public status repo (see .agents/handoff). It can also be passed as ?src=<url>.
+var SRC = new URLSearchParams(location.search).get('src') || 'https://raw.githubusercontent.com/viper4595/td-status/main/status.json';
+function render(d){
+  var rows=document.getElementById('rows'); rows.textContent='';
+  (d.jobs||[]).forEach(function(j){
+    var tr=document.createElement('tr');
+    var a=document.createElement('td'); a.className='s '+j.state; a.textContent=j.state;
+    var b=document.createElement('td'); var nm=document.createElement('b'); nm.textContent=j.job; b.appendChild(nm); if(j.what){var w=document.createElement('span'); w.className='what'; w.textContent=j.what; b.appendChild(w);} if(j.state==='running'||j.state==='idle'){var st=document.createElement('span'); st.className='what'; st.textContent='stage: '+(j.stage||'?')+' ('+Math.round((j.progress||0)*100)+'%)'; b.appendChild(st); var br=document.createElement('div'); br.className='bar'; var bi=document.createElement('i'); bi.style.width=Math.round((j.progress||0)*100)+'%'; br.appendChild(bi); b.appendChild(br);} var o=document.createElement('td'); o.textContent=j.owner||'—';
+    var c=document.createElement('td'); c.textContent=j.commit?(j.commit+' · '+(j.committedAgo||'')):'—';
+    tr.append(a,b,o,c); rows.appendChild(tr);
+  });
+  var ag=document.getElementById('agrows'); ag.textContent='';
+  var kiro=0;
+  (d.agents||[]).forEach(function(x){var tr=document.createElement('tr');
+    var isK=/^Kiro/.test(x.who||''); var live=x.live||((x.state||'').split(/[ ,]/)[0]);
+    if(isK&&live==='ALIVE')kiro++;
+    [x.who,x.machine||'\u2014',x.role,(x.live&&x.ageMin!=null)?x.live+' \u00b7 '+x.ageMin+' min':x.state].forEach(function(v,i){var td=document.createElement('td');td.textContent=v==null?'\u2014':v;
+      if(i===3&&(isK||x.live)){td.className='s '+(live==='ALIVE'?'done':live==='STOPPED'?'idle':'blocked');}tr.appendChild(td);});ag.appendChild(tr);});
+  var hl=d.helpers||[], hd=document.getElementById('helpers'); document.getElementById('hsum').textContent='helpers: '+hl.length+' (tools and viewers, not agents)'; document.getElementById('hlist').textContent=hl.join(', '); hd.hidden=!hl.length;
+  var max=d.kiroMax||5; if(d.kiroSessions!=null&&!(d.agents||[]).some(function(x){return x.live;}))kiro=d.kiroSessions;
+  var age=Math.max(0,Math.round((Date.now()-Date.parse(d.updated))/1000));
+  var n={running:0,queued:0,done:0,idle:0,blocked:0};(d.jobs||[]).forEach(function(j){n[j.state]=(n[j.state]||0)+1;});
+  document.getElementById('sub').textContent='v5 · '+(d.jobs||[]).length+' jobs: '+n.running+' running, '+n.queued+' queued, '+n.done+' done · data '+(age<90?age+' s':Math.round(age/60)+' min')+' old';
+  document.getElementById('ks').textContent='Kiro sessions: '+kiro+' of '+max;
+  var ic=document.getElementById('ic'); if(typeof d.ideCredits==='number'){ic.textContent='IDE credits this month: '+d.ideCredits; ic.hidden=false;}else{ic.hidden=true;}
+  document.getElementById('sub').className='sub'+(age>300?' err':'');
+  var lim=d.staleAfterSec||300, st=document.getElementById('stale'), msg='';
+  if(age>lim){msg='STALE: this data is '+(age<120?age+' s':Math.round(age/60)+' min')+' old (limit '+Math.round(lim/60)+' min). The status feed has stopped or the page cannot reach it: do not trust the job list.';}
+  else if(d.fetchOk===false){msg='WARNING: the feed could not fetch origin (git); job states may be older than the data age shows.';}
+  st.textContent=msg; st.hidden=!msg;
+}
+function load(){
+  fetch(SRC+(SRC.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(render).catch(function(e){
+    var st=document.getElementById('stale'); st.textContent='STALE: status.json could not be loaded ('+e.message+'): do not trust what is shown below.'; st.hidden=false; var s=document.getElementById('sub'); s.textContent='Could not load status ('+e.message+'). Retrying…'; s.className='sub err';});
+}
+var INTERVAL=30, left=INTERVAL, cd=document.getElementById('cd');
+function tick(){ left--; if(left<=0){ cd.textContent='refreshing…'; cd.className='cd busy'; load(); left=INTERVAL; } else { cd.textContent='refresh in '+left+' s'; cd.className='cd'; } }
+load(); cd.textContent='refresh in '+INTERVAL+' s'; setInterval(tick,1000);
+document.addEventListener('visibilitychange',function(){ if(!document.hidden){ load(); left=INTERVAL; } });
+</script></body></html>
