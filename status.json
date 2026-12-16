@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T14:45:32Z",
+ "updated": "2026-12-16T14:46:12Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "a8a068e8",
+ "main": "d9dd638f",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -23,9 +23,9 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on fixed-map-design (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
@@ -39,9 +39,9 @@
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on status-feeder-start (ALIVE)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "21 min ago",
-   "logAgeSec": 1293
+   "committedAgo": "22 min ago",
+   "logAgeSec": 1333
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -64,8 +64,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5048 min ago",
-   "logAgeSec": 302920
+   "committedAgo": "5049 min ago",
+   "logAgeSec": 302961
   },
   {
    "job": "meta-starter-evidence",
@@ -75,8 +75,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11595 min ago",
-   "logAgeSec": 695733
+   "committedAgo": "11596 min ago",
+   "logAgeSec": 695774
   },
   {
    "job": "playable-build-tonight",
@@ -86,8 +86,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11469 min ago",
-   "logAgeSec": 688173
+   "committedAgo": "11470 min ago",
+   "logAgeSec": 688214
   },
   {
    "job": "zombie-slide-no-anim",
@@ -98,7 +98,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "5708 min ago",
-   "logAgeSec": 342480
+   "logAgeSec": 342520
   },
   {
    "job": "fixed-map-design",
