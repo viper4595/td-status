@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:47:33Z",
+ "updated": "2026-12-16T14:48:15Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "d9dd638f",
@@ -23,9 +23,9 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
-   "role": "working on fixed-map-design (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "ageMin": 0,
+   "role": "working on no-zombies-bug (CLAIMED)",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
@@ -48,13 +48,13 @@
   {
    "job": "no-zombies-bug",
    "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
+   "stage": "claimed",
+   "progress": 0.2,
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1414
+   "committedAgo": "0 min ago",
+   "logAgeSec": 15
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -64,8 +64,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5050 min ago",
-   "logAgeSec": 303041
+   "committedAgo": "5051 min ago",
+   "logAgeSec": 303084
   },
   {
    "job": "meta-starter-evidence",
@@ -75,8 +75,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11597 min ago",
-   "logAgeSec": 695854
+   "committedAgo": "11598 min ago",
+   "logAgeSec": 695897
   },
   {
    "job": "playable-build-tonight",
@@ -86,8 +86,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11471 min ago",
-   "logAgeSec": 688295
+   "committedAgo": "11472 min ago",
+   "logAgeSec": 688337
   },
   {
    "job": "zombie-slide-no-anim",
@@ -98,7 +98,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "5710 min ago",
-   "logAgeSec": 342601
+   "logAgeSec": 342643
   },
   {
    "job": "fixed-map-design",
@@ -152,7 +152,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "1d2abf08",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
