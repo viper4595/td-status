@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:42:08Z",
+ "updated": "2026-12-16T14:42:48Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "45aa925e",
@@ -23,25 +23,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "working on fixed-map-design (ALIVE)",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 22,
+   "ageMin": 23,
    "role": "idle",
-   "state": "ALIVE, last seen 22 min ago"
+   "state": "ALIVE, last seen 23 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "working on status-feeder-start (CLAIMED)",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   }
  ],
  "jobs": [
@@ -54,7 +54,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1089
+   "logAgeSec": 1129
   },
   {
    "job": "status-feeder-start",
@@ -64,8 +64,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "7 min ago",
-   "logAgeSec": 469
+   "committedAgo": "8 min ago",
+   "logAgeSec": 509
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -76,7 +76,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5045 min ago",
-   "logAgeSec": 302716
+   "logAgeSec": 302756
   },
   {
    "job": "meta-starter-evidence",
@@ -87,7 +87,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11592 min ago",
-   "logAgeSec": 695529
+   "logAgeSec": 695570
   },
   {
    "job": "playable-build-tonight",
@@ -98,7 +98,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11466 min ago",
-   "logAgeSec": 687969
+   "logAgeSec": 688010
   },
   {
    "job": "zombie-slide-no-anim",
@@ -108,8 +108,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "5704 min ago",
-   "logAgeSec": 342276
+   "committedAgo": "5705 min ago",
+   "logAgeSec": 342316
   },
   {
    "job": "fixed-map-design",
@@ -163,7 +163,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "d64c3b93",
-   "committedAgo": "88 minutes ago",
+   "committedAgo": "89 minutes ago",
    "logAgeSec": null
   },
   {
