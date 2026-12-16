@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T14:37:58Z",
+ "updated": "2026-12-16T14:38:41Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "20640719",
+ "main": "ae2d73aa",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -11,7 +11,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3157,
+ "ideCredits": 3162,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,25 +23,25 @@
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on track-straight-bug (ALIVE)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "idle",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on status-feeder-start (CLAIMED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +53,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 839
+   "committedAgo": "14 min ago",
+   "logAgeSec": 882
   },
   {
    "job": "status-feeder-start",
@@ -64,8 +64,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 219
+   "committedAgo": "4 min ago",
+   "logAgeSec": 262
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -76,7 +76,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5041 min ago",
-   "logAgeSec": 302467
+   "logAgeSec": 302509
   },
   {
    "job": "meta-starter-evidence",
@@ -87,7 +87,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11588 min ago",
-   "logAgeSec": 695280
+   "logAgeSec": 695322
   },
   {
    "job": "playable-build-tonight",
@@ -98,7 +98,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11462 min ago",
-   "logAgeSec": 687720
+   "logAgeSec": 687762
   },
   {
    "job": "zombie-slide-no-anim",
@@ -108,8 +108,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "5700 min ago",
-   "logAgeSec": 342026
+   "committedAgo": "5701 min ago",
+   "logAgeSec": 342069
   },
   {
    "job": "night-shutdown-win-install",
@@ -152,7 +152,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "d64c3b93",
-   "committedAgo": "84 minutes ago",
+   "committedAgo": "85 minutes ago",
    "logAgeSec": null
   },
   {
