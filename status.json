@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-16T15:03:25Z",
+ "updated": "2026-12-18T13:10:29Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "fdf15419",
- "helpers": [
-  "Stall Timer Mac",
-  "Stall Timer Windows",
-  "observer",
-  "web-tuyr"
- ],
- "kiroSessions": 2,
+ "helpers": [],
+ "kiroSessions": 0,
  "kiroMax": 5,
  "ideCredits": 3241,
  "agents": [
@@ -18,30 +13,6 @@
    "role": "plans, starts jobs, reviews, merges",
    "machine": "Windows",
    "state": "active"
-  },
-  {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 1,
-   "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
-  },
-  {
-   "who": "Windows Manager",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 44,
-   "role": "idle",
-   "state": "SILENT, last seen 44 min ago"
-  },
-  {
-   "who": "Windows UI Systems",
-   "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 19,
-   "role": "working on status-feeder-start (ALIVE)",
-   "state": "ALIVE, last seen 19 min ago"
   }
  ],
  "jobs": [
@@ -53,8 +24,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 925
+   "committedAgo": "2782 min ago",
+   "logAgeSec": 166949
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -64,8 +35,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5066 min ago",
-   "logAgeSec": 303993
+   "committedAgo": "7833 min ago",
+   "logAgeSec": 470017
   },
   {
    "job": "meta-starter-evidence",
@@ -75,8 +46,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11613 min ago",
-   "logAgeSec": 696807
+   "committedAgo": "14380 min ago",
+   "logAgeSec": 862831
   },
   {
    "job": "playable-build-tonight",
@@ -86,8 +57,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11487 min ago",
-   "logAgeSec": 689247
+   "committedAgo": "14254 min ago",
+   "logAgeSec": 855271
   },
   {
    "job": "zombie-slide-no-anim",
@@ -97,8 +68,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "5725 min ago",
-   "logAgeSec": 343553
+   "committedAgo": "8492 min ago",
+   "logAgeSec": 509577
   },
   {
    "job": "fixed-map-design",
@@ -152,7 +123,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "1d2abf08",
-   "committedAgo": "22 minutes ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -163,7 +134,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "d64c3b93",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -174,7 +145,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3e777a91",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -185,7 +156,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ce1c5aa7",
-   "committedAgo": "3 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -196,7 +167,7 @@
    "owner": "Mac Gameplay",
    "state": "done",
    "commit": "d98869d1",
-   "committedAgo": "3 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -207,7 +178,7 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "d4a211fb",
-   "committedAgo": "4 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -218,7 +189,7 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "8fc14a4d",
-   "committedAgo": "4 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -229,7 +200,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "40325548",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -240,7 +211,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "0ffa22f1",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -251,7 +222,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c0de1999",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -262,7 +233,7 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "df58ca0d",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -273,7 +244,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "25c2988a",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -284,7 +255,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "58c91397",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   },
   {
@@ -295,7 +266,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "3e30ef4e",
-   "committedAgo": "4 days ago",
+   "committedAgo": "6 days ago",
    "logAgeSec": null
   }
  ]
