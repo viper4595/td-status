@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:06:38Z",
+ "updated": "2026-12-21T16:06:49Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "7ea3df6d",
+ "main": "2c6d26fd",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -62,18 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 52
-  },
-  {
-   "job": "lf-code-inventory",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 57
+   "logAgeSec": 20
   },
   {
    "job": "no-zombies-bug",
@@ -84,7 +73,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7278 min ago",
-   "logAgeSec": 436718
+   "logAgeSec": 436729
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -95,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12329 min ago",
-   "logAgeSec": 739786
+   "logAgeSec": 739797
   },
   {
    "job": "meta-starter-evidence",
@@ -106,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18876 min ago",
-   "logAgeSec": 1132599
+   "logAgeSec": 1132611
   },
   {
    "job": "playable-build-tonight",
@@ -117,7 +106,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18750 min ago",
-   "logAgeSec": 1125039
+   "logAgeSec": 1125051
   },
   {
    "job": "zombie-slide-no-anim",
@@ -128,7 +117,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12989 min ago",
-   "logAgeSec": 779346
+   "logAgeSec": 779357
   },
   {
    "job": "fixed-map-design",
@@ -175,6 +164,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-code-inventory",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "bae0de73",
+   "committedAgo": "68 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "night-shutdown-v2",
    "what": "Plan (changes to tools/night_shutdown.py + Manager wrap text)",
    "stage": "done",
@@ -204,7 +204,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "39 minutes ago",
+   "committedAgo": "40 minutes ago",
    "logAgeSec": null
   },
   {
@@ -215,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
@@ -314,17 +314,6 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "0ffa22f1",
-   "committedAgo": "9 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ops-online-announce",
-   "what": "Job: ops-online-announce (budget 10 Kiro credits; from ops-incidents-2026-12-12, fault 1 and the ONLINE noise)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "c0de1999",
    "committedAgo": "9 days ago",
    "logAgeSec": null
   }
