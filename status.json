@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:42:43Z",
+ "updated": "2026-12-21T16:43:01Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e40610f5",
@@ -9,7 +9,7 @@
   "observer",
   "web-tuyr"
  ],
- "kiroSessions": 0,
+ "kiroSessions": 6,
  "kiroMax": 5,
  "ideCredits": 3249,
  "agents": [
@@ -20,36 +20,52 @@
    "state": "active"
   },
   {
+   "who": "Mac Director Opus",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
    "who": "Mac Gameplay",
    "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 36,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 36 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 36,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 36 min ago"
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Mac Model Art",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 36,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 36 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 36,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 36 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -61,8 +77,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 402
+   "committedAgo": "7 min ago",
+   "logAgeSec": 421
   },
   {
    "job": "lf-archive-a",
@@ -116,7 +132,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "a95d0668",
-   "committedAgo": "9 minutes ago",
+   "committedAgo": "10 minutes ago",
    "logAgeSec": null
   },
   {
@@ -138,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "24ad24ac",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -182,7 +198,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "29 minutes ago",
+   "committedAgo": "30 minutes ago",
    "logAgeSec": null
   },
   {
@@ -193,7 +209,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
