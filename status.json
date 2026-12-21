@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:44:44Z",
+ "updated": "2026-12-21T16:45:01Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "3e19d26e",
@@ -70,6 +70,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-car-concept",
+   "what": "Work (Director OVERRIDE applied)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 27
+  },
+  {
    "job": "lf-fplus",
    "what": "Work (Director OVERRIDE applied)",
    "stage": "working",
@@ -77,23 +88,12 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 523
+   "committedAgo": "9 min ago",
+   "logAgeSec": 541
   },
   {
    "job": "lf-archive-a",
    "what": "Work",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-car-concept",
-   "what": "Work (Director OVERRIDE applied)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -132,7 +132,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "a95d0668",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -154,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "24ad24ac",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -198,7 +198,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "31 minutes ago",
+   "committedAgo": "32 minutes ago",
    "logAgeSec": null
   },
   {
@@ -209,7 +209,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "38 minutes ago",
+   "committedAgo": "39 minutes ago",
    "logAgeSec": null
   },
   {
