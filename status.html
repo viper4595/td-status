@@ -20,7 +20,7 @@ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{co
 <div class="wrap"><table id="ag"><thead><tr><th>Agent</th><th>Machine</th><th>Role</th><th>State</th></tr></thead><tbody id="agrows"></tbody></table></div>
 <details id="helpers" hidden><summary id="hsum"></summary><div id="hlist"></div></details><br>
 <div class="wrap"><table><thead><tr><th>State</th><th>Job</th><th>Owner</th><th>Last commit</th></tr></thead><tbody id="rows"></tbody></table></div>
-<p class="sub">Refreshes every 30 s. Data: job names and states only. Agents: listed while seen in the last 24 h; ALIVE = heard in the last 35 min, SILENT = quiet, STOPPED (grey) = a Manager stopped it on purpose; tools and viewers (Night Shutdown, Stall Timer, observers) are only counted under "helpers". <span id="feeder">Feeder updated: ?</span></p>
+<p class="sub">Refreshes every 30 s. Data: job names and states only. Agents: an idle agent is listed for 3 h after its last message, one holding an open job until it is silent for 48 h (then grey ABANDONED, dropped after 7 days); ALIVE = heard in the last 35 min, SILENT = quiet, STOPPED (grey) = a Manager stopped it on purpose; tools and viewers (Night Shutdown, Stall Timer, observers) are only counted under "helpers". <span id="feeder">Feeder updated: ?</span></p>
 </main>
 <script>
 // Set the raw URL of status.json in your public status repo (see .agents/handoff). It can also be passed as ?src=<url>.
@@ -40,7 +40,7 @@ function render(d){
     var isK=/^Kiro/.test(x.who||''); var live=x.live||((x.state||'').split(/[ ,]/)[0]);
     if(isK&&live==='ALIVE')kiro++;
     [x.who,x.machine||'\u2014',x.role,(x.live&&x.ageMin!=null)?x.live+' \u00b7 '+x.ageMin+' min':x.state].forEach(function(v,i){var td=document.createElement('td');td.textContent=v==null?'\u2014':v;
-      if(i===3&&(isK||x.live)){td.className='s '+(live==='ALIVE'?'done':live==='STOPPED'?'idle':'blocked');}tr.appendChild(td);});ag.appendChild(tr);});
+      if(i===3&&(isK||x.live)){td.className='s '+(live==='ALIVE'?'done':(live==='STOPPED'||live==='ABANDONED')?'idle':'blocked');}tr.appendChild(td);});ag.appendChild(tr);});
   var hl=d.helpers||[], hd=document.getElementById('helpers'); document.getElementById('hsum').textContent='helpers: '+hl.length+' (tools and viewers, not agents)'; document.getElementById('hlist').textContent=hl.join(', '); hd.hidden=!hl.length;
   var max=d.kiroMax||5; if(d.kiroSessions!=null&&!(d.agents||[]).some(function(x){return x.live;}))kiro=d.kiroSessions;
   var age=Math.max(0,Math.round((Date.now()-Date.parse(d.updated))/1000));
