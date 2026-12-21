@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:11:35Z",
+ "updated": "2026-12-21T16:12:02Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "a8629748",
@@ -23,36 +23,47 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "night-shutdown-leftovers",
+   "what": "Work (tools/night_shutdown.py + tests)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 25
+  },
   {
    "job": "no-zombies-bug",
    "what": "Intent",
@@ -61,8 +72,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7283 min ago",
-   "logAgeSec": 437015
+   "committedAgo": "7284 min ago",
+   "logAgeSec": 437042
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -72,8 +83,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12334 min ago",
-   "logAgeSec": 740083
+   "committedAgo": "12335 min ago",
+   "logAgeSec": 740110
   },
   {
    "job": "meta-starter-evidence",
@@ -83,8 +94,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18881 min ago",
-   "logAgeSec": 1132896
+   "committedAgo": "18882 min ago",
+   "logAgeSec": 1132923
   },
   {
    "job": "playable-build-tonight",
@@ -94,8 +105,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18755 min ago",
-   "logAgeSec": 1125336
+   "committedAgo": "18756 min ago",
+   "logAgeSec": 1125363
   },
   {
    "job": "zombie-slide-no-anim",
@@ -106,22 +117,11 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12994 min ago",
-   "logAgeSec": 779643
+   "logAgeSec": 779670
   },
   {
    "job": "fixed-map-design",
    "what": "Intent",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "night-shutdown-leftovers",
-   "what": "Work (tools/night_shutdown.py + tests)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -171,7 +171,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
@@ -204,7 +204,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3893ca9a",
-   "committedAgo": "29 minutes ago",
+   "committedAgo": "30 minutes ago",
    "logAgeSec": null
   },
   {
@@ -215,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "44 minutes ago",
+   "committedAgo": "45 minutes ago",
    "logAgeSec": null
   },
   {
@@ -226,7 +226,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "54 minutes ago",
+   "committedAgo": "55 minutes ago",
    "logAgeSec": null
   },
   {
