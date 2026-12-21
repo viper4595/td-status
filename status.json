@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:18:24Z",
+ "updated": "2026-12-21T16:18:53Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "e61a2e1e",
+ "main": "41ad7015",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -23,33 +23,33 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   }
  ],
  "jobs": [
@@ -61,8 +61,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
+   "committedAgo": "1 min ago",
+   "logAgeSec": 71
+  },
+  {
+   "job": "status-page-cleanup-td",
+   "what": "Work",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 42
+   "logAgeSec": 34
   },
   {
    "job": "no-zombies-bug",
@@ -73,7 +84,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7290 min ago",
-   "logAgeSec": 437424
+   "logAgeSec": 437453
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -83,8 +94,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12341 min ago",
-   "logAgeSec": 740492
+   "committedAgo": "12342 min ago",
+   "logAgeSec": 740521
   },
   {
    "job": "meta-starter-evidence",
@@ -95,7 +106,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18888 min ago",
-   "logAgeSec": 1133305
+   "logAgeSec": 1133334
   },
   {
    "job": "playable-build-tonight",
@@ -106,7 +117,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18762 min ago",
-   "logAgeSec": 1125745
+   "logAgeSec": 1125774
   },
   {
    "job": "zombie-slide-no-anim",
@@ -116,8 +127,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "13000 min ago",
-   "logAgeSec": 780052
+   "committedAgo": "13001 min ago",
+   "logAgeSec": 780081
   },
   {
    "job": "fixed-map-design",
@@ -164,17 +175,6 @@
    "logAgeSec": null
   },
   {
-   "job": "status-page-cleanup-td",
-   "what": "Work",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "track-straight-bug",
    "what": "Intent",
    "stage": "queued",
@@ -193,7 +193,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3b842ce4",
-   "committedAgo": "76 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -215,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
@@ -259,7 +259,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3893ca9a",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
@@ -270,7 +270,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
@@ -281,7 +281,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "61 minutes ago",
+   "committedAgo": "62 minutes ago",
    "logAgeSec": null
   },
   {
