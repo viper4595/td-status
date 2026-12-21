@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21T16:40:43Z",
+ "updated": "2026-12-21T16:41:01Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "a172280f",
+ "main": "e40610f5",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
   "observer",
   "web-tuyr"
  ],
- "kiroSessions": 4,
+ "kiroSessions": 0,
  "kiroMax": 5,
  "ideCredits": 3249,
  "agents": [
@@ -22,34 +22,34 @@
   {
    "who": "Mac Gameplay",
    "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 34,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "idle",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT, last seen 35 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 34,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "idle",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT, last seen 35 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
-   "live": "ALIVE",
-   "ageMin": 34,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "idle",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT, last seen 35 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
-   "live": "ALIVE",
-   "ageMin": 34,
+   "live": "SILENT",
+   "ageMin": 35,
    "role": "idle",
-   "state": "ALIVE, last seen 34 min ago"
+   "state": "SILENT, last seen 35 min ago"
   }
  ],
  "jobs": [
@@ -61,8 +61,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 283
+   "committedAgo": "5 min ago",
+   "logAgeSec": 301
   },
   {
    "job": "lf-archive-a",
@@ -78,6 +78,17 @@
   {
    "job": "lf-car-concept",
    "what": "Work (Director OVERRIDE applied)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "ws-agent-merge",
+   "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -105,7 +116,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "a95d0668",
-   "committedAgo": "7 minutes ago",
+   "committedAgo": "8 minutes ago",
    "logAgeSec": null
   },
   {
@@ -127,7 +138,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "24ad24ac",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -171,7 +182,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "27 minutes ago",
+   "committedAgo": "28 minutes ago",
    "logAgeSec": null
   },
   {
@@ -182,7 +193,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
