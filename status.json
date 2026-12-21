@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:34:41Z",
+ "updated": "2026-12-21T16:35:02Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "b198f9a4",
+ "main": "2a070ebb",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -23,58 +23,36 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 28,
+   "ageMin": 29,
    "role": "idle",
-   "state": "ALIVE, last seen 28 min ago"
+   "state": "ALIVE, last seen 29 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "lf-minspec-research",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 83
-  },
-  {
-   "job": "status-stopped-match",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 48
-  },
   {
    "job": "lf-archive-a",
    "what": "Work",
@@ -109,6 +87,28 @@
    "logAgeSec": null
   },
   {
+   "job": "status-stopped-match",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "594d723e",
+   "committedAgo": "68 seconds ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-minspec-research",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "a95d0668",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "status-page-cleanup-hub",
    "what": "Work",
    "stage": "done",
@@ -127,7 +127,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "24ad24ac",
-   "committedAgo": "10 minutes ago",
+   "committedAgo": "11 minutes ago",
    "logAgeSec": null
   },
   {
@@ -171,7 +171,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "21 minutes ago",
+   "committedAgo": "22 minutes ago",
    "logAgeSec": null
   },
   {
@@ -182,7 +182,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -238,28 +238,6 @@
    "state": "done",
    "commit": "d991a2ef",
    "committedAgo": "78 minutes ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "fixed-map-design",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "45aa925e",
-   "committedAgo": "5 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-feeder-start",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Windows UI Systems",
-   "state": "done",
-   "commit": "1d2abf08",
-   "committedAgo": "5 days ago",
    "logAgeSec": null
   }
  ]
