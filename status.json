@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:12:56Z",
+ "updated": "2026-12-21T16:13:24Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "81da435b",
+ "main": "434e9c64",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -62,7 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 80
+   "logAgeSec": 107
   },
   {
    "job": "no-zombies-bug",
@@ -72,8 +72,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7284 min ago",
-   "logAgeSec": 437096
+   "committedAgo": "7285 min ago",
+   "logAgeSec": 437124
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -84,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12336 min ago",
-   "logAgeSec": 740165
+   "logAgeSec": 740192
   },
   {
    "job": "meta-starter-evidence",
@@ -94,8 +94,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18882 min ago",
-   "logAgeSec": 1132978
+   "committedAgo": "18883 min ago",
+   "logAgeSec": 1133005
   },
   {
    "job": "playable-build-tonight",
@@ -105,8 +105,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18756 min ago",
-   "logAgeSec": 1125418
+   "committedAgo": "18757 min ago",
+   "logAgeSec": 1125445
   },
   {
    "job": "zombie-slide-no-anim",
@@ -117,11 +117,33 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12995 min ago",
-   "logAgeSec": 779724
+   "logAgeSec": 779752
   },
   {
    "job": "fixed-map-design",
    "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-decisions-record",
+   "what": "Work (one commit)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-prototype-plan",
+   "what": "Inputs",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -171,7 +193,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -182,7 +204,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bae0de73",
-   "committedAgo": "7 minutes ago",
+   "committedAgo": "8 minutes ago",
    "logAgeSec": null
   },
   {
@@ -193,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "268e8afc",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
