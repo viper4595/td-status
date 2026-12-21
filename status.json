@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:25:39Z",
+ "updated": "2026-12-21T16:25:51Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "088fc549",
+ "main": "61d2e309",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -23,47 +23,36 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "status-page-cleanup-td",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 83
-  },
   {
    "job": "no-zombies-bug",
    "what": "Intent",
@@ -73,7 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7297 min ago",
-   "logAgeSec": 437858
+   "logAgeSec": 437871
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -83,8 +72,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12348 min ago",
-   "logAgeSec": 740927
+   "committedAgo": "12349 min ago",
+   "logAgeSec": 740940
   },
   {
    "job": "meta-starter-evidence",
@@ -95,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18895 min ago",
-   "logAgeSec": 1133740
+   "logAgeSec": 1133753
   },
   {
    "job": "playable-build-tonight",
@@ -106,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18769 min ago",
-   "logAgeSec": 1126180
+   "logAgeSec": 1126193
   },
   {
    "job": "zombie-slide-no-anim",
@@ -117,7 +106,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "13008 min ago",
-   "logAgeSec": 780486
+   "logAgeSec": 780499
   },
   {
    "job": "fixed-map-design",
@@ -175,6 +164,17 @@
    "logAgeSec": null
   },
   {
+   "job": "status-page-cleanup-td",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "24ad24ac",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-prototype-plan",
    "what": "Inputs",
    "stage": "done",
@@ -215,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -270,7 +270,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
@@ -281,7 +281,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "68 minutes ago",
+   "committedAgo": "69 minutes ago",
    "logAgeSec": null
   },
   {
@@ -315,17 +315,6 @@
    "state": "done",
    "commit": "3e777a91",
    "committedAgo": "5 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-push-ua",
-   "what": "Job: status-push-ua (budget 2 Kiro credits; found while deploying agenthub-status-page-deploy)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "ce1c5aa7",
-   "committedAgo": "8 days ago",
    "logAgeSec": null
   }
  ]
