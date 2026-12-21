@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:10:00Z",
+ "updated": "2026-12-21T16:10:14Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "4c395d62",
+ "main": "a8629748",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -62,7 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7282 min ago",
-   "logAgeSec": 436920
+   "logAgeSec": 436934
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -73,7 +73,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12333 min ago",
-   "logAgeSec": 739988
+   "logAgeSec": 740002
   },
   {
    "job": "meta-starter-evidence",
@@ -84,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18880 min ago",
-   "logAgeSec": 1132801
+   "logAgeSec": 1132815
   },
   {
    "job": "playable-build-tonight",
@@ -95,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18754 min ago",
-   "logAgeSec": 1125242
+   "logAgeSec": 1125255
   },
   {
    "job": "zombie-slide-no-anim",
@@ -106,11 +106,22 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12992 min ago",
-   "logAgeSec": 779548
+   "logAgeSec": 779562
   },
   {
    "job": "fixed-map-design",
    "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "night-shutdown-leftovers",
+   "what": "Work (tools/night_shutdown.py + tests)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -160,7 +171,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -171,7 +182,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bae0de73",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
