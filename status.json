@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:06:49Z",
+ "updated": "2026-12-21T16:07:19Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "2c6d26fd",
+ "main": "8d1f2f81",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -23,47 +23,36 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "blockout-rule",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 20
-  },
   {
    "job": "no-zombies-bug",
    "what": "Intent",
@@ -72,8 +61,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7278 min ago",
-   "logAgeSec": 436729
+   "committedAgo": "7279 min ago",
+   "logAgeSec": 436759
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -83,8 +72,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12329 min ago",
-   "logAgeSec": 739797
+   "committedAgo": "12330 min ago",
+   "logAgeSec": 739827
   },
   {
    "job": "meta-starter-evidence",
@@ -94,8 +83,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18876 min ago",
-   "logAgeSec": 1132611
+   "committedAgo": "18877 min ago",
+   "logAgeSec": 1132640
   },
   {
    "job": "playable-build-tonight",
@@ -105,8 +94,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18750 min ago",
-   "logAgeSec": 1125051
+   "committedAgo": "18751 min ago",
+   "logAgeSec": 1125080
   },
   {
    "job": "zombie-slide-no-anim",
@@ -117,7 +106,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12989 min ago",
-   "logAgeSec": 779357
+   "logAgeSec": 779387
   },
   {
    "job": "fixed-map-design",
@@ -164,6 +153,17 @@
    "logAgeSec": null
   },
   {
+   "job": "blockout-rule",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "1702a884",
+   "committedAgo": "48 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-code-inventory",
    "what": "Work",
    "stage": "done",
@@ -171,7 +171,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bae0de73",
-   "committedAgo": "68 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -182,7 +182,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "268e8afc",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -303,17 +303,6 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "40325548",
-   "committedAgo": "9 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "cc-copy-fold",
-   "what": "Job: cc-copy-fold (budget 10 Kiro credits; from ops-incidents-2026-12-12, fault 3)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "0ffa22f1",
    "committedAgo": "9 days ago",
    "logAgeSec": null
   }
