@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-18T15:24:12Z",
+ "updated": "2026-12-21T16:06:06Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "fdf15419",
- "helpers": [],
- "kiroSessions": 0,
+ "main": "7ea3df6d",
+ "helpers": [
+  "Stall Timer Mac",
+  "Stall Timer Windows",
+  "observer",
+  "web-tuyr"
+ ],
+ "kiroSessions": 4,
  "kiroMax": 5,
  "ideCredits": 3242,
  "agents": [
@@ -13,9 +18,63 @@
    "role": "plans, starts jobs, reviews, merges",
    "machine": "Windows",
    "state": "active"
+  },
+  {
+   "who": "Mac Gameplay",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Mac Manager",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Mac UI Systems",
+   "machine": "Mac",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
+  },
+  {
+   "who": "Windows Manager",
+   "machine": "Windows",
+   "live": "ALIVE",
+   "ageMin": 0,
+   "role": "idle",
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "blockout-rule",
+   "what": "Work",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 20
+  },
+  {
+   "job": "lf-code-inventory",
+   "what": "Work",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 25
+  },
   {
    "job": "no-zombies-bug",
    "what": "Intent",
@@ -24,8 +83,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "2916 min ago",
-   "logAgeSec": 174972
+   "committedAgo": "7278 min ago",
+   "logAgeSec": 436686
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -35,8 +94,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7967 min ago",
-   "logAgeSec": 478040
+   "committedAgo": "12329 min ago",
+   "logAgeSec": 739754
   },
   {
    "job": "meta-starter-evidence",
@@ -46,8 +105,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "14514 min ago",
-   "logAgeSec": 870853
+   "committedAgo": "18876 min ago",
+   "logAgeSec": 1132567
   },
   {
    "job": "playable-build-tonight",
@@ -57,8 +116,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "14388 min ago",
-   "logAgeSec": 863293
+   "committedAgo": "18750 min ago",
+   "logAgeSec": 1125007
   },
   {
    "job": "zombie-slide-no-anim",
@@ -68,8 +127,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "8626 min ago",
-   "logAgeSec": 517600
+   "committedAgo": "12988 min ago",
+   "logAgeSec": 779314
   },
   {
    "job": "fixed-map-design",
@@ -116,6 +175,50 @@
    "logAgeSec": null
   },
   {
+   "job": "night-shutdown-v2",
+   "what": "Plan (changes to tools/night_shutdown.py + Manager wrap text)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "268e8afc",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "harness-rules-one-source",
+   "what": "Work (one commit per logical step is fine; the meta rule: a rule lives in exactly one file)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "3893ca9a",
+   "committedAgo": "24 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "harness-reliability",
+   "what": "Work (each checkable with a small test in tools/)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "417a2c16",
+   "committedAgo": "39 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "harness-review-trial",
+   "what": "Intent",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "d991a2ef",
+   "committedAgo": "49 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "status-feeder-start",
    "what": "Intent",
    "stage": "done",
@@ -123,7 +226,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "1d2abf08",
-   "committedAgo": "2 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -134,7 +237,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "d64c3b93",
-   "committedAgo": "2 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -145,7 +248,7 @@
    "owner": "Windows UI Systems",
    "state": "done",
    "commit": "3e777a91",
-   "committedAgo": "2 days ago",
+   "committedAgo": "5 days ago",
    "logAgeSec": null
   },
   {
@@ -156,7 +259,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "ce1c5aa7",
-   "committedAgo": "5 days ago",
+   "committedAgo": "8 days ago",
    "logAgeSec": null
   },
   {
@@ -167,7 +270,7 @@
    "owner": "Mac Gameplay",
    "state": "done",
    "commit": "d98869d1",
-   "committedAgo": "5 days ago",
+   "committedAgo": "8 days ago",
    "logAgeSec": null
   },
   {
@@ -178,7 +281,7 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "d4a211fb",
-   "committedAgo": "6 days ago",
+   "committedAgo": "9 days ago",
    "logAgeSec": null
   },
   {
@@ -189,7 +292,7 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "8fc14a4d",
-   "committedAgo": "6 days ago",
+   "committedAgo": "9 days ago",
    "logAgeSec": null
   },
   {
@@ -200,7 +303,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "40325548",
-   "committedAgo": "6 days ago",
+   "committedAgo": "9 days ago",
    "logAgeSec": null
   },
   {
@@ -211,7 +314,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "0ffa22f1",
-   "committedAgo": "6 days ago",
+   "committedAgo": "9 days ago",
    "logAgeSec": null
   },
   {
@@ -222,51 +325,7 @@
    "owner": "Mac UI Systems",
    "state": "done",
    "commit": "c0de1999",
-   "committedAgo": "6 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "agenthub-status-page",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems Opus",
-   "state": "done",
-   "commit": "df58ca0d",
-   "committedAgo": "6 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "night-shutdown-tool",
-   "what": "Job: night-shutdown-tool (budget 25 Kiro credits; from ops-incidents-2026-12-12, fault 2)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "25c2988a",
-   "committedAgo": "6 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "wake-prompt-rules",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "58c91397",
-   "committedAgo": "6 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ops-incidents-2026-12-12",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems",
-   "state": "done",
-   "commit": "3e30ef4e",
-   "committedAgo": "6 days ago",
+   "committedAgo": "9 days ago",
    "logAgeSec": null
   }
  ]
