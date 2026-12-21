@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:15:27Z",
+ "updated": "2026-12-21T16:15:41Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "a6de9340",
+ "main": "1510f947",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -62,7 +62,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 40
+   "logAgeSec": 54
+  },
+  {
+   "job": "night-shutdown-pushcheck",
+   "what": "Work (tools/night_shutdown.py + tests)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 15
   },
   {
    "job": "no-zombies-bug",
@@ -73,7 +84,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7287 min ago",
-   "logAgeSec": 437247
+   "logAgeSec": 437261
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -84,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12338 min ago",
-   "logAgeSec": 740315
+   "logAgeSec": 740329
   },
   {
    "job": "meta-starter-evidence",
@@ -95,7 +106,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18885 min ago",
-   "logAgeSec": 1133128
+   "logAgeSec": 1133142
   },
   {
    "job": "playable-build-tonight",
@@ -106,7 +117,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18759 min ago",
-   "logAgeSec": 1125569
+   "logAgeSec": 1125582
   },
   {
    "job": "zombie-slide-no-anim",
@@ -116,8 +127,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "12997 min ago",
-   "logAgeSec": 779875
+   "committedAgo": "12998 min ago",
+   "logAgeSec": 779889
   },
   {
    "job": "fixed-map-design",
@@ -142,17 +153,6 @@
    "logAgeSec": null
   },
   {
-   "job": "night-shutdown-pushcheck",
-   "what": "Work (tools/night_shutdown.py + tests)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "night-shutdown-win-install",
    "what": "Intent",
    "stage": "queued",
@@ -166,6 +166,28 @@
   {
    "job": "remove-train-horn",
    "what": "Intent",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-page-cleanup-hub",
+   "what": "Work",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "status-page-cleanup-td",
+   "what": "Work",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -237,7 +259,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3893ca9a",
-   "committedAgo": "33 minutes ago",
+   "committedAgo": "34 minutes ago",
    "logAgeSec": null
   },
   {
@@ -248,7 +270,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "48 minutes ago",
+   "committedAgo": "49 minutes ago",
    "logAgeSec": null
   },
   {
@@ -259,7 +281,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
