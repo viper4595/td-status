@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:16:22Z",
+ "updated": "2026-12-21T16:16:50Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "1510f947",
+ "main": "9b2e4b55",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -54,17 +54,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-decisions-record",
-   "what": "Work (one commit)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 42
-  },
-  {
    "job": "night-shutdown-pushcheck",
    "what": "Work (tools/night_shutdown.py + tests)",
    "stage": "working",
@@ -72,8 +61,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 56
+   "committedAgo": "1 min ago",
+   "logAgeSec": 84
   },
   {
    "job": "no-zombies-bug",
@@ -84,7 +73,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7288 min ago",
-   "logAgeSec": 437302
+   "logAgeSec": 437329
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -95,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12339 min ago",
-   "logAgeSec": 740370
+   "logAgeSec": 740397
   },
   {
    "job": "meta-starter-evidence",
@@ -106,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18886 min ago",
-   "logAgeSec": 1133183
+   "logAgeSec": 1133210
   },
   {
    "job": "playable-build-tonight",
@@ -117,7 +106,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18760 min ago",
-   "logAgeSec": 1125623
+   "logAgeSec": 1125651
   },
   {
    "job": "zombie-slide-no-anim",
@@ -127,8 +116,8 @@
    "owner": "Mac Model Art",
    "state": "blocked",
    "commit": "",
-   "committedAgo": "12998 min ago",
-   "logAgeSec": 779930
+   "committedAgo": "12999 min ago",
+   "logAgeSec": 779957
   },
   {
    "job": "fixed-map-design",
@@ -208,6 +197,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-decisions-record",
+   "what": "Work (one commit)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "9416eb80",
+   "committedAgo": "69 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "night-shutdown-leftovers",
    "what": "Work (tools/night_shutdown.py + tests)",
    "stage": "done",
@@ -215,7 +215,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -259,7 +259,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3893ca9a",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
@@ -270,7 +270,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
@@ -281,7 +281,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "59 minutes ago",
+   "committedAgo": "60 minutes ago",
    "logAgeSec": null
   },
   {
@@ -347,17 +347,6 @@
    "owner": "Mac UI Systems Opus",
    "state": "done",
    "commit": "d4a211fb",
-   "committedAgo": "9 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "hub-background-reads",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems Opus",
-   "state": "done",
-   "commit": "8fc14a4d",
    "committedAgo": "9 days ago",
    "logAgeSec": null
   }
