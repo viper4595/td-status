@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:13:55Z",
+ "updated": "2026-12-21T17:14:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "4ef6a854",
@@ -70,8 +70,8 @@
  ],
  "jobs": [
   {
-   "job": "lf-fplus",
-   "what": "Work (Director OVERRIDE applied)",
+   "job": "lf-archive-a",
+   "what": "Work",
    "stage": "working",
    "progress": 0.5,
    "owner": "worker",
@@ -79,6 +79,17 @@
    "commit": "",
    "committedAgo": "0 min ago",
    "logAgeSec": 36
+  },
+  {
+   "job": "lf-fplus",
+   "what": "Work (Director OVERRIDE applied)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "1 min ago",
+   "logAgeSec": 72
   },
   {
    "job": "lf-car-concept",
@@ -89,18 +100,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "29 min ago",
-   "logAgeSec": 1761
-  },
-  {
-   "job": "lf-archive-a",
-   "what": "Work",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 1797
   },
   {
    "job": "ws-agent-merge",
@@ -121,7 +121,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "594d723e",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -143,7 +143,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c715dbc0",
-   "committedAgo": "43 minutes ago",
+   "committedAgo": "44 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "4fdb5c8f",
-   "committedAgo": "53 minutes ago",
+   "committedAgo": "54 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "9416eb80",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
@@ -209,7 +209,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
@@ -220,7 +220,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bae0de73",
-   "committedAgo": "68 minutes ago",
+   "committedAgo": "69 minutes ago",
    "logAgeSec": null
   },
   {
@@ -231,7 +231,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "268e8afc",
-   "committedAgo": "73 minutes ago",
+   "committedAgo": "74 minutes ago",
    "logAgeSec": null
   },
   {
