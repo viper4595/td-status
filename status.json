@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:13:37Z",
+ "updated": "2026-12-21T16:14:05Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "434e9c64",
@@ -23,33 +23,33 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 7,
+   "ageMin": 8,
    "role": "idle",
-   "state": "ALIVE, last seen 7 min ago"
+   "state": "ALIVE, last seen 8 min ago"
   }
  ],
  "jobs": [
@@ -62,7 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 23
+   "logAgeSec": 50
   },
   {
    "job": "no-zombies-bug",
@@ -72,8 +72,8 @@
    "owner": "Windows Gameplay",
    "state": "running",
    "commit": "",
-   "committedAgo": "7285 min ago",
-   "logAgeSec": 437137
+   "committedAgo": "7286 min ago",
+   "logAgeSec": 437165
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -83,8 +83,8 @@
    "owner": "Mac UI Systems Opus",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12336 min ago",
-   "logAgeSec": 740205
+   "committedAgo": "12337 min ago",
+   "logAgeSec": 740233
   },
   {
    "job": "meta-starter-evidence",
@@ -94,8 +94,8 @@
    "owner": "Mac Gameplay",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18883 min ago",
-   "logAgeSec": 1133018
+   "committedAgo": "18884 min ago",
+   "logAgeSec": 1133046
   },
   {
    "job": "playable-build-tonight",
@@ -105,8 +105,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "18757 min ago",
-   "logAgeSec": 1125459
+   "committedAgo": "18758 min ago",
+   "logAgeSec": 1125486
   },
   {
    "job": "zombie-slide-no-anim",
@@ -117,7 +117,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "12996 min ago",
-   "logAgeSec": 779765
+   "logAgeSec": 779793
   },
   {
    "job": "fixed-map-design",
@@ -193,7 +193,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "7 minutes ago",
+   "committedAgo": "8 minutes ago",
    "logAgeSec": null
   },
   {
@@ -237,7 +237,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417a2c16",
-   "committedAgo": "46 minutes ago",
+   "committedAgo": "47 minutes ago",
    "logAgeSec": null
   },
   {
@@ -248,7 +248,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "d991a2ef",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
