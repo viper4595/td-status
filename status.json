@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:18:12Z",
+ "updated": "2026-12-21T16:18:24Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "9b2e4b55",
+ "main": "e61a2e1e",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -62,18 +62,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 30
-  },
-  {
-   "job": "night-shutdown-pushcheck",
-   "what": "Work (tools/night_shutdown.py + tests)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 65
+   "logAgeSec": 42
   },
   {
    "job": "no-zombies-bug",
@@ -84,7 +73,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7290 min ago",
-   "logAgeSec": 437412
+   "logAgeSec": 437424
   },
   {
    "job": "agenthub-office-view-pixel",
@@ -95,7 +84,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "12341 min ago",
-   "logAgeSec": 740480
+   "logAgeSec": 740492
   },
   {
    "job": "meta-starter-evidence",
@@ -106,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18888 min ago",
-   "logAgeSec": 1133293
+   "logAgeSec": 1133305
   },
   {
    "job": "playable-build-tonight",
@@ -117,7 +106,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18762 min ago",
-   "logAgeSec": 1125733
+   "logAgeSec": 1125745
   },
   {
    "job": "zombie-slide-no-anim",
@@ -128,7 +117,7 @@
    "state": "blocked",
    "commit": "",
    "committedAgo": "13000 min ago",
-   "logAgeSec": 780040
+   "logAgeSec": 780052
   },
   {
    "job": "fixed-map-design",
@@ -197,6 +186,17 @@
    "logAgeSec": null
   },
   {
+   "job": "night-shutdown-pushcheck",
+   "what": "Work (tools/night_shutdown.py + tests)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "3b842ce4",
+   "committedAgo": "76 seconds ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-decisions-record",
    "what": "Work (one commit)",
    "stage": "done",
@@ -248,7 +248,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "268e8afc",
-   "committedAgo": "17 minutes ago",
+   "committedAgo": "18 minutes ago",
    "logAgeSec": null
   },
   {
@@ -337,17 +337,6 @@
    "state": "done",
    "commit": "d98869d1",
    "committedAgo": "8 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "agenthub-office-view",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "Mac UI Systems Opus",
-   "state": "done",
-   "commit": "d4a211fb",
-   "committedAgo": "9 days ago",
    "logAgeSec": null
   }
  ]
