@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:00:29Z",
+ "updated": "2026-12-22T14:00:40Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "8bd37645",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 2,
  "kiroMax": 5,
- "ideCredits": 3252,
+ "ideCredits": 3258,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,17 +25,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -48,7 +48,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1237 min ago",
-   "logAgeSec": 74221
+   "logAgeSec": 74232
   },
   {
    "job": "lf-car-concept",
@@ -59,7 +59,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1237 min ago",
-   "logAgeSec": 74236
+   "logAgeSec": 74247
   },
   {
    "job": "lf-mouse-run-check",
@@ -124,7 +124,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "c715dbc0",
-   "committedAgo": "21 hours ago",
+   "committedAgo": "22 hours ago",
    "logAgeSec": null
   },
   {
