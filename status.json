@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:52:40Z",
+ "updated": "2026-12-22T15:53:07Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "cefc05c9",
+ "main": "e1f99962",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 65,
+   "ageMin": 66,
    "role": "idle",
-   "state": "SILENT, last seen 65 min ago"
+   "state": "SILENT, last seen 66 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 65,
+   "ageMin": 66,
    "role": "idle",
-   "state": "SILENT, last seen 65 min ago"
+   "state": "SILENT, last seen 66 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 65,
+   "ageMin": 66,
    "role": "idle",
-   "state": "SILENT, last seen 65 min ago"
+   "state": "SILENT, last seen 66 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 528
+   "committedAgo": "9 min ago",
+   "logAgeSec": 555
   },
   {
    "job": "lf-car-concept",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1349 min ago",
-   "logAgeSec": 80967
+   "logAgeSec": 80994
   },
   {
    "job": "agenthub-false-failed",
@@ -81,8 +81,30 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-freeze-look",
+   "what": "Why (audit 9, finding 2)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "merge-gate-claim",
+   "what": "Why (audit 9, finding 1)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -110,8 +132,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "e876aec5",
-   "committedAgo": "5 minutes ago",
-   "logAgeSec": 311
+   "committedAgo": "6 minutes ago",
+   "logAgeSec": 338
   },
   {
    "job": "ws-agent-table",
@@ -121,7 +143,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb72f7bc",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
@@ -132,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b7750a85",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +187,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
