@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:13:02Z",
+ "updated": "2026-12-22T15:13:17Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "73eb1711",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 25,
+   "ageMin": 26,
    "role": "idle",
-   "state": "ALIVE, last seen 25 min ago"
+   "state": "ALIVE, last seen 26 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 25,
+   "ageMin": 26,
    "role": "idle",
-   "state": "ALIVE, last seen 25 min ago"
+   "state": "ALIVE, last seen 26 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 25,
+   "ageMin": 26,
    "role": "idle",
-   "state": "ALIVE, last seen 25 min ago"
+   "state": "ALIVE, last seen 26 min ago"
   }
  ],
  "jobs": [
@@ -56,7 +56,7 @@
    "state": "running",
    "commit": "90fee2a3",
    "committedAgo": "20 minutes ago",
-   "logAgeSec": 83
+   "logAgeSec": 98
   },
   {
    "job": "ws-agent-walk",
@@ -67,7 +67,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 154
+   "logAgeSec": 169
   },
   {
    "job": "lf-archive-a",
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1309 min ago",
-   "logAgeSec": 78573
+   "logAgeSec": 78588
   },
   {
    "job": "lf-car-concept",
@@ -88,8 +88,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1309 min ago",
-   "logAgeSec": 78588
+   "committedAgo": "1310 min ago",
+   "logAgeSec": 78603
   },
   {
    "job": "agenthub-false-failed",
@@ -154,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
