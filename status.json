@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:46:15Z",
+ "updated": "2026-12-22T14:46:37Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "7f9f0593",
+ "main": "0fa71a06",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 9,
+   "ageMin": 10,
    "role": "idle",
-   "state": "ALIVE, last seen 9 min ago"
+   "state": "ALIVE, last seen 10 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "e56439db",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 622
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 645
   },
   {
    "job": "lf-archive-a",
@@ -66,8 +66,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1282 min ago",
-   "logAgeSec": 76966
+   "committedAgo": "1283 min ago",
+   "logAgeSec": 76989
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1283 min ago",
-   "logAgeSec": 76981
+   "logAgeSec": 77004
   },
   {
    "job": "lf-docked-gun",
@@ -110,7 +110,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "12 minutes ago",
+   "committedAgo": "13 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3b842ce4",
-   "committedAgo": "22 hours ago",
+   "committedAgo": "23 hours ago",
    "logAgeSec": null
   },
   {
