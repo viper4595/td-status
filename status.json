@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T16:06:53Z",
+ "updated": "2026-12-22T16:07:26Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "e0d00cda",
+ "main": "d61d597b",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 79,
+   "ageMin": 80,
    "role": "idle",
-   "state": "SILENT, last seen 79 min ago"
+   "state": "SILENT, last seen 80 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 79,
+   "ageMin": 80,
    "role": "idle",
-   "state": "SILENT, last seen 79 min ago"
+   "state": "SILENT, last seen 80 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 79,
+   "ageMin": 80,
    "role": "idle",
-   "state": "SILENT, last seen 79 min ago"
+   "state": "SILENT, last seen 80 min ago"
   }
  ],
  "jobs": [
@@ -55,19 +55,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 86
-  },
-  {
-   "job": "merge-gate-claim",
-   "what": "Why (audit 9, finding 1)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 114
+   "committedAgo": "2 min ago",
+   "logAgeSec": 120
   },
   {
    "job": "lf-car-concept",
@@ -77,8 +66,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1363 min ago",
-   "logAgeSec": 81819
+   "committedAgo": "1364 min ago",
+   "logAgeSec": 81853
   },
   {
    "job": "lf-pad-ux",
@@ -110,8 +99,19 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "e876aec5",
-   "committedAgo": "19 minutes ago",
-   "logAgeSec": 3
+   "committedAgo": "20 minutes ago",
+   "logAgeSec": 1
+  },
+  {
+   "job": "merge-gate-claim",
+   "what": "Why (audit 9, finding 1)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "4dcb9203",
+   "committedAgo": "11 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "agents-clear-on-shutdown",
@@ -121,7 +121,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "06dbec2a",
-   "committedAgo": "59 seconds ago",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -132,7 +132,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
@@ -143,7 +143,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb72f7bc",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "22 minutes ago",
+   "committedAgo": "23 minutes ago",
    "logAgeSec": null
   },
   {
@@ -187,7 +187,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "74 minutes ago",
+   "committedAgo": "75 minutes ago",
    "logAgeSec": null
   },
   {
@@ -253,17 +253,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "24ad24ac",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-prototype-plan",
-   "what": "Inputs",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "4fdb5c8f",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
