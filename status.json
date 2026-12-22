@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:35:15Z",
+ "updated": "2026-12-22T14:35:48Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "1ae0d5bb",
+ "main": "b89ed749",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,17 +25,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   }
  ],
  "jobs": [
@@ -47,8 +47,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1271 min ago",
-   "logAgeSec": 76306
+   "committedAgo": "1272 min ago",
+   "logAgeSec": 76340
   },
   {
    "job": "lf-car-concept",
@@ -59,18 +59,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1272 min ago",
-   "logAgeSec": 76321
-  },
-  {
-   "job": "lf-mouse-run-check",
-   "what": "Work (branch claude/lf-mouse-run, tip 7c8afa26, in your own worktree)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 76355
   },
   {
    "job": "ws-agent-merge",
@@ -81,6 +70,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-mouse-run-check",
+   "what": "Work (branch claude/lf-mouse-run, tip 7c8afa26, in your own worktree)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "abce48dc",
+   "committedAgo": "2 minutes ago",
    "logAgeSec": null
   },
   {
@@ -223,17 +223,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "3893ca9a",
-   "committedAgo": "23 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "harness-reliability",
-   "what": "Work (each checkable with a small test in tools/)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "417a2c16",
    "committedAgo": "23 hours ago",
    "logAgeSec": null
   }
