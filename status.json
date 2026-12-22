@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:26:24Z",
+ "updated": "2026-12-22T15:26:45Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "abe9ed80",
@@ -48,17 +48,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "90fee2a3",
-   "committedAgo": "33 minutes ago",
-   "logAgeSec": 885
-  },
-  {
    "job": "lf-reactions",
    "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
    "stage": "working",
@@ -67,7 +56,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "10 min ago",
-   "logAgeSec": 629
+   "logAgeSec": 650
+  },
+  {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "90fee2a3",
+   "committedAgo": "34 minutes ago",
+   "logAgeSec": 906
   },
   {
    "job": "lf-archive-a",
@@ -77,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1322 min ago",
-   "logAgeSec": 79375
+   "committedAgo": "1323 min ago",
+   "logAgeSec": 79396
   },
   {
    "job": "lf-car-concept",
@@ -89,7 +89,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1323 min ago",
-   "logAgeSec": 79390
+   "logAgeSec": 79411
   },
   {
    "job": "agenthub-false-failed",
@@ -154,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "52 minutes ago",
+   "committedAgo": "53 minutes ago",
    "logAgeSec": null
   },
   {
