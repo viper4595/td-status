@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:35:48Z",
+ "updated": "2026-12-22T14:35:56Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "b89ed749",
+ "main": "e56439db",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -48,7 +48,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1272 min ago",
-   "logAgeSec": 76340
+   "logAgeSec": 76347
   },
   {
    "job": "lf-car-concept",
@@ -59,7 +59,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1272 min ago",
-   "logAgeSec": 76355
+   "logAgeSec": 76362
+  },
+  {
+   "job": "lf-launcher-fast",
+   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
