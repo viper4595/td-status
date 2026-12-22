@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:26:45Z",
+ "updated": "2026-12-22T15:27:09Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "abe9ed80",
+ "main": "992e3517",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 650
+   "committedAgo": "11 min ago",
+   "logAgeSec": 675
   },
   {
    "job": "lf-docked-gun",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "90fee2a3",
    "committedAgo": "34 minutes ago",
-   "logAgeSec": 906
+   "logAgeSec": 930
   },
   {
    "job": "lf-archive-a",
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1323 min ago",
-   "logAgeSec": 79396
+   "logAgeSec": 79421
   },
   {
    "job": "lf-car-concept",
@@ -89,7 +89,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1323 min ago",
-   "logAgeSec": 79411
+   "logAgeSec": 79436
   },
   {
    "job": "agenthub-false-failed",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
