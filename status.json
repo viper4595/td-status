@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:44:52Z",
+ "updated": "2026-12-22T15:45:29Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "96c89360",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 57,
+   "ageMin": 58,
    "role": "idle",
-   "state": "SILENT, last seen 57 min ago"
+   "state": "SILENT, last seen 58 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 57,
+   "ageMin": 58,
    "role": "idle",
-   "state": "SILENT, last seen 57 min ago"
+   "state": "SILENT, last seen 58 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 57,
+   "ageMin": 58,
    "role": "idle",
-   "state": "SILENT, last seen 57 min ago"
+   "state": "SILENT, last seen 58 min ago"
   }
  ],
  "jobs": [
@@ -55,19 +55,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 59
-  },
-  {
-   "job": "lf-archive-a",
-   "what": "Work",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 92
+   "logAgeSec": 96
   },
   {
    "job": "lf-reactions",
@@ -78,7 +67,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 14
+   "logAgeSec": 29
   },
   {
    "job": "lf-car-concept",
@@ -88,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1341 min ago",
-   "logAgeSec": 80498
+   "committedAgo": "1342 min ago",
+   "logAgeSec": 80535
   },
   {
    "job": "agenthub-false-failed",
@@ -144,7 +133,18 @@
    "state": "done",
    "commit": "6cf82368",
    "committedAgo": "5 minutes ago",
-   "logAgeSec": 277
+   "logAgeSec": 314
+  },
+  {
+   "job": "lf-archive-a",
+   "what": "Work",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "1ac73d95",
+   "committedAgo": "40 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-walk",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "52 minutes ago",
+   "committedAgo": "53 minutes ago",
    "logAgeSec": null
   },
   {
@@ -264,7 +264,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "9416eb80",
-   "committedAgo": "23 hours ago",
+   "committedAgo": "24 hours ago",
    "logAgeSec": null
   },
   {
@@ -286,17 +286,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "1702a884",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-code-inventory",
-   "what": "Work",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "bae0de73",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
