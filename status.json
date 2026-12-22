@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:10:22Z",
+ "updated": "2026-12-22T15:10:51Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "ad3743b3",
+ "main": "3bb99c9d",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -55,8 +55,19 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "90fee2a3",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 3
+   "committedAgo": "18 minutes ago",
+   "logAgeSec": 5
+  },
+  {
+   "job": "ws-agent-walk",
+   "what": "User (2026-12-22, verbatim)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 23
   },
   {
    "job": "lf-archive-a",
@@ -66,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1306 min ago",
-   "logAgeSec": 78413
+   "committedAgo": "1307 min ago",
+   "logAgeSec": 78442
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +89,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1307 min ago",
-   "logAgeSec": 78428
+   "logAgeSec": 78457
   },
   {
    "job": "agenthub-false-failed",
@@ -136,17 +147,6 @@
    "logAgeSec": null
   },
   {
-   "job": "ws-agent-walk",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "lf-launcher-fast",
    "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
    "stage": "done",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
