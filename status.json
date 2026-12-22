@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:01:25Z",
+ "updated": "2026-12-22T14:01:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "8bd37645",
+ "main": "1ae0d5bb",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 2,
  "kiroMax": 5,
- "ideCredits": 3261,
+ "ideCredits": 3263,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,17 +25,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -47,8 +47,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1237 min ago",
-   "logAgeSec": 74276
+   "committedAgo": "1238 min ago",
+   "logAgeSec": 74306
   },
   {
    "job": "lf-car-concept",
@@ -59,7 +59,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1238 min ago",
-   "logAgeSec": 74291
+   "logAgeSec": 74321
   },
   {
    "job": "lf-mouse-run-check",
