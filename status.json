@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:53:06Z",
+ "updated": "2026-12-22T14:53:26Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "961fc027",
+ "main": "90fee2a3",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3361,
+ "ideCredits": 3362,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -48,6 +48,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-launcher-fast",
+   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 55
+  },
+  {
    "job": "lf-archive-a",
    "what": "Work",
    "stage": "working",
@@ -56,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1289 min ago",
-   "logAgeSec": 77378
+   "logAgeSec": 77397
   },
   {
    "job": "lf-car-concept",
@@ -66,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1289 min ago",
-   "logAgeSec": 77393
+   "committedAgo": "1290 min ago",
+   "logAgeSec": 77413
   },
   {
    "job": "lf-docked-gun",
@@ -101,17 +112,6 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
-  },
-  {
-   "job": "lf-launcher-fast",
-   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "bde4bbb5",
-   "committedAgo": "32 seconds ago",
-   "logAgeSec": 32
   },
   {
    "job": "lf-mouse-run-check",
