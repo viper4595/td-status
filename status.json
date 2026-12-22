@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:54:08Z",
+ "updated": "2026-12-22T14:54:32Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "90fee2a3",
+ "main": "b5796a0b",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3367,
+ "ideCredits": 3370,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -48,15 +48,15 @@
  ],
  "jobs": [
   {
-   "job": "lf-launcher-fast",
-   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
    "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 97
+   "commit": "90fee2a3",
+   "committedAgo": "87 seconds ago",
+   "logAgeSec": 87
   },
   {
    "job": "lf-archive-a",
@@ -66,8 +66,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1290 min ago",
-   "logAgeSec": 77440
+   "committedAgo": "1291 min ago",
+   "logAgeSec": 77464
   },
   {
    "job": "lf-car-concept",
@@ -77,19 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1290 min ago",
-   "logAgeSec": 77455
-  },
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "committedAgo": "1291 min ago",
+   "logAgeSec": 77479
   },
   {
    "job": "lf-pad-ux",
@@ -114,6 +103,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-launcher-fast",
+   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "bde4bbb5",
+   "committedAgo": "2 minutes ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-mouse-run-check",
    "what": "Work (branch claude/lf-mouse-run, tip 7c8afa26, in your own worktree)",
    "stage": "done",
@@ -121,7 +121,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "20 minutes ago",
+   "committedAgo": "21 minutes ago",
    "logAgeSec": null
   },
   {
@@ -253,17 +253,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "268e8afc",
-   "committedAgo": "23 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "harness-rules-one-source",
-   "what": "Work (one commit per logical step is fine; the meta rule: a rule lives in exactly one file)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "3893ca9a",
    "committedAgo": "23 hours ago",
    "logAgeSec": null
   }
