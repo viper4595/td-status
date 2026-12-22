@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:08:33Z",
+ "updated": "2026-12-22T15:08:47Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "7eba07af",
+ "main": "3400811d",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -55,8 +55,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "90fee2a3",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 149
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 163
   },
   {
    "job": "lf-archive-a",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1305 min ago",
-   "logAgeSec": 78305
+   "logAgeSec": 78318
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1305 min ago",
-   "logAgeSec": 78320
+   "logAgeSec": 78333
   },
   {
    "job": "agenthub-false-failed",
@@ -127,6 +127,17 @@
   {
    "job": "ws-agent-merge",
    "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "ws-agent-walk",
+   "what": "User (2026-12-22, verbatim)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
