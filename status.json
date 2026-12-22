@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:04:20Z",
+ "updated": "2026-12-22T16:04:33Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e5407c0c",
@@ -56,7 +56,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 39
+   "logAgeSec": 52
   },
   {
    "job": "lf-freeze-look",
@@ -67,7 +67,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "10 min ago",
-   "logAgeSec": 619
+   "logAgeSec": 631
+  },
+  {
+   "job": "merge-gate-claim",
+   "what": "Why (audit 9, finding 1)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 22
   },
   {
    "job": "lf-car-concept",
@@ -78,22 +89,11 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1361 min ago",
-   "logAgeSec": 81666
+   "logAgeSec": 81679
   },
   {
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "merge-gate-claim",
-   "what": "Why (audit 9, finding 1)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -122,7 +122,7 @@
    "state": "done",
    "commit": "e876aec5",
    "committedAgo": "17 minutes ago",
-   "logAgeSec": 3
+   "logAgeSec": 6
   },
   {
    "job": "agenthub-false-failed",
@@ -132,7 +132,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "3 minutes ago",
+   "committedAgo": "4 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
