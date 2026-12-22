@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:55:35Z",
+ "updated": "2026-12-22T14:55:58Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "b5796a0b",
+ "main": "a3650745",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1292 min ago",
-   "logAgeSec": 77527
+   "logAgeSec": 77550
   },
   {
    "job": "lf-car-concept",
@@ -78,11 +78,22 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1292 min ago",
-   "logAgeSec": 77542
+   "logAgeSec": 77565
   },
   {
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-reactions",
+   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
