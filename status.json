@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:46:30Z",
+ "updated": "2026-12-22T16:47:00Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "c88c58cc",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3470,
+ "ideCredits": 3471,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -88,6 +88,28 @@
  ],
  "jobs": [
   {
+   "job": "lf-pad-ux",
+   "what": "User (2026-12-22, verbatim)",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "32c24ab0",
+   "committedAgo": "7 seconds ago",
+   "logAgeSec": 6
+  },
+  {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 58
+  },
+  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -96,18 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1403 min ago",
-   "logAgeSec": 84197
-  },
-  {
-   "job": "lf-pad-ux",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 84227
   },
   {
    "job": "ws-agent-merge",
@@ -119,17 +130,6 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
-  },
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "d253eea8",
-   "committedAgo": "26 seconds ago",
-   "logAgeSec": 26
   },
   {
    "job": "ws-agent-3d-deploy",
@@ -150,7 +150,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "544fb946",
-   "committedAgo": "38 minutes ago",
+   "committedAgo": "39 minutes ago",
    "logAgeSec": null
   },
   {
@@ -161,7 +161,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "4dcb9203",
-   "committedAgo": "39 minutes ago",
+   "committedAgo": "40 minutes ago",
    "logAgeSec": null
   },
   {
@@ -205,7 +205,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b7750a85",
-   "committedAgo": "60 minutes ago",
+   "committedAgo": "61 minutes ago",
    "logAgeSec": null
   },
   {
