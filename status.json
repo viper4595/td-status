@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T16:08:12Z",
+ "updated": "2026-12-22T16:08:22Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "d61d597b",
+ "main": "d922b4fb",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -48,17 +48,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-freeze-look",
-   "what": "Why (audit 9, finding 2)",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 166
-  },
-  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -66,8 +55,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1364 min ago",
-   "logAgeSec": 81899
+   "committedAgo": "1365 min ago",
+   "logAgeSec": 81909
   },
   {
    "job": "lf-pad-ux",
@@ -100,7 +89,18 @@
    "state": "done",
    "commit": "e876aec5",
    "committedAgo": "21 minutes ago",
-   "logAgeSec": 1
+   "logAgeSec": 0
+  },
+  {
+   "job": "lf-freeze-look",
+   "what": "Why (audit 9, finding 2)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "544fb946",
+   "committedAgo": "9 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "merge-gate-claim",
@@ -110,7 +110,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "4dcb9203",
-   "committedAgo": "56 seconds ago",
+   "committedAgo": "66 seconds ago",
    "logAgeSec": null
   },
   {
@@ -132,7 +132,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "7 minutes ago",
+   "committedAgo": "8 minutes ago",
    "logAgeSec": null
   },
   {
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "23 minutes ago",
+   "committedAgo": "24 minutes ago",
    "logAgeSec": null
   },
   {
@@ -242,17 +242,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "c715dbc0",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-page-cleanup-td",
-   "what": "Work",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "24ad24ac",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
