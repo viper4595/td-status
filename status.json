@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:47:43Z",
+ "updated": "2026-12-22T16:47:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "c88c58cc",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3471,
+ "ideCredits": 3472,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -91,23 +91,12 @@
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
    "stage": "working",
-   "progress": 0.3,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "32c24ab0",
-   "committedAgo": "50 seconds ago",
-   "logAgeSec": 50
-  },
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "working",
    "progress": 0.5,
    "owner": "worker",
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 101
+   "logAgeSec": 64
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1404 min ago",
-   "logAgeSec": 84270
+   "logAgeSec": 84282
   },
   {
    "job": "ws-agent-merge",
@@ -130,6 +119,17 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
+  },
+  {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "751dd9c2",
+   "committedAgo": "2 seconds ago",
+   "logAgeSec": 2
   },
   {
    "job": "ws-agent-3d-deploy",
@@ -161,7 +161,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "4dcb9203",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
@@ -205,7 +205,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b7750a85",
-   "committedAgo": "61 minutes ago",
+   "committedAgo": "62 minutes ago",
    "logAgeSec": null
   },
   {
