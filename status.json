@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:47:41Z",
+ "updated": "2026-12-22T14:48:03Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "3c179739",
+ "main": "cc06b3c1",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3351,
+ "ideCredits": 3353,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "3c179739",
-   "committedAgo": "42 seconds ago",
-   "logAgeSec": 41
+   "committedAgo": "64 seconds ago",
+   "logAgeSec": 64
   },
   {
    "job": "lf-archive-a",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1284 min ago",
-   "logAgeSec": 77052
+   "logAgeSec": 77075
   },
   {
    "job": "lf-car-concept",
@@ -78,11 +78,22 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1284 min ago",
-   "logAgeSec": 77067
+   "logAgeSec": 77090
   },
   {
    "job": "lf-docked-gun",
    "what": "User report (2026-12-22, verbatim)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-pad-ux",
+   "what": "User (2026-12-22, verbatim)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
