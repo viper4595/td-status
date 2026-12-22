@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T16:17:03Z",
+ "updated": "2026-12-22T16:17:40Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "413b5513",
+ "main": "f6085345",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -95,12 +95,23 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1373 min ago",
-   "logAgeSec": 82429
+   "committedAgo": "1374 min ago",
+   "logAgeSec": 82467
   },
   {
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "ws-agent-3d-deploy",
+   "what": "User (2026-12-22, typed in the 3D office session)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -129,7 +140,7 @@
    "state": "done",
    "commit": "e876aec5",
    "committedAgo": "30 minutes ago",
-   "logAgeSec": 230
+   "logAgeSec": 0
   },
   {
    "job": "lf-freeze-look",
@@ -161,7 +172,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "06dbec2a",
-   "committedAgo": "11 minutes ago",
+   "committedAgo": "12 minutes ago",
    "logAgeSec": null
   },
   {
@@ -172,7 +183,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "16 minutes ago",
+   "committedAgo": "17 minutes ago",
    "logAgeSec": null
   },
   {
@@ -183,7 +194,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb72f7bc",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "29 minutes ago",
    "logAgeSec": null
   },
   {
@@ -205,7 +216,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
@@ -216,7 +227,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "62 minutes ago",
+   "committedAgo": "63 minutes ago",
    "logAgeSec": null
   },
   {
