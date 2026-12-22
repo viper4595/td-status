@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:28:54Z",
+ "updated": "2026-12-22T15:29:28Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "992e3517",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3452,
+ "ideCredits": 3453,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,28 +25,39 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 41,
+   "ageMin": 42,
    "role": "idle",
-   "state": "SILENT, last seen 41 min ago"
+   "state": "SILENT, last seen 42 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 41,
+   "ageMin": 42,
    "role": "idle",
-   "state": "SILENT, last seen 41 min ago"
+   "state": "SILENT, last seen 42 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 41,
+   "ageMin": 42,
    "role": "idle",
-   "state": "SILENT, last seen 41 min ago"
+   "state": "SILENT, last seen 42 min ago"
   }
  ],
  "jobs": [
+  {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "1c35001f",
+   "committedAgo": "22 seconds ago",
+   "logAgeSec": 21
+  },
   {
    "job": "lf-reactions",
    "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
@@ -55,19 +66,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 779
-  },
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room)",
-   "state": "idle",
-   "commit": "90fee2a3",
-   "committedAgo": "36 minutes ago",
-   "logAgeSec": 1035
+   "committedAgo": "13 min ago",
+   "logAgeSec": 814
   },
   {
    "job": "lf-archive-a",
@@ -77,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1325 min ago",
-   "logAgeSec": 79525
+   "committedAgo": "1326 min ago",
+   "logAgeSec": 79560
   },
   {
    "job": "lf-car-concept",
@@ -88,8 +88,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1325 min ago",
-   "logAgeSec": 79540
+   "committedAgo": "1326 min ago",
+   "logAgeSec": 79575
   },
   {
    "job": "agenthub-false-failed",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
