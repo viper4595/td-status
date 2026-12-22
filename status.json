@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:06:26Z",
+ "updated": "2026-12-22T15:07:03Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "759a80d0",
+ "main": "7eba07af",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "90fee2a3",
-   "committedAgo": "13 minutes ago",
-   "logAgeSec": 22
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": 60
   },
   {
    "job": "lf-archive-a",
@@ -66,8 +66,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1302 min ago",
-   "logAgeSec": 78178
+   "committedAgo": "1303 min ago",
+   "logAgeSec": 78215
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +78,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1303 min ago",
-   "logAgeSec": 78193
+   "logAgeSec": 78230
+  },
+  {
+   "job": "agenthub-false-failed",
+   "what": "Bug (2026-12-22, wake_local-manager-default.log on Windows)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "agents-clear-on-shutdown",
@@ -132,7 +143,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "14 minutes ago",
+   "committedAgo": "15 minutes ago",
    "logAgeSec": null
   },
   {
@@ -143,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "32 minutes ago",
+   "committedAgo": "33 minutes ago",
    "logAgeSec": null
   },
   {
