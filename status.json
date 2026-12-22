@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:09:49Z",
+ "updated": "2026-12-22T17:10:07Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "3529510c",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3486,
+ "ideCredits": 3487,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -65,9 +65,9 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 142,
+   "ageMin": 143,
    "role": "idle",
-   "state": "SILENT, last seen 142 min ago"
+   "state": "SILENT, last seen 143 min ago"
   },
   {
    "who": "Windows Manager",
@@ -88,17 +88,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-pad-ux",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "377c9612",
-   "committedAgo": "11 minutes ago",
-   "logAgeSec": 631
-  },
-  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -107,7 +96,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1426 min ago",
-   "logAgeSec": 85596
+   "logAgeSec": 85614
   },
   {
    "job": "ws-agent-merge",
@@ -119,6 +108,17 @@
    "commit": "",
    "committedAgo": "",
    "logAgeSec": null
+  },
+  {
+   "job": "lf-pad-ux",
+   "what": "User (2026-12-22, verbatim)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "e9518a56",
+   "committedAgo": "6 seconds ago",
+   "logAgeSec": 6
   },
   {
    "job": "lf-docked-gun",
@@ -139,7 +139,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "5732b71f",
-   "committedAgo": "49 minutes ago",
+   "committedAgo": "50 minutes ago",
    "logAgeSec": null
   },
   {
@@ -194,7 +194,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb72f7bc",
-   "committedAgo": "81 minutes ago",
+   "committedAgo": "82 minutes ago",
    "logAgeSec": null
   },
   {
@@ -205,7 +205,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b7750a85",
-   "committedAgo": "83 minutes ago",
+   "committedAgo": "84 minutes ago",
    "logAgeSec": null
   },
   {
