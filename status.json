@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:48:46Z",
+ "updated": "2026-12-22T14:49:08Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "cc06b3c1",
+ "main": "961fc027",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -56,7 +56,7 @@
    "state": "running",
    "commit": "3c179739",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 25
+   "logAgeSec": 47
   },
   {
    "job": "lf-archive-a",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1285 min ago",
-   "logAgeSec": 77117
+   "logAgeSec": 77140
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +78,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1285 min ago",
-   "logAgeSec": 77132
+   "logAgeSec": 77155
   },
   {
    "job": "lf-docked-gun",
