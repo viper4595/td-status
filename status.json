@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:38:07Z",
+ "updated": "2026-12-22T14:38:41Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e56439db",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3328,
+ "ideCredits": 3330,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,25 +25,25 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -55,8 +55,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "e56439db",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 135
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 169
   },
   {
    "job": "lf-archive-a",
@@ -66,8 +66,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1274 min ago",
-   "logAgeSec": 76479
+   "committedAgo": "1275 min ago",
+   "logAgeSec": 76513
   },
   {
    "job": "lf-car-concept",
@@ -77,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1274 min ago",
-   "logAgeSec": 76494
+   "committedAgo": "1275 min ago",
+   "logAgeSec": 76528
   },
   {
    "job": "ws-agent-merge",
@@ -99,7 +99,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "4 minutes ago",
+   "committedAgo": "5 minutes ago",
    "logAgeSec": null
   },
   {
