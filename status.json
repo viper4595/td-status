@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:36:42Z",
+ "updated": "2026-12-22T14:37:14Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e56439db",
@@ -48,6 +48,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-launcher-fast",
+   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "e56439db",
+   "committedAgo": "82 seconds ago",
+   "logAgeSec": 82
+  },
+  {
    "job": "lf-archive-a",
    "what": "Work",
    "stage": "working",
@@ -56,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1273 min ago",
-   "logAgeSec": 76393
+   "logAgeSec": 76426
   },
   {
    "job": "lf-car-concept",
@@ -66,19 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1273 min ago",
-   "logAgeSec": 76409
-  },
-  {
-   "job": "lf-launcher-fast",
-   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "committedAgo": "1274 min ago",
+   "logAgeSec": 76441
   },
   {
    "job": "ws-agent-merge",
