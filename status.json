@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T17:38:18Z",
+ "updated": "2026-12-22T17:38:54Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "3529510c",
+ "main": "390c1273",
  "helpers": [
   "Name Probe",
   "Stall Timer Mac",
@@ -24,41 +24,41 @@
    "who": "Mac Director Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Mac Model Art",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Windows Director Opus",
@@ -72,17 +72,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 69,
+   "ageMin": 70,
    "role": "idle",
-   "state": "SILENT, last seen 69 min ago"
+   "state": "SILENT, last seen 70 min ago"
   }
  ],
  "jobs": [
@@ -95,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1455 min ago",
-   "logAgeSec": 87305
+   "logAgeSec": 87341
   },
   {
    "job": "ws-agent-merge",
@@ -113,11 +113,11 @@
    "what": "User (2026-12-22, verbatim)",
    "stage": "done",
    "progress": 1.0,
-   "owner": "worker (not in the room)",
+   "owner": "worker",
    "state": "done",
-   "commit": "9f8e61eb",
-   "committedAgo": "17 minutes ago",
-   "logAgeSec": 1038
+   "commit": "da1d1fca",
+   "committedAgo": "23 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-docked-gun",
@@ -127,7 +127,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "27719dbd",
-   "committedAgo": "37 minutes ago",
+   "committedAgo": "38 minutes ago",
    "logAgeSec": null
   },
   {
@@ -260,17 +260,6 @@
    "state": "done",
    "commit": "1ebe2e86",
    "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "status-stopped-match",
-   "what": "Work",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "594d723e",
-   "committedAgo": "25 hours ago",
    "logAgeSec": null
   }
  ]
