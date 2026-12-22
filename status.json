@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:54:06Z",
+ "updated": "2026-12-22T15:54:35Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e1f99962",
@@ -55,8 +55,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 613
+   "committedAgo": "0 min ago",
+   "logAgeSec": 33
+  },
+  {
+   "job": "lf-freeze-look",
+   "what": "Why (audit 9, finding 2)",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 33
   },
   {
    "job": "lf-car-concept",
@@ -66,23 +77,12 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1350 min ago",
-   "logAgeSec": 81052
+   "committedAgo": "1351 min ago",
+   "logAgeSec": 81081
   },
   {
    "job": "agenthub-false-failed",
    "what": "Bug (2026-12-22, wake_local-manager-default.log on Windows)",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-freeze-look",
-   "what": "Why (audit 9, finding 2)",
    "stage": "queued",
    "progress": 0,
    "owner": "unassigned",
@@ -133,7 +133,7 @@
    "state": "done",
    "commit": "e876aec5",
    "committedAgo": "7 minutes ago",
-   "logAgeSec": 396
+   "logAgeSec": 425
   },
   {
    "job": "ws-agent-table",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "9 minutes ago",
+   "committedAgo": "10 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "39 minutes ago",
+   "committedAgo": "40 minutes ago",
    "logAgeSec": null
   },
   {
@@ -198,7 +198,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "80 minutes ago",
+   "committedAgo": "81 minutes ago",
    "logAgeSec": null
   },
   {
