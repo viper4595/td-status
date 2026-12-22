@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:39:33Z",
+ "updated": "2026-12-22T15:40:09Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "992e3517",
@@ -25,39 +25,28 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 52,
+   "ageMin": 53,
    "role": "idle",
-   "state": "SILENT, last seen 52 min ago"
+   "state": "SILENT, last seen 53 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 52,
+   "ageMin": 53,
    "role": "idle",
-   "state": "SILENT, last seen 52 min ago"
+   "state": "SILENT, last seen 53 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 52,
+   "ageMin": 53,
    "role": "idle",
-   "state": "SILENT, last seen 52 min ago"
+   "state": "SILENT, last seen 53 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "1c35001f",
-   "committedAgo": "10 minutes ago",
-   "logAgeSec": 626
-  },
   {
    "job": "lf-archive-a",
    "what": "Work",
@@ -67,7 +56,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1336 min ago",
-   "logAgeSec": 80164
+   "logAgeSec": 80201
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1336 min ago",
-   "logAgeSec": 80179
+   "logAgeSec": 80216
   },
   {
    "job": "lf-reactions",
@@ -88,8 +77,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1418
+   "committedAgo": "24 min ago",
+   "logAgeSec": 1455
   },
   {
    "job": "agenthub-false-failed",
@@ -147,6 +136,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "1c35001f",
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 663
+  },
+  {
    "job": "ws-agent-walk",
    "what": "User (2026-12-22, verbatim)",
    "stage": "done",
@@ -165,7 +165,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "bde4bbb5",
-   "committedAgo": "47 minutes ago",
+   "committedAgo": "48 minutes ago",
    "logAgeSec": null
   },
   {
