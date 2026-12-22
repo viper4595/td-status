@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:46:23Z",
+ "updated": "2026-12-22T15:46:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "96c89360",
+ "main": "9ec02ad3",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -55,19 +55,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "2 min ago",
-   "logAgeSec": 151
-  },
-  {
-   "job": "lf-reactions",
-   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 84
+   "committedAgo": "3 min ago",
+   "logAgeSec": 182
   },
   {
    "job": "lf-car-concept",
@@ -78,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1343 min ago",
-   "logAgeSec": 80590
+   "logAgeSec": 80621
   },
   {
    "job": "agenthub-false-failed",
@@ -132,8 +121,19 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "6cf82368",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 369
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 400
+  },
+  {
+   "job": "lf-reactions",
+   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "b7750a85",
+   "committedAgo": "32 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-archive-a",
@@ -154,7 +154,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "31 minutes ago",
+   "committedAgo": "32 minutes ago",
    "logAgeSec": null
   },
   {
@@ -176,7 +176,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "abce48dc",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -253,7 +253,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3b842ce4",
-   "committedAgo": "23 hours ago",
+   "committedAgo": "24 hours ago",
    "logAgeSec": null
   },
   {
@@ -275,17 +275,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "0e8a5f44",
-   "committedAgo": "24 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "blockout-rule",
-   "what": "Work",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "1702a884",
    "committedAgo": "24 hours ago",
    "logAgeSec": null
   }
