@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:45:54Z",
+ "updated": "2026-12-22T14:46:15Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "25a33f43",
+ "main": "7f9f0593",
  "helpers": [
   "Name Probe",
   "Night Shutdown Mac",
@@ -56,7 +56,7 @@
    "state": "running",
    "commit": "e56439db",
    "committedAgo": "10 minutes ago",
-   "logAgeSec": 602
+   "logAgeSec": 622
   },
   {
    "job": "lf-archive-a",
@@ -67,7 +67,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1282 min ago",
-   "logAgeSec": 76946
+   "logAgeSec": 76966
   },
   {
    "job": "lf-car-concept",
@@ -77,8 +77,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1282 min ago",
-   "logAgeSec": 76961
+   "committedAgo": "1283 min ago",
+   "logAgeSec": 76981
+  },
+  {
+   "job": "lf-docked-gun",
+   "what": "User report (2026-12-22, verbatim)",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
