@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-22T17:18:56Z",
+ "updated": "2026-12-22T17:19:19Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "3529510c",
  "helpers": [
   "Name Probe",
-  "Night Shutdown Mac",
   "Stall Timer Mac",
   "Stall Timer Windows",
   "observer",
@@ -65,9 +64,9 @@
    "who": "Windows Director Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 151,
+   "ageMin": 152,
    "role": "idle",
-   "state": "SILENT, last seen 151 min ago"
+   "state": "SILENT, last seen 152 min ago"
   },
   {
    "who": "Windows Manager",
@@ -95,8 +94,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1435 min ago",
-   "logAgeSec": 86143
+   "committedAgo": "1436 min ago",
+   "logAgeSec": 86166
   },
   {
    "job": "ws-agent-merge",
@@ -118,7 +117,7 @@
    "state": "done",
    "commit": "e9518a56",
    "committedAgo": "9 minutes ago",
-   "logAgeSec": 535
+   "logAgeSec": 558
   },
   {
    "job": "lf-docked-gun",
@@ -139,7 +138,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "5732b71f",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
