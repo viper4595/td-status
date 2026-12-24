@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:31:47Z",
+ "updated": "2026-12-24T13:32:21Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "1d8ef882",
+ "main": "10ede967",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -45,17 +45,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-perf-split",
-   "what": "",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "129a4c2d",
-   "committedAgo": "30 minutes ago",
-   "logAgeSec": 891
-  },
-  {
    "job": "lf-clip",
    "what": "",
    "stage": "working",
@@ -63,8 +52,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 395
+   "committedAgo": "7 min ago",
+   "logAgeSec": 429
+  },
+  {
+   "job": "lf-perf-split",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "129a4c2d",
+   "committedAgo": "30 minutes ago",
+   "logAgeSec": 925
   },
   {
    "job": "lf-car-concept",
@@ -74,8 +74,30 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4088 min ago",
-   "logAgeSec": 245314
+   "committedAgo": "4089 min ago",
+   "logAgeSec": 245348
+  },
+  {
+   "job": "lf-review-rest",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-targeting-merge",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -96,7 +118,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3be9da0e",
-   "committedAgo": "25 minutes ago",
+   "committedAgo": "26 minutes ago",
    "logAgeSec": null
   },
   {
@@ -118,7 +140,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
