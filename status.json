@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:08:54Z",
+ "updated": "2026-12-24T12:09:08Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "5d6caab4",
@@ -21,17 +21,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   }
  ],
  "jobs": [
@@ -44,7 +44,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4005 min ago",
-   "logAgeSec": 240340
+   "logAgeSec": 240354
   },
   {
    "job": "ws-agent-merge",
