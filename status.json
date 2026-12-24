@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:12:28Z",
+ "updated": "2026-12-24T15:13:02Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "647520b4",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3636,
+ "ideCredits": 3639,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -85,7 +85,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 124
+   "logAgeSec": 158
+  },
+  {
+   "job": "lf-perf-split",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 31
   },
   {
    "job": "lf-rules-fix",
@@ -96,7 +107,7 @@
    "state": "idle",
    "commit": "6864a8a7",
    "committedAgo": "84 minutes ago",
-   "logAgeSec": 2473
+   "logAgeSec": 2508
   },
   {
    "job": "lf-car-concept",
@@ -107,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4189 min ago",
-   "logAgeSec": 251354
+   "logAgeSec": 251388
   },
   {
    "job": "lf-clip",
@@ -118,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "107 min ago",
-   "logAgeSec": 6435
+   "logAgeSec": 6469
   },
   {
    "job": "lf-loop-trial",
@@ -129,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "39 min ago",
-   "logAgeSec": 2343
+   "logAgeSec": 2377
   },
   {
    "job": "lf-open-space",
@@ -140,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "45 min ago",
-   "logAgeSec": 2711
+   "logAgeSec": 2745
   },
   {
    "job": "lf-script-cost",
@@ -150,8 +161,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 953
+   "committedAgo": "16 min ago",
+   "logAgeSec": 987
   },
   {
    "job": "lf-shield-hex",
@@ -161,8 +172,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "28 min ago",
-   "logAgeSec": 1730
+   "committedAgo": "29 min ago",
+   "logAgeSec": 1763
   },
   {
    "job": "lf-buildings",
@@ -226,20 +237,9 @@
    "progress": 1.0,
    "owner": "worker (not in the room)",
    "state": "done",
-   "commit": "abf07593",
-   "committedAgo": "80 seconds ago",
-   "logAgeSec": 80
-  },
-  {
-   "job": "lf-perf-split",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "07546127",
-   "committedAgo": "61 minutes ago",
-   "logAgeSec": 3668
+   "commit": "a8a5d94b",
+   "committedAgo": "2 seconds ago",
+   "logAgeSec": 2
   },
   {
    "job": "lf-targeting-merge",
@@ -249,7 +249,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "67dba068",
-   "committedAgo": "58 minutes ago",
+   "committedAgo": "59 minutes ago",
    "logAgeSec": null
   },
   {
