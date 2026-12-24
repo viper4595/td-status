@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:12:20Z",
+ "updated": "2026-12-24T14:12:46Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "7455b8d1",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3558,
+ "ideCredits": 3560,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -77,6 +77,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-review-rest",
+   "what": "",
+   "stage": "claimed",
+   "progress": 0.1,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "3075bcb0",
+   "committedAgo": "6 seconds ago",
+   "logAgeSec": 5
+  },
+  {
    "job": "lf-rules-fix",
    "what": "",
    "stage": "working",
@@ -85,7 +96,18 @@
    "state": "running",
    "commit": "6864a8a7",
    "committedAgo": "24 minutes ago",
-   "logAgeSec": 2
+   "logAgeSec": 6
+  },
+  {
+   "job": "lf-perf-split",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "1 min ago",
+   "logAgeSec": 88
   },
   {
    "job": "lf-shield-hex",
@@ -95,8 +117,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "0 min ago",
-   "logAgeSec": 59
+   "committedAgo": "1 min ago",
+   "logAgeSec": 86
   },
   {
    "job": "lf-car-concept",
@@ -107,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4129 min ago",
-   "logAgeSec": 247746
+   "logAgeSec": 247773
   },
   {
    "job": "lf-clip",
@@ -118,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "47 min ago",
-   "logAgeSec": 2827
+   "logAgeSec": 2854
   },
   {
    "job": "lf-targeting-merge",
@@ -128,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "21 min ago",
-   "logAgeSec": 1313
+   "committedAgo": "22 min ago",
+   "logAgeSec": 1340
   },
   {
    "job": "lf-merger",
@@ -154,17 +176,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-review-rest",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "ws-agent-merge",
    "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
    "stage": "queued",
@@ -176,17 +187,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-perf-split",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "07546127",
-   "committedAgo": "58 seconds ago",
-   "logAgeSec": 58
-  },
-  {
    "job": "lf-fort-cycle",
    "what": "",
    "stage": "done",
@@ -194,7 +194,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3be9da0e",
-   "committedAgo": "65 minutes ago",
+   "committedAgo": "66 minutes ago",
    "logAgeSec": null
   },
   {
@@ -205,7 +205,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1e40cfd3",
-   "committedAgo": "72 minutes ago",
+   "committedAgo": "73 minutes ago",
    "logAgeSec": null
   },
   {
@@ -216,7 +216,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
