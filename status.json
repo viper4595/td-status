@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:36:42Z",
+ "updated": "2026-12-24T13:37:13Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "eb189661",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 71,
+   "ageMin": 72,
    "role": "idle",
-   "state": "SILENT, last seen 71 min ago"
+   "state": "SILENT, last seen 72 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 71,
+   "ageMin": 72,
    "role": "idle",
-   "state": "SILENT, last seen 71 min ago"
+   "state": "SILENT, last seen 72 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 71,
+   "ageMin": 72,
    "role": "idle",
-   "state": "SILENT, last seen 71 min ago"
+   "state": "SILENT, last seen 72 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 689
+   "committedAgo": "12 min ago",
+   "logAgeSec": 720
   },
   {
    "job": "lf-targeting-merge",
@@ -63,8 +63,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "3 min ago",
-   "logAgeSec": 235
+   "committedAgo": "4 min ago",
+   "logAgeSec": 266
   },
   {
    "job": "lf-perf-split",
@@ -75,7 +75,7 @@
    "state": "idle",
    "commit": "129a4c2d",
    "committedAgo": "35 minutes ago",
-   "logAgeSec": 1185
+   "logAgeSec": 1216
   },
   {
    "job": "lf-car-concept",
@@ -86,7 +86,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4093 min ago",
-   "logAgeSec": 245608
+   "logAgeSec": 245639
   },
   {
    "job": "lf-review-rest",
@@ -151,7 +151,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1e40cfd3",
-   "committedAgo": "36 minutes ago",
+   "committedAgo": "37 minutes ago",
    "logAgeSec": null
   },
   {
