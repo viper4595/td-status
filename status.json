@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T14:55:33Z",
+ "updated": "2026-12-24T14:55:53Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "3048e7a7",
+ "main": "c2e3fb94",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -77,6 +77,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-open-space-all",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 21
+  },
+  {
    "job": "lf-shield-hex",
    "what": "Intent",
    "stage": "working",
@@ -84,8 +95,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "11 min ago",
-   "logAgeSec": 714
+   "committedAgo": "12 min ago",
+   "logAgeSec": 735
   },
   {
    "job": "lf-review-rest",
@@ -96,7 +107,7 @@
    "state": "idle",
    "commit": "3075bcb0",
    "committedAgo": "43 minutes ago",
-   "logAgeSec": 1194
+   "logAgeSec": 1215
   },
   {
    "job": "lf-rules-fix",
@@ -107,7 +118,7 @@
    "state": "idle",
    "commit": "6864a8a7",
    "committedAgo": "67 minutes ago",
-   "logAgeSec": 1458
+   "logAgeSec": 1479
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4172 min ago",
-   "logAgeSec": 250339
+   "logAgeSec": 250359
   },
   {
    "job": "lf-clip",
@@ -129,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "90 min ago",
-   "logAgeSec": 5420
+   "logAgeSec": 5440
   },
   {
    "job": "lf-loop-trial",
@@ -140,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1328
+   "logAgeSec": 1348
   },
   {
    "job": "lf-open-space",
@@ -151,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "28 min ago",
-   "logAgeSec": 1696
+   "logAgeSec": 1716
   },
   {
    "job": "lf-perf-split",
@@ -162,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "44 min ago",
-   "logAgeSec": 2654
+   "logAgeSec": 2675
   },
   {
    "job": "lf-d3d12",
@@ -177,17 +188,6 @@
   },
   {
    "job": "lf-merger",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-open-space-all",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -238,7 +238,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "67dba068",
-   "committedAgo": "41 minutes ago",
+   "committedAgo": "42 minutes ago",
    "logAgeSec": null
   },
   {
