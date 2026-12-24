@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:24:29Z",
+ "updated": "2026-12-24T19:24:59Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "d895c90d",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 4153,
+ "ideCredits": 4156,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -85,18 +85,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 670
-  },
-  {
-   "job": "lf-wide-lanes",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 883
+   "logAgeSec": 699
   },
   {
    "job": "lf-car-breakout",
@@ -107,7 +96,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "49 min ago",
-   "logAgeSec": 2967
+   "logAgeSec": 2997
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4441 min ago",
-   "logAgeSec": 266476
+   "logAgeSec": 266505
   },
   {
    "job": "lf-clip",
@@ -129,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "359 min ago",
-   "logAgeSec": 21557
+   "logAgeSec": 21586
   },
   {
    "job": "lf-horde-loose",
@@ -140,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "115 min ago",
-   "logAgeSec": 6928
+   "logAgeSec": 6957
   },
   {
    "job": "lf-menu-research",
@@ -151,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "132 min ago",
-   "logAgeSec": 7949
+   "logAgeSec": 7978
   },
   {
    "job": "lf-research-orbit",
@@ -162,7 +151,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "34 min ago",
-   "logAgeSec": 2062
+   "logAgeSec": 2091
+  },
+  {
+   "job": "lf-wide-lanes",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 912
   },
   {
    "job": "lf-merger",
@@ -206,7 +206,7 @@
    "state": "done",
    "commit": "147ad984",
    "committedAgo": "31 minutes ago",
-   "logAgeSec": 82
+   "logAgeSec": 111
   },
   {
    "job": "lf-city-map",
@@ -217,7 +217,7 @@
    "state": "done",
    "commit": "09a96cad",
    "committedAgo": "2 hours ago",
-   "logAgeSec": 38
+   "logAgeSec": 67
   },
   {
    "job": "lf-shield-hex",
@@ -227,7 +227,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "58946ddf",
-   "committedAgo": "76 minutes ago",
+   "committedAgo": "77 minutes ago",
    "logAgeSec": null
   },
   {
@@ -238,7 +238,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "7b3a313b",
-   "committedAgo": "81 minutes ago",
+   "committedAgo": "82 minutes ago",
    "logAgeSec": null
   },
   {
