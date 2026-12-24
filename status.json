@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:41:31Z",
+ "updated": "2026-12-24T16:41:50Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "d6a83f94",
@@ -77,17 +77,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-sounds",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 880
-  },
-  {
    "job": "lf-buildings",
    "what": "",
    "stage": "working",
@@ -95,8 +84,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "28 min ago",
-   "logAgeSec": 1721
+   "committedAgo": "29 min ago",
+   "logAgeSec": 1740
   },
   {
    "job": "lf-car-concept",
@@ -107,7 +96,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4278 min ago",
-   "logAgeSec": 256697
+   "logAgeSec": 256716
   },
   {
    "job": "lf-clip",
@@ -118,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "196 min ago",
-   "logAgeSec": 11778
+   "logAgeSec": 11797
   },
   {
    "job": "lf-horde-loose",
@@ -129,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "31 min ago",
-   "logAgeSec": 1890
+   "logAgeSec": 1909
   },
   {
    "job": "lf-open-space",
@@ -140,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "134 min ago",
-   "logAgeSec": 8054
+   "logAgeSec": 8074
   },
   {
    "job": "lf-open-space-all",
@@ -151,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "33 min ago",
-   "logAgeSec": 1984
+   "logAgeSec": 2004
   },
   {
    "job": "lf-picture-fixes",
@@ -161,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "34 min ago",
-   "logAgeSec": 2083
+   "committedAgo": "35 min ago",
+   "logAgeSec": 2103
   },
   {
    "job": "lf-review-rest",
@@ -172,8 +161,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "51 min ago",
-   "logAgeSec": 3110
+   "committedAgo": "52 min ago",
+   "logAgeSec": 3130
   },
   {
    "job": "lf-rules-fix",
@@ -184,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "68 min ago",
-   "logAgeSec": 4117
+   "logAgeSec": 4137
   },
   {
    "job": "lf-shield-hex",
@@ -194,8 +183,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "117 min ago",
-   "logAgeSec": 7072
+   "committedAgo": "118 min ago",
+   "logAgeSec": 7092
+  },
+  {
+   "job": "lf-sounds",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 900
   },
   {
    "job": "lf-menu-research",
@@ -239,7 +239,7 @@
    "state": "done",
    "commit": "0ccbc783",
    "committedAgo": "39 minutes ago",
-   "logAgeSec": 2326
+   "logAgeSec": 2345
   },
   {
    "job": "lf-script-cost",
