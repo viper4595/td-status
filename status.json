@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:03:58Z",
+ "updated": "2026-12-24T13:04:36Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "71047202",
+ "main": "4a4a3326",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3506,
+ "ideCredits": 3507,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -52,8 +52,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "129a4c2d",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 0
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 4
   },
   {
    "job": "lf-fort-cycle",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 480
+   "logAgeSec": 518
   },
   {
    "job": "lf-car-concept",
@@ -74,8 +74,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4060 min ago",
-   "logAgeSec": 243644
+   "committedAgo": "4061 min ago",
+   "logAgeSec": 243683
   },
   {
    "job": "ws-agent-merge",
@@ -107,7 +107,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "8 minutes ago",
+   "committedAgo": "9 minutes ago",
    "logAgeSec": null
   },
   {
@@ -119,17 +119,6 @@
    "state": "done",
    "commit": "c96c625a",
    "committedAgo": "18 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-pad-ux",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "da1d1fca",
-   "committedAgo": "2 days ago",
    "logAgeSec": null
   }
  ]
