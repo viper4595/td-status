@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:53:27Z",
+ "updated": "2026-12-24T13:53:48Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "4a236e9a",
+ "main": "7d65e36e",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3535,
+ "ideCredits": 3537,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -80,7 +80,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 209
+   "logAgeSec": 230
   },
   {
    "job": "lf-perf-split",
@@ -91,7 +91,7 @@
    "state": "idle",
    "commit": "129a4c2d",
    "committedAgo": "52 minutes ago",
-   "logAgeSec": 2190
+   "logAgeSec": 2210
   },
   {
    "job": "lf-car-concept",
@@ -102,7 +102,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4110 min ago",
-   "logAgeSec": 246614
+   "logAgeSec": 246634
   },
   {
    "job": "lf-clip",
@@ -113,7 +113,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "28 min ago",
-   "logAgeSec": 1695
+   "logAgeSec": 1715
   },
   {
    "job": "lf-targeting-merge",
@@ -123,8 +123,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1241
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1262
+  },
+  {
+   "job": "lf-merger",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "lf-review-rest",
@@ -167,7 +178,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1e40cfd3",
-   "committedAgo": "53 minutes ago",
+   "committedAgo": "54 minutes ago",
    "logAgeSec": null
   },
   {
