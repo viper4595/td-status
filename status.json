@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:47:59Z",
+ "updated": "2026-12-24T13:48:26Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "4a236e9a",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3516,
+ "ideCredits": 3517,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -61,6 +61,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-rules-fix",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "4a236e9a",
+   "committedAgo": "11 minutes ago",
+   "logAgeSec": 658
+  },
+  {
    "job": "lf-perf-split",
    "what": "",
    "stage": "working",
@@ -69,7 +80,7 @@
    "state": "idle",
    "commit": "129a4c2d",
    "committedAgo": "46 minutes ago",
-   "logAgeSec": 1862
+   "logAgeSec": 1887
   },
   {
    "job": "lf-car-concept",
@@ -79,8 +90,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4104 min ago",
-   "logAgeSec": 246285
+   "committedAgo": "4105 min ago",
+   "logAgeSec": 246312
   },
   {
    "job": "lf-clip",
@@ -90,8 +101,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "22 min ago",
-   "logAgeSec": 1366
+   "committedAgo": "23 min ago",
+   "logAgeSec": 1393
   },
   {
    "job": "lf-targeting-merge",
@@ -102,21 +113,10 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "15 min ago",
-   "logAgeSec": 912
+   "logAgeSec": 939
   },
   {
    "job": "lf-review-rest",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-rules-fix",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -156,7 +156,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3be9da0e",
-   "committedAgo": "41 minutes ago",
+   "committedAgo": "42 minutes ago",
    "logAgeSec": null
   },
   {
@@ -178,7 +178,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "52 minutes ago",
+   "committedAgo": "53 minutes ago",
    "logAgeSec": null
   },
   {
