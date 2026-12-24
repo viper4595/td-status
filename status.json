@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:04:05Z",
+ "updated": "2026-12-24T17:04:18Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "009760d5",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3802,
+ "ideCredits": 3804,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -77,6 +77,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-menu-research",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "ae2d2b7e",
+   "committedAgo": "10 seconds ago",
+   "logAgeSec": 10
+  },
+  {
    "job": "lf-horde-loose",
    "what": "",
    "stage": "working",
@@ -85,7 +96,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "14 min ago",
-   "logAgeSec": 883
+   "logAgeSec": 896
   },
   {
    "job": "lf-sounds",
@@ -96,7 +107,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 333
+   "logAgeSec": 345
   },
   {
    "job": "lf-car-concept",
@@ -106,8 +117,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4300 min ago",
-   "logAgeSec": 258051
+   "committedAgo": "4301 min ago",
+   "logAgeSec": 258064
   },
   {
    "job": "lf-clip",
@@ -117,8 +128,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "218 min ago",
-   "logAgeSec": 13132
+   "committedAgo": "219 min ago",
+   "logAgeSec": 13145
+  },
+  {
+   "job": "lf-d3d12",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "61 min ago",
+   "logAgeSec": 3695
   },
   {
    "job": "lf-open-space",
@@ -128,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "156 min ago",
-   "logAgeSec": 9408
+   "committedAgo": "157 min ago",
+   "logAgeSec": 9421
   },
   {
    "job": "lf-open-space-all",
@@ -140,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "55 min ago",
-   "logAgeSec": 3338
+   "logAgeSec": 3351
   },
   {
    "job": "lf-picture-fixes",
@@ -151,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "57 min ago",
-   "logAgeSec": 3437
+   "logAgeSec": 3450
   },
   {
    "job": "lf-review-rest",
@@ -162,7 +184,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "74 min ago",
-   "logAgeSec": 4465
+   "logAgeSec": 4477
   },
   {
    "job": "lf-rules-fix",
@@ -173,7 +195,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "91 min ago",
-   "logAgeSec": 5472
+   "logAgeSec": 5484
   },
   {
    "job": "lf-shield-hex",
@@ -184,18 +206,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "140 min ago",
-   "logAgeSec": 8427
-  },
-  {
-   "job": "lf-menu-research",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 8439
   },
   {
    "job": "lf-merger",
@@ -231,17 +242,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-d3d12",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "0ccbc783",
-   "committedAgo": "61 minutes ago",
-   "logAgeSec": 3680
-  },
-  {
    "job": "lf-city-map",
    "what": "",
    "stage": "done",
@@ -250,7 +250,7 @@
    "state": "done",
    "commit": "02f34f11",
    "committedAgo": "18 minutes ago",
-   "logAgeSec": 1085
+   "logAgeSec": 1098
   },
   {
    "job": "lf-buildings",
