@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:40:00Z",
+ "updated": "2026-12-24T13:40:13Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "4a236e9a",
@@ -45,17 +45,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-clip",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 888
-  },
-  {
    "job": "lf-targeting-merge",
    "what": "",
    "stage": "working",
@@ -64,7 +53,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 434
+   "logAgeSec": 446
   },
   {
    "job": "lf-perf-split",
@@ -75,7 +64,7 @@
    "state": "idle",
    "commit": "129a4c2d",
    "committedAgo": "38 minutes ago",
-   "logAgeSec": 1384
+   "logAgeSec": 1396
   },
   {
    "job": "lf-car-concept",
@@ -86,7 +75,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4096 min ago",
-   "logAgeSec": 245807
+   "logAgeSec": 245819
+  },
+  {
+   "job": "lf-clip",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 900
   },
   {
    "job": "lf-review-rest",
