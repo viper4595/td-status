@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:19:23Z",
+ "updated": "2026-12-24T18:19:34Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "865f141b",
@@ -77,17 +77,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-car-breakout",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 898
-  },
-  {
    "job": "lf-fan-menu",
    "what": "",
    "stage": "reporting",
@@ -95,8 +84,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "5fe60dff",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 927
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 938
   },
   {
    "job": "lf-fan-menu",
@@ -106,8 +95,19 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "9c2290f4",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 925
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 936
+  },
+  {
+   "job": "lf-car-breakout",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 909
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4376 min ago",
-   "logAgeSec": 262569
+   "logAgeSec": 262580
   },
   {
    "job": "lf-car-drive",
@@ -129,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "33 min ago",
-   "logAgeSec": 2025
+   "logAgeSec": 2036
   },
   {
    "job": "lf-car-support",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "16 min ago",
-   "logAgeSec": 975
+   "logAgeSec": 986
   },
   {
    "job": "lf-city-map",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "28 min ago",
-   "logAgeSec": 1737
+   "committedAgo": "29 min ago",
+   "logAgeSec": 1748
   },
   {
    "job": "lf-clip",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "294 min ago",
-   "logAgeSec": 17650
+   "logAgeSec": 17661
   },
   {
    "job": "lf-horde-loose",
@@ -173,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "50 min ago",
-   "logAgeSec": 3021
+   "logAgeSec": 3032
   },
   {
    "job": "lf-menu-research",
@@ -184,7 +184,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "67 min ago",
-   "logAgeSec": 4042
+   "logAgeSec": 4053
   },
   {
    "job": "lf-open-space",
@@ -195,7 +195,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "232 min ago",
-   "logAgeSec": 13926
+   "logAgeSec": 13937
   },
   {
    "job": "lf-open-space-all",
@@ -205,8 +205,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "130 min ago",
-   "logAgeSec": 7856
+   "committedAgo": "131 min ago",
+   "logAgeSec": 7867
   },
   {
    "job": "lf-rules-fix",
@@ -216,8 +216,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "46 min ago",
-   "logAgeSec": 2819
+   "committedAgo": "47 min ago",
+   "logAgeSec": 2830
   },
   {
    "job": "lf-wide-lanes",
@@ -228,7 +228,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1092
+   "logAgeSec": 1103
   },
   {
    "job": "lf-car-rage",
@@ -294,7 +294,7 @@
    "state": "done",
    "commit": "58946ddf",
    "committedAgo": "11 minutes ago",
-   "logAgeSec": 657
+   "logAgeSec": 669
   },
   {
    "job": "lf-sounds",
