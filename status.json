@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T14:38:06Z",
+ "updated": "2026-12-24T14:38:17Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "143fc828",
+ "main": "655b7ad7",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -84,8 +84,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "3075bcb0",
-   "committedAgo": "25 minutes ago",
-   "logAgeSec": 148
+   "committedAgo": "26 minutes ago",
+   "logAgeSec": 159
   },
   {
    "job": "lf-rules-fix",
@@ -95,8 +95,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "6864a8a7",
-   "committedAgo": "49 minutes ago",
-   "logAgeSec": 413
+   "committedAgo": "50 minutes ago",
+   "logAgeSec": 423
   },
   {
    "job": "lf-loop-trial",
@@ -107,7 +107,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "4 min ago",
-   "logAgeSec": 282
+   "logAgeSec": 292
   },
   {
    "job": "lf-open-space",
@@ -117,8 +117,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 650
+   "committedAgo": "11 min ago",
+   "logAgeSec": 660
   },
   {
    "job": "lf-car-concept",
@@ -128,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4154 min ago",
-   "logAgeSec": 249293
+   "committedAgo": "4155 min ago",
+   "logAgeSec": 249303
   },
   {
    "job": "lf-clip",
@@ -139,8 +139,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "72 min ago",
-   "logAgeSec": 4374
+   "committedAgo": "73 min ago",
+   "logAgeSec": 4384
   },
   {
    "job": "lf-perf-split",
@@ -151,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "26 min ago",
-   "logAgeSec": 1608
+   "logAgeSec": 1618
   },
   {
    "job": "lf-shield-hex",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "26 min ago",
-   "logAgeSec": 1606
+   "logAgeSec": 1616
   },
   {
    "job": "lf-targeting-merge",
@@ -173,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "23 min ago",
-   "logAgeSec": 1428
+   "logAgeSec": 1438
   },
   {
    "job": "lf-d3d12",
@@ -239,17 +239,6 @@
    "state": "done",
    "commit": "b12197f9",
    "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-reactions",
-   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "c96c625a",
-   "committedAgo": "20 hours ago",
    "logAgeSec": null
   }
  ]
