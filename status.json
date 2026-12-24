@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:00:52Z",
+ "updated": "2026-12-24T13:01:28Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "0a85b480",
+ "main": "71047202",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3502,
+ "ideCredits": 3503,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -52,8 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 294
+   "committedAgo": "5 min ago",
+   "logAgeSec": 330
   },
   {
    "job": "lf-car-concept",
@@ -63,8 +63,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4057 min ago",
-   "logAgeSec": 243459
+   "committedAgo": "4058 min ago",
+   "logAgeSec": 243495
+  },
+  {
+   "job": "lf-perf-split",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -82,11 +93,11 @@
    "what": "",
    "stage": "done",
    "progress": 1.0,
-   "owner": "worker (not in the room)",
+   "owner": "worker",
    "state": "done",
    "commit": "1e40cfd3",
-   "committedAgo": "36 seconds ago",
-   "logAgeSec": 36
+   "committedAgo": "72 seconds ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-mac-check",
@@ -96,7 +107,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": null
   },
   {
