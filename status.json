@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:46:38Z",
+ "updated": "2026-12-24T12:47:00Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "9327d403",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "idle",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "idle",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 21,
+   "ageMin": 22,
    "role": "idle",
-   "state": "ALIVE, last seen 21 min ago"
+   "state": "ALIVE, last seen 22 min ago"
   }
  ],
  "jobs": [
@@ -53,7 +53,7 @@
    "state": "running",
    "commit": "5c1a25f6",
    "committedAgo": "14 minutes ago",
-   "logAgeSec": 679
+   "logAgeSec": 701
   },
   {
    "job": "lf-fort-cycle",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 189
+   "logAgeSec": 210
   },
   {
    "job": "lf-mac-check",
@@ -74,8 +74,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 299
+   "committedAgo": "5 min ago",
+   "logAgeSec": 320
   },
   {
    "job": "lf-car-concept",
@@ -86,7 +86,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4043 min ago",
-   "logAgeSec": 242604
+   "logAgeSec": 242626
   },
   {
    "job": "ws-agent-merge",
