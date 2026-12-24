@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:56:38Z",
+ "updated": "2026-12-24T14:57:01Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "c2e3fb94",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3620,
+ "ideCredits": 3621,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -85,7 +85,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 66
+   "logAgeSec": 90
+  },
+  {
+   "job": "lf-script-cost",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 27
   },
   {
    "job": "lf-shield-hex",
@@ -95,8 +106,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 779
+   "committedAgo": "13 min ago",
+   "logAgeSec": 803
   },
   {
    "job": "lf-review-rest",
@@ -107,7 +118,7 @@
    "state": "idle",
    "commit": "3075bcb0",
    "committedAgo": "44 minutes ago",
-   "logAgeSec": 1259
+   "logAgeSec": 1283
   },
   {
    "job": "lf-rules-fix",
@@ -118,7 +129,7 @@
    "state": "idle",
    "commit": "6864a8a7",
    "committedAgo": "68 minutes ago",
-   "logAgeSec": 1523
+   "logAgeSec": 1547
   },
   {
    "job": "lf-car-concept",
@@ -129,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4173 min ago",
-   "logAgeSec": 250404
+   "logAgeSec": 250427
   },
   {
    "job": "lf-clip",
@@ -140,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "91 min ago",
-   "logAgeSec": 5485
+   "logAgeSec": 5508
   },
   {
    "job": "lf-loop-trial",
@@ -151,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "23 min ago",
-   "logAgeSec": 1393
+   "logAgeSec": 1416
   },
   {
    "job": "lf-open-space",
@@ -162,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "29 min ago",
-   "logAgeSec": 1761
+   "logAgeSec": 1785
   },
   {
    "job": "lf-perf-split",
@@ -173,7 +184,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "45 min ago",
-   "logAgeSec": 2719
+   "logAgeSec": 2743
   },
   {
    "job": "lf-d3d12",
@@ -209,17 +220,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-script-cost",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "ws-agent-merge",
    "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
    "stage": "queued",
@@ -238,7 +238,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "67dba068",
-   "committedAgo": "42 minutes ago",
+   "committedAgo": "43 minutes ago",
    "logAgeSec": null
   },
   {
