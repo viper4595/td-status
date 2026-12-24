@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:32:46Z",
+ "updated": "2026-12-24T12:32:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "aa7230ef",
@@ -47,13 +47,13 @@
   {
    "job": "lf-win-perf",
    "what": "",
-   "stage": "claimed",
-   "progress": 0.1,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "5c1a25f6",
-   "committedAgo": "15 seconds ago",
-   "logAgeSec": 15
+   "committedAgo": "25 seconds ago",
+   "logAgeSec": 5
   },
   {
    "job": "lf-mac-check",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 30
+   "logAgeSec": 39
   },
   {
    "job": "lf-car-concept",
@@ -75,7 +75,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4029 min ago",
-   "logAgeSec": 241773
+   "logAgeSec": 241782
   },
   {
    "job": "ws-agent-merge",
