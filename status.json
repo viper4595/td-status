@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:57:34Z",
+ "updated": "2026-12-24T12:58:07Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0a85b480",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 32,
+   "ageMin": 33,
    "role": "idle",
-   "state": "ALIVE, last seen 32 min ago"
+   "state": "ALIVE, last seen 33 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 32,
+   "ageMin": 33,
    "role": "idle",
-   "state": "ALIVE, last seen 32 min ago"
+   "state": "ALIVE, last seen 33 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 32,
+   "ageMin": 33,
    "role": "idle",
-   "state": "ALIVE, last seen 32 min ago"
+   "state": "ALIVE, last seen 33 min ago"
   }
  ],
  "jobs": [
@@ -52,8 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 96
+   "committedAgo": "2 min ago",
+   "logAgeSec": 129
   },
   {
    "job": "lf-win-perf",
@@ -63,8 +63,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "5c1a25f6",
-   "committedAgo": "25 minutes ago",
-   "logAgeSec": 1336
+   "committedAgo": "26 minutes ago",
+   "logAgeSec": 1369
   },
   {
    "job": "lf-car-concept",
@@ -75,7 +75,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4054 min ago",
-   "logAgeSec": 243261
+   "logAgeSec": 243294
   },
   {
    "job": "ws-agent-merge",
