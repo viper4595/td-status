@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:52:54Z",
+ "updated": "2026-12-24T14:53:20Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "655b7ad7",
@@ -22,57 +22,57 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems 2",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -85,7 +85,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "9 min ago",
-   "logAgeSec": 556
+   "logAgeSec": 581
   },
   {
    "job": "lf-review-rest",
@@ -95,8 +95,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "3075bcb0",
-   "committedAgo": "40 minutes ago",
-   "logAgeSec": 1036
+   "committedAgo": "41 minutes ago",
+   "logAgeSec": 1061
   },
   {
    "job": "lf-rules-fix",
@@ -106,8 +106,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "6864a8a7",
-   "committedAgo": "64 minutes ago",
-   "logAgeSec": 1300
+   "committedAgo": "65 minutes ago",
+   "logAgeSec": 1326
   },
   {
    "job": "lf-car-concept",
@@ -117,8 +117,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4169 min ago",
-   "logAgeSec": 250181
+   "committedAgo": "4170 min ago",
+   "logAgeSec": 250206
   },
   {
    "job": "lf-clip",
@@ -128,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "87 min ago",
-   "logAgeSec": 5262
+   "committedAgo": "88 min ago",
+   "logAgeSec": 5287
   },
   {
    "job": "lf-loop-trial",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1170
+   "logAgeSec": 1195
   },
   {
    "job": "lf-open-space",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "25 min ago",
-   "logAgeSec": 1538
+   "committedAgo": "26 min ago",
+   "logAgeSec": 1563
   },
   {
    "job": "lf-perf-split",
@@ -161,8 +161,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "41 min ago",
-   "logAgeSec": 2496
+   "committedAgo": "42 min ago",
+   "logAgeSec": 2521
   },
   {
    "job": "lf-d3d12",
