@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:32:03Z",
+ "updated": "2026-12-24T12:32:13Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "aa7230ef",
@@ -45,6 +45,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-win-perf",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "aa7230ef",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 4
+  },
+  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -52,22 +63,11 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4028 min ago",
-   "logAgeSec": 241730
+   "committedAgo": "4029 min ago",
+   "logAgeSec": 241740
   },
   {
    "job": "lf-mac-check",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-win-perf",
    "what": "",
    "stage": "queued",
    "progress": 0,
