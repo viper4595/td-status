@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:41:57Z",
+ "updated": "2026-12-24T14:42:28Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "655b7ad7",
@@ -84,8 +84,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "3075bcb0",
-   "committedAgo": "29 minutes ago",
-   "logAgeSec": 379
+   "committedAgo": "30 minutes ago",
+   "logAgeSec": 410
   },
   {
    "job": "lf-rules-fix",
@@ -95,8 +95,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "6864a8a7",
-   "committedAgo": "53 minutes ago",
-   "logAgeSec": 643
+   "committedAgo": "54 minutes ago",
+   "logAgeSec": 674
   },
   {
    "job": "lf-loop-trial",
@@ -106,19 +106,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 512
-  },
-  {
-   "job": "lf-open-space",
-   "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 880
+   "committedAgo": "9 min ago",
+   "logAgeSec": 543
   },
   {
    "job": "lf-car-concept",
@@ -128,8 +117,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4158 min ago",
-   "logAgeSec": 249523
+   "committedAgo": "4159 min ago",
+   "logAgeSec": 249554
   },
   {
    "job": "lf-clip",
@@ -139,8 +128,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "76 min ago",
-   "logAgeSec": 4604
+   "committedAgo": "77 min ago",
+   "logAgeSec": 4635
+  },
+  {
+   "job": "lf-open-space",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 911
   },
   {
    "job": "lf-perf-split",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "30 min ago",
-   "logAgeSec": 1838
+   "committedAgo": "31 min ago",
+   "logAgeSec": 1869
   },
   {
    "job": "lf-shield-hex",
@@ -161,8 +161,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "30 min ago",
-   "logAgeSec": 1836
+   "committedAgo": "31 min ago",
+   "logAgeSec": 1867
   },
   {
    "job": "lf-d3d12",
