@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:48:23Z",
+ "updated": "2026-12-24T14:48:53Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "655b7ad7",
@@ -85,18 +85,7 @@
    "state": "running",
    "commit": "3075bcb0",
    "committedAgo": "36 minutes ago",
-   "logAgeSec": 765
-  },
-  {
-   "job": "lf-loop-trial",
-   "what": "Intent",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 899
+   "logAgeSec": 795
   },
   {
    "job": "lf-shield-hex",
@@ -106,8 +95,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "4 min ago",
-   "logAgeSec": 285
+   "committedAgo": "5 min ago",
+   "logAgeSec": 315
   },
   {
    "job": "lf-rules-fix",
@@ -118,7 +107,7 @@
    "state": "idle",
    "commit": "6864a8a7",
    "committedAgo": "60 minutes ago",
-   "logAgeSec": 1029
+   "logAgeSec": 1059
   },
   {
    "job": "lf-car-concept",
@@ -129,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4165 min ago",
-   "logAgeSec": 249910
+   "logAgeSec": 249940
   },
   {
    "job": "lf-clip",
@@ -140,7 +129,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "83 min ago",
-   "logAgeSec": 4991
+   "logAgeSec": 5021
+  },
+  {
+   "job": "lf-loop-trial",
+   "what": "Intent",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 929
   },
   {
    "job": "lf-open-space",
@@ -151,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "21 min ago",
-   "logAgeSec": 1267
+   "logAgeSec": 1297
   },
   {
    "job": "lf-perf-split",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "37 min ago",
-   "logAgeSec": 2225
+   "logAgeSec": 2255
   },
   {
    "job": "lf-d3d12",
@@ -205,7 +205,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "67dba068",
-   "committedAgo": "34 minutes ago",
+   "committedAgo": "35 minutes ago",
    "logAgeSec": null
   },
   {
