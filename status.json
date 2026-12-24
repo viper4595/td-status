@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:17:10Z",
+ "updated": "2026-12-24T13:17:17Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "5adef73c",
+ "main": "d53b3812",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -53,7 +53,7 @@
    "state": "running",
    "commit": "129a4c2d",
    "committedAgo": "15 minutes ago",
-   "logAgeSec": 14
+   "logAgeSec": 21
   },
   {
    "job": "lf-car-concept",
@@ -63,8 +63,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4073 min ago",
-   "logAgeSec": 244437
+   "committedAgo": "4074 min ago",
+   "logAgeSec": 244444
+  },
+  {
+   "job": "lf-clip",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
