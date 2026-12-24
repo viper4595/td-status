@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T12:56:10Z",
+ "updated": "2026-12-24T12:56:44Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "38110bcc",
+ "main": "0a85b480",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 31,
+   "ageMin": 32,
    "role": "idle",
-   "state": "ALIVE, last seen 31 min ago"
+   "state": "ALIVE, last seen 32 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 31,
+   "ageMin": 32,
    "role": "idle",
-   "state": "ALIVE, last seen 31 min ago"
+   "state": "ALIVE, last seen 32 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 31,
+   "ageMin": 32,
    "role": "idle",
-   "state": "ALIVE, last seen 31 min ago"
+   "state": "ALIVE, last seen 32 min ago"
   }
  ],
  "jobs": [
@@ -52,19 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 76
-  },
-  {
-   "job": "lf-mac-check",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
    "committedAgo": "0 min ago",
-   "logAgeSec": 20
+   "logAgeSec": 46
   },
   {
    "job": "lf-win-perf",
@@ -75,7 +64,7 @@
    "state": "idle",
    "commit": "5c1a25f6",
    "committedAgo": "24 minutes ago",
-   "logAgeSec": 1252
+   "logAgeSec": 1286
   },
   {
    "job": "lf-car-concept",
@@ -85,8 +74,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4052 min ago",
-   "logAgeSec": 243176
+   "committedAgo": "4053 min ago",
+   "logAgeSec": 243211
   },
   {
    "job": "ws-agent-merge",
@@ -97,6 +86,17 @@
    "state": "queued",
    "commit": "",
    "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-mac-check",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "b12197f9",
+   "committedAgo": "54 seconds ago",
    "logAgeSec": null
   },
   {
@@ -118,17 +118,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "da1d1fca",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-docked-gun",
-   "what": "User report (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "27719dbd",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
