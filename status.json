@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T17:04:18Z",
+ "updated": "2026-12-24T17:04:49Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "009760d5",
+ "main": "de490850",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3804,
+ "ideCredits": 3810,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -84,19 +84,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "ae2d2b7e",
-   "committedAgo": "10 seconds ago",
-   "logAgeSec": 10
-  },
-  {
-   "job": "lf-horde-loose",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 896
+   "committedAgo": "42 seconds ago",
+   "logAgeSec": 41
   },
   {
    "job": "lf-sounds",
@@ -106,8 +95,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 345
+   "committedAgo": "6 min ago",
+   "logAgeSec": 377
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4301 min ago",
-   "logAgeSec": 258064
+   "logAgeSec": 258095
   },
   {
    "job": "lf-clip",
@@ -129,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "219 min ago",
-   "logAgeSec": 13145
+   "logAgeSec": 13176
   },
   {
    "job": "lf-d3d12",
@@ -139,8 +128,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "61 min ago",
-   "logAgeSec": 3695
+   "committedAgo": "62 min ago",
+   "logAgeSec": 3726
+  },
+  {
+   "job": "lf-horde-loose",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 927
   },
   {
    "job": "lf-open-space",
@@ -151,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "157 min ago",
-   "logAgeSec": 9421
+   "logAgeSec": 9452
   },
   {
    "job": "lf-open-space-all",
@@ -161,8 +161,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "55 min ago",
-   "logAgeSec": 3351
+   "committedAgo": "56 min ago",
+   "logAgeSec": 3382
   },
   {
    "job": "lf-picture-fixes",
@@ -172,8 +172,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "57 min ago",
-   "logAgeSec": 3450
+   "committedAgo": "58 min ago",
+   "logAgeSec": 3482
   },
   {
    "job": "lf-review-rest",
@@ -183,8 +183,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "74 min ago",
-   "logAgeSec": 4477
+   "committedAgo": "75 min ago",
+   "logAgeSec": 4509
   },
   {
    "job": "lf-rules-fix",
@@ -195,7 +195,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "91 min ago",
-   "logAgeSec": 5484
+   "logAgeSec": 5516
   },
   {
    "job": "lf-shield-hex",
@@ -205,8 +205,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "140 min ago",
-   "logAgeSec": 8439
+   "committedAgo": "141 min ago",
+   "logAgeSec": 8471
   },
   {
    "job": "lf-merger",
@@ -249,8 +249,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "02f34f11",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 1098
+   "committedAgo": "19 minutes ago",
+   "logAgeSec": 1130
   },
   {
    "job": "lf-buildings",
@@ -260,7 +260,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "23401912",
-   "committedAgo": "51 minutes ago",
+   "committedAgo": "52 minutes ago",
    "logAgeSec": null
   },
   {
