@@ -1,17 +1,13 @@
 {
- "updated": "2026-12-22T18:06:24Z",
+ "updated": "2026-12-24T12:04:16Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "e5e2041c",
+ "main": "fb42fc48",
  "helpers": [
-  "Name Probe",
-  "Night Shutdown Windows",
   "Stall Timer Mac",
-  "Stall Timer Windows",
-  "observer",
-  "web-tuyr"
+  "observer"
  ],
- "kiroSessions": 0,
+ "kiroSessions": 2,
  "kiroMax": 5,
  "ideCredits": 3493,
  "agents": [
@@ -22,60 +18,20 @@
    "state": "active"
   },
   {
-   "who": "Mac Director Opus",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 97,
-   "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
-  },
-  {
-   "who": "Mac Gameplay",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 97,
-   "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
-  },
-  {
    "who": "Mac Manager",
    "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 97,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 97,
-   "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
-  },
-  {
-   "who": "Mac UI Systems",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 97,
-   "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 97,
+   "live": "ALIVE",
+   "ageMin": 0,
    "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
-  },
-  {
-   "who": "Windows UI Systems",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 97,
-   "role": "idle",
-   "state": "SILENT, last seen 97 min ago"
+   "state": "ALIVE, last seen 0 min ago"
   }
  ],
  "jobs": [
@@ -87,8 +43,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1483 min ago",
-   "logAgeSec": 88990
+   "committedAgo": "4001 min ago",
+   "logAgeSec": 240063
   },
   {
    "job": "ws-agent-merge",
@@ -102,6 +58,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-reactions",
+   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c96c625a",
+   "committedAgo": "17 hours ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-pad-ux",
    "what": "User (2026-12-22, verbatim)",
    "stage": "done",
@@ -109,7 +76,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "da1d1fca",
-   "committedAgo": "28 minutes ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -120,7 +87,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "27719dbd",
-   "committedAgo": "65 minutes ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -131,7 +98,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "5732b71f",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -142,7 +109,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "544fb946",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -153,7 +120,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "4dcb9203",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -164,7 +131,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "06dbec2a",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -175,7 +142,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -186,18 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb72f7bc",
-   "committedAgo": "2 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-reactions",
-   "what": "Order (plan job 8, approved by the user 2026-12-21; docs/design/last-fortress.md \"Guns, elements and gems\")",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "b7750a85",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -208,7 +164,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "2 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   },
   {
@@ -219,40 +175,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "61e2a74e",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-launcher-fast",
-   "what": "Work (branch claude/lf-launcher-fast from main, own worktree)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "bde4bbb5",
-   "committedAgo": "3 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-mouse-run-check",
-   "what": "Work (branch claude/lf-mouse-run, tip 7c8afa26, in your own worktree)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "abce48dc",
-   "committedAgo": "4 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-fplus",
-   "what": "Work (Director OVERRIDE applied)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "1ebe2e86",
-   "committedAgo": "25 hours ago",
+   "committedAgo": "2 days ago",
    "logAgeSec": null
   }
  ]
