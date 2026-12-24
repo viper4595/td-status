@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T12:27:24Z",
+ "updated": "2026-12-24T12:27:56Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "0d09dfc1",
+ "main": "aa7230ef",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -53,7 +53,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4024 min ago",
-   "logAgeSec": 241450
+   "logAgeSec": 241483
   },
   {
    "job": "lf-mac-check",
@@ -173,28 +173,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "2d902444",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ws-agent-table",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "eb72f7bc",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-archive-a",
-   "what": "Work",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "1ac73d95",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
