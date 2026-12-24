@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:54:35Z",
+ "updated": "2026-12-24T12:54:45Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "38110bcc",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 3498,
+ "ideCredits": 3499,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -22,25 +22,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 29,
+   "ageMin": 30,
    "role": "idle",
-   "state": "ALIVE, last seen 29 min ago"
+   "state": "ALIVE, last seen 30 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 29,
+   "ageMin": 30,
    "role": "idle",
-   "state": "ALIVE, last seen 29 min ago"
+   "state": "ALIVE, last seen 30 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 29,
+   "ageMin": 30,
    "role": "idle",
-   "state": "ALIVE, last seen 29 min ago"
+   "state": "ALIVE, last seen 30 min ago"
   }
  ],
  "jobs": [
@@ -53,7 +53,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 666
+   "logAgeSec": 676
   },
   {
    "job": "lf-mac-check",
@@ -63,8 +63,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 776
+   "committedAgo": "13 min ago",
+   "logAgeSec": 786
   },
   {
    "job": "lf-win-perf",
@@ -75,7 +75,7 @@
    "state": "idle",
    "commit": "5c1a25f6",
    "committedAgo": "22 minutes ago",
-   "logAgeSec": 1157
+   "logAgeSec": 1167
   },
   {
    "job": "lf-car-concept",
@@ -86,7 +86,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4051 min ago",
-   "logAgeSec": 243082
+   "logAgeSec": 243091
   },
   {
    "job": "ws-agent-merge",
