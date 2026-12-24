@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:02:06Z",
+ "updated": "2026-12-24T13:02:42Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "71047202",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 3504,
+ "ideCredits": 3505,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -47,13 +47,13 @@
   {
    "job": "lf-perf-split",
    "what": "",
-   "stage": "claimed",
-   "progress": 0.1,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "129a4c2d",
-   "committedAgo": "10 seconds ago",
-   "logAgeSec": 9
+   "committedAgo": "46 seconds ago",
+   "logAgeSec": 0
   },
   {
    "job": "lf-fort-cycle",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 368
+   "logAgeSec": 404
   },
   {
    "job": "lf-car-concept",
@@ -74,8 +74,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4058 min ago",
-   "logAgeSec": 243533
+   "committedAgo": "4059 min ago",
+   "logAgeSec": 243569
   },
   {
    "job": "ws-agent-merge",
@@ -107,7 +107,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "6 minutes ago",
+   "committedAgo": "7 minutes ago",
    "logAgeSec": null
   },
   {
