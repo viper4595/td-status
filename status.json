@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T12:17:50Z",
+ "updated": "2026-12-24T12:18:13Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "d69e67c7",
+ "main": "152985a3",
  "helpers": [
   "Stall Timer Mac",
   "observer"
@@ -21,17 +21,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 13,
+   "ageMin": 14,
    "role": "idle",
-   "state": "ALIVE, last seen 13 min ago"
+   "state": "ALIVE, last seen 14 min ago"
   }
  ],
  "jobs": [
@@ -43,8 +43,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4014 min ago",
-   "logAgeSec": 240877
+   "committedAgo": "4015 min ago",
+   "logAgeSec": 240900
   },
   {
    "job": "ws-agent-merge",
