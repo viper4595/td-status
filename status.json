@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:29:04Z",
+ "updated": "2026-12-24T14:29:20Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "143fc828",
@@ -84,8 +84,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "3075bcb0",
-   "committedAgo": "16 minutes ago",
-   "logAgeSec": 54
+   "committedAgo": "17 minutes ago",
+   "logAgeSec": 69
   },
   {
    "job": "lf-rules-fix",
@@ -95,8 +95,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "6864a8a7",
-   "committedAgo": "40 minutes ago",
-   "logAgeSec": 228
+   "committedAgo": "41 minutes ago",
+   "logAgeSec": 242
   },
   {
    "job": "lf-loop-trial",
@@ -107,7 +107,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "13 min ago",
-   "logAgeSec": 788
+   "logAgeSec": 804
   },
   {
    "job": "lf-open-space",
@@ -117,19 +117,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 107
-  },
-  {
-   "job": "lf-targeting-merge",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 886
+   "committedAgo": "2 min ago",
+   "logAgeSec": 123
   },
   {
    "job": "lf-car-concept",
@@ -139,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4145 min ago",
-   "logAgeSec": 248750
+   "committedAgo": "4146 min ago",
+   "logAgeSec": 248765
   },
   {
    "job": "lf-clip",
@@ -150,8 +139,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "63 min ago",
-   "logAgeSec": 3831
+   "committedAgo": "64 min ago",
+   "logAgeSec": 3846
   },
   {
    "job": "lf-perf-split",
@@ -161,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1065
+   "committedAgo": "18 min ago",
+   "logAgeSec": 1081
   },
   {
    "job": "lf-shield-hex",
@@ -173,7 +162,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "17 min ago",
-   "logAgeSec": 1063
+   "logAgeSec": 1079
+  },
+  {
+   "job": "lf-targeting-merge",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 901
   },
   {
    "job": "lf-d3d12",
