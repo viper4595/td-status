@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:47:42Z",
+ "updated": "2026-12-24T13:47:59Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "4a236e9a",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 3515,
+ "ideCredits": 3516,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -22,55 +22,44 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
-  {
-   "job": "lf-targeting-merge",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 895
-  },
   {
    "job": "lf-perf-split",
    "what": "",
@@ -80,7 +69,7 @@
    "state": "idle",
    "commit": "129a4c2d",
    "committedAgo": "46 minutes ago",
-   "logAgeSec": 1845
+   "logAgeSec": 1862
   },
   {
    "job": "lf-car-concept",
@@ -91,7 +80,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4104 min ago",
-   "logAgeSec": 246268
+   "logAgeSec": 246285
   },
   {
    "job": "lf-clip",
@@ -102,7 +91,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1349
+   "logAgeSec": 1366
+  },
+  {
+   "job": "lf-targeting-merge",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 912
   },
   {
    "job": "lf-review-rest",
@@ -167,7 +167,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "1e40cfd3",
-   "committedAgo": "47 minutes ago",
+   "committedAgo": "48 minutes ago",
    "logAgeSec": null
   },
   {
