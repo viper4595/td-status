@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:11:11Z",
+ "updated": "2026-12-24T14:11:33Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "7455b8d1",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 3555,
+ "ideCredits": 3556,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -84,19 +84,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "6864a8a7",
-   "committedAgo": "22 minutes ago",
-   "logAgeSec": 1
-  },
-  {
-   "job": "lf-perf-split",
-   "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room)",
-   "state": "idle",
-   "commit": "129a4c2d",
-   "committedAgo": "69 minutes ago",
-   "logAgeSec": 3252
+   "committedAgo": "23 minutes ago",
+   "logAgeSec": 6
   },
   {
    "job": "lf-car-concept",
@@ -106,8 +95,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4127 min ago",
-   "logAgeSec": 247677
+   "committedAgo": "4128 min ago",
+   "logAgeSec": 247699
   },
   {
    "job": "lf-clip",
@@ -117,8 +106,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "45 min ago",
-   "logAgeSec": 2758
+   "committedAgo": "46 min ago",
+   "logAgeSec": 2780
   },
   {
    "job": "lf-shield-hex",
@@ -129,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "21 min ago",
-   "logAgeSec": 1272
+   "logAgeSec": 1294
   },
   {
    "job": "lf-targeting-merge",
@@ -139,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1244
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1266
   },
   {
    "job": "lf-merger",
@@ -187,6 +176,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-perf-split",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "07546127",
+   "committedAgo": "10 seconds ago",
+   "logAgeSec": 10
+  },
+  {
    "job": "lf-fort-cycle",
    "what": "",
    "stage": "done",
@@ -194,7 +194,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3be9da0e",
-   "committedAgo": "64 minutes ago",
+   "committedAgo": "65 minutes ago",
    "logAgeSec": null
   },
   {
@@ -216,7 +216,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "b12197f9",
-   "committedAgo": "75 minutes ago",
+   "committedAgo": "76 minutes ago",
    "logAgeSec": null
   },
   {
