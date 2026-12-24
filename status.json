@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T21:17:30Z",
+ "updated": "2026-12-24T21:17:47Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "098dd336",
+ "main": "4eba7eb5",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4290,
+ "ideCredits": 4292,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -85,7 +85,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4554 min ago",
-   "logAgeSec": 273257
+   "logAgeSec": 273274
   },
   {
    "job": "lf-clip",
@@ -96,18 +96,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "472 min ago",
-   "logAgeSec": 28338
-  },
-  {
-   "job": "lf-horde-loose",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "228 min ago",
-   "logAgeSec": 13709
+   "logAgeSec": 28355
   },
   {
    "job": "lf-menu-research",
@@ -118,29 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "245 min ago",
-   "logAgeSec": 14730
-  },
-  {
-   "job": "lf-research-orbit",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "28 min ago",
-   "logAgeSec": 1709
-  },
-  {
-   "job": "lf-wide-lanes",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "127 min ago",
-   "logAgeSec": 7664
+   "logAgeSec": 14747
   },
   {
    "job": "lf-merger",
@@ -176,17 +143,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-fan-menu",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker (not in the room)",
-   "state": "done",
-   "commit": "4975433e",
-   "committedAgo": "46 minutes ago",
-   "logAgeSec": 2757
-  },
-  {
    "job": "lf-city-map",
    "what": "",
    "stage": "done",
@@ -195,7 +151,29 @@
    "state": "done",
    "commit": "e3108409",
    "committedAgo": "38 minutes ago",
-   "logAgeSec": 2278
+   "logAgeSec": 2295
+  },
+  {
+   "job": "lf-research-orbit",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "b742d7e7",
+   "committedAgo": "29 minutes ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-fan-menu",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "4975433e",
+   "committedAgo": "46 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-car-rage",
@@ -205,6 +183,17 @@
    "owner": "worker",
    "state": "done",
    "commit": "15dce1b9",
+   "committedAgo": "2 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-wide-lanes",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "004a23ac",
    "committedAgo": "2 hours ago",
    "logAgeSec": null
   },
@@ -264,6 +253,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-horde-loose",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "9797e741",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-sounds",
    "what": "",
    "stage": "done",
@@ -305,50 +305,6 @@
    "state": "done",
    "commit": "73858430",
    "committedAgo": "5 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-picture-fixes",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "5321c2b8",
-   "committedAgo": "5 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-d3d12",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "0ccbc783",
-   "committedAgo": "5 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-loop-trial",
-   "what": "Intent",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "c6fb3a05",
-   "committedAgo": "6 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-script-cost",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "eaba2f53",
-   "committedAgo": "6 hours ago",
    "logAgeSec": null
   }
  ]
