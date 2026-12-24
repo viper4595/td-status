@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:03:54Z",
+ "updated": "2026-12-24T21:04:16Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "098dd336",
@@ -77,17 +77,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-research-orbit",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 892
-  },
-  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -95,8 +84,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4540 min ago",
-   "logAgeSec": 272440
+   "committedAgo": "4541 min ago",
+   "logAgeSec": 272462
   },
   {
    "job": "lf-clip",
@@ -106,8 +95,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "458 min ago",
-   "logAgeSec": 27521
+   "committedAgo": "459 min ago",
+   "logAgeSec": 27543
   },
   {
    "job": "lf-horde-loose",
@@ -117,8 +106,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "214 min ago",
-   "logAgeSec": 12892
+   "committedAgo": "215 min ago",
+   "logAgeSec": 12914
   },
   {
    "job": "lf-menu-research",
@@ -128,8 +117,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "231 min ago",
-   "logAgeSec": 13913
+   "committedAgo": "232 min ago",
+   "logAgeSec": 13935
+  },
+  {
+   "job": "lf-research-orbit",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 914
   },
   {
    "job": "lf-wide-lanes",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "114 min ago",
-   "logAgeSec": 6847
+   "logAgeSec": 6869
   },
   {
    "job": "lf-merger",
@@ -183,8 +183,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "4975433e",
-   "committedAgo": "32 minutes ago",
-   "logAgeSec": 1940
+   "committedAgo": "33 minutes ago",
+   "logAgeSec": 1961
   },
   {
    "job": "lf-city-map",
@@ -194,8 +194,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "e3108409",
-   "committedAgo": "24 minutes ago",
-   "logAgeSec": 1461
+   "committedAgo": "25 minutes ago",
+   "logAgeSec": 1483
   },
   {
    "job": "lf-car-rage",
