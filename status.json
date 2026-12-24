@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:31:54Z",
+ "updated": "2026-12-24T20:32:34Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "8fbb621b",
@@ -10,7 +10,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 4238,
+ "ideCredits": 4240,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -28,8 +28,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "116 min ago",
-   "logAgeSec": 7012
+   "committedAgo": "117 min ago",
+   "logAgeSec": 7052
   },
   {
    "job": "lf-car-concept",
@@ -39,8 +39,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4508 min ago",
-   "logAgeSec": 270520
+   "committedAgo": "4509 min ago",
+   "logAgeSec": 270560
   },
   {
    "job": "lf-car-rage",
@@ -50,8 +50,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "78 min ago",
-   "logAgeSec": 4714
+   "committedAgo": "79 min ago",
+   "logAgeSec": 4754
   },
   {
    "job": "lf-clip",
@@ -61,8 +61,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "426 min ago",
-   "logAgeSec": 25601
+   "committedAgo": "427 min ago",
+   "logAgeSec": 25641
   },
   {
    "job": "lf-horde-loose",
@@ -72,8 +72,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "182 min ago",
-   "logAgeSec": 10972
+   "committedAgo": "183 min ago",
+   "logAgeSec": 11012
   },
   {
    "job": "lf-menu-research",
@@ -83,19 +83,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "199 min ago",
-   "logAgeSec": 11993
-  },
-  {
-   "job": "lf-research-orbit",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "101 min ago",
-   "logAgeSec": 6106
+   "committedAgo": "200 min ago",
+   "logAgeSec": 12033
   },
   {
    "job": "lf-wide-lanes",
@@ -106,7 +95,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "82 min ago",
-   "logAgeSec": 4927
+   "logAgeSec": 4967
   },
   {
    "job": "lf-merger",
@@ -149,8 +138,19 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "4975433e",
-   "committedAgo": "20 seconds ago",
-   "logAgeSec": 20
+   "committedAgo": "59 seconds ago",
+   "logAgeSec": 59
+  },
+  {
+   "job": "lf-research-orbit",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "70a2b039",
+   "committedAgo": "2 hours ago",
+   "logAgeSec": 10
   },
   {
    "job": "lf-shield-hex",
@@ -259,7 +259,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "0ccbc783",
-   "committedAgo": "4 hours ago",
+   "committedAgo": "5 hours ago",
    "logAgeSec": null
   },
   {
