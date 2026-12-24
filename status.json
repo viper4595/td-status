@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T12:54:03Z",
+ "updated": "2026-12-24T12:54:35Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "9327d403",
+ "main": "38110bcc",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -52,8 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 633
+   "committedAgo": "11 min ago",
+   "logAgeSec": 666
   },
   {
    "job": "lf-mac-check",
@@ -64,7 +64,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "12 min ago",
-   "logAgeSec": 743
+   "logAgeSec": 776
   },
   {
    "job": "lf-win-perf",
@@ -75,7 +75,7 @@
    "state": "idle",
    "commit": "5c1a25f6",
    "committedAgo": "22 minutes ago",
-   "logAgeSec": 1124
+   "logAgeSec": 1157
   },
   {
    "job": "lf-car-concept",
@@ -85,8 +85,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4050 min ago",
-   "logAgeSec": 243049
+   "committedAgo": "4051 min ago",
+   "logAgeSec": 243082
   },
   {
    "job": "ws-agent-merge",
@@ -129,50 +129,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "27719dbd",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ws-agent-3d-deploy",
-   "what": "User (2026-12-22, typed in the 3D office session)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "5732b71f",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-freeze-look",
-   "what": "Why (audit 9, finding 2)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "544fb946",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "merge-gate-claim",
-   "what": "Why (audit 9, finding 1)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "4dcb9203",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "agents-clear-on-shutdown",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "06dbec2a",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
