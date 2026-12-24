@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T14:53:39Z",
+ "updated": "2026-12-24T14:54:05Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "655b7ad7",
+ "main": "b9827121",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -85,7 +85,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "10 min ago",
-   "logAgeSec": 601
+   "logAgeSec": 626
   },
   {
    "job": "lf-review-rest",
@@ -96,7 +96,7 @@
    "state": "idle",
    "commit": "3075bcb0",
    "committedAgo": "41 minutes ago",
-   "logAgeSec": 1081
+   "logAgeSec": 1106
   },
   {
    "job": "lf-rules-fix",
@@ -107,7 +107,7 @@
    "state": "idle",
    "commit": "6864a8a7",
    "committedAgo": "65 minutes ago",
-   "logAgeSec": 1345
+   "logAgeSec": 1370
   },
   {
    "job": "lf-car-concept",
@@ -118,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4170 min ago",
-   "logAgeSec": 250226
+   "logAgeSec": 250251
   },
   {
    "job": "lf-clip",
@@ -129,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "88 min ago",
-   "logAgeSec": 5307
+   "logAgeSec": 5332
   },
   {
    "job": "lf-loop-trial",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "20 min ago",
-   "logAgeSec": 1215
+   "logAgeSec": 1240
   },
   {
    "job": "lf-open-space",
@@ -151,7 +151,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "26 min ago",
-   "logAgeSec": 1583
+   "logAgeSec": 1608
   },
   {
    "job": "lf-perf-split",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "42 min ago",
-   "logAgeSec": 2541
+   "logAgeSec": 2566
   },
   {
    "job": "lf-d3d12",
@@ -177,6 +177,17 @@
   },
   {
    "job": "lf-merger",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-open-space-all",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -205,7 +216,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "67dba068",
-   "committedAgo": "39 minutes ago",
+   "committedAgo": "40 minutes ago",
    "logAgeSec": null
   },
   {
