@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:50:10Z",
+ "updated": "2026-12-24T12:50:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "9327d403",
@@ -45,17 +45,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-win-perf",
-   "what": "",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "5c1a25f6",
-   "committedAgo": "18 minutes ago",
-   "logAgeSec": 892
-  },
-  {
    "job": "lf-fort-cycle",
    "what": "",
    "stage": "working",
@@ -63,8 +52,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 401
+   "committedAgo": "7 min ago",
+   "logAgeSec": 422
   },
   {
    "job": "lf-mac-check",
@@ -75,7 +64,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 511
+   "logAgeSec": 532
+  },
+  {
+   "job": "lf-win-perf",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "5c1a25f6",
+   "committedAgo": "18 minutes ago",
+   "logAgeSec": 913
   },
   {
    "job": "lf-car-concept",
@@ -85,8 +85,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4046 min ago",
-   "logAgeSec": 242817
+   "committedAgo": "4047 min ago",
+   "logAgeSec": 242838
   },
   {
    "job": "ws-agent-merge",
