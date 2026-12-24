@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T12:23:59Z",
+ "updated": "2026-12-24T12:24:27Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "cf10aedb",
+ "main": "0d09dfc1",
  "helpers": [
   "Stall Timer Mac",
   "observer"
@@ -43,8 +43,30 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4020 min ago",
-   "logAgeSec": 241245
+   "committedAgo": "4021 min ago",
+   "logAgeSec": 241273
+  },
+  {
+   "job": "lf-mac-check",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-win-perf",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -164,17 +186,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "1ac73d95",
-   "committedAgo": "2 days ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "ws-agent-walk",
-   "what": "User (2026-12-22, verbatim)",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "61e2a74e",
    "committedAgo": "2 days ago",
    "logAgeSec": null
   }
