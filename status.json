@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:52:22Z",
+ "updated": "2026-12-25T12:52:52Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "b351a64f",
@@ -24,41 +24,41 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   },
   {
    "who": "Windows UI Systems",
@@ -72,9 +72,9 @@
    "who": "Windows UI Systems 2",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 110,
+   "ageMin": 111,
    "role": "idle",
-   "state": "SILENT, last seen 110 min ago"
+   "state": "SILENT, last seen 111 min ago"
   }
  ],
  "jobs": [
@@ -87,7 +87,7 @@
    "state": "running",
    "commit": "0d2ece3e",
    "committedAgo": "13 minutes ago",
-   "logAgeSec": 770
+   "logAgeSec": 800
   },
   {
    "job": "lf-car-slide",
@@ -97,8 +97,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 827
+   "committedAgo": "14 min ago",
+   "logAgeSec": 857
   },
   {
    "job": "lf-car-concept",
@@ -109,7 +109,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5489 min ago",
-   "logAgeSec": 329348
+   "logAgeSec": 329378
   },
   {
    "job": "lf-clip",
@@ -120,7 +120,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1407 min ago",
-   "logAgeSec": 84430
+   "logAgeSec": 84460
   },
   {
    "job": "lf-gameplay-clip",
@@ -131,7 +131,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "199 min ago",
-   "logAgeSec": 11969
+   "logAgeSec": 11999
   },
   {
    "job": "lf-menu-research",
@@ -142,7 +142,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1180 min ago",
-   "logAgeSec": 70822
+   "logAgeSec": 70852
   },
   {
    "job": "lf-merger",
@@ -153,7 +153,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "276 min ago",
-   "logAgeSec": 16572
+   "logAgeSec": 16602
   },
   {
    "job": "lf-night-clip",
@@ -163,8 +163,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "905 min ago",
-   "logAgeSec": 54355
+   "committedAgo": "906 min ago",
+   "logAgeSec": 54385
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -174,8 +174,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "101 min ago",
-   "logAgeSec": 6096
+   "committedAgo": "102 min ago",
+   "logAgeSec": 6126
   },
   {
    "job": "lf-go-on",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "16 hours ago",
-   "logAgeSec": 55786
+   "logAgeSec": 55816
   },
   {
    "job": "lf-juice-trial",
@@ -229,8 +229,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "c4d4408e",
-   "committedAgo": "57 minutes ago",
-   "logAgeSec": 2094
+   "committedAgo": "58 minutes ago",
+   "logAgeSec": 2124
   }
  ]
 }
