@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T09:21:39Z",
+ "updated": "2026-12-25T09:22:20Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "05e32236",
+ "main": "c4e7fa53",
  "helpers": [
   "Night Shutdown Windows",
   "Stall Timer Mac",
@@ -24,49 +24,49 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   },
   {
    "who": "Windows UI Systems 2",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 39,
+   "ageMin": 40,
    "role": "idle",
-   "state": "SILENT, last seen 39 min ago"
+   "state": "SILENT, last seen 40 min ago"
   }
  ],
  "jobs": [
@@ -79,7 +79,7 @@
    "state": "running",
    "commit": "6702b185",
    "committedAgo": "8 minutes ago",
-   "logAgeSec": 459
+   "logAgeSec": 500
   },
   {
    "job": "lf-station-balance",
@@ -90,7 +90,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "11 min ago",
-   "logAgeSec": 673
+   "logAgeSec": 714
   },
   {
    "job": "lf-street-horn",
@@ -100,8 +100,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "9 min ago",
-   "logAgeSec": 578
+   "committedAgo": "10 min ago",
+   "logAgeSec": 619
   },
   {
    "job": "lf-merger",
@@ -111,8 +111,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "797a6fd5",
-   "committedAgo": "65 minutes ago",
-   "logAgeSec": 3925
+   "committedAgo": "66 minutes ago",
+   "logAgeSec": 3966
   },
   {
    "job": "lf-car-concept",
@@ -122,8 +122,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5278 min ago",
-   "logAgeSec": 316705
+   "committedAgo": "5279 min ago",
+   "logAgeSec": 316746
   },
   {
    "job": "lf-clip",
@@ -133,8 +133,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1196 min ago",
-   "logAgeSec": 71786
+   "committedAgo": "1197 min ago",
+   "logAgeSec": 71827
   },
   {
    "job": "lf-gameplay-clip",
@@ -144,8 +144,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "38 min ago",
-   "logAgeSec": 2313
+   "committedAgo": "39 min ago",
+   "logAgeSec": 2354
   },
   {
    "job": "lf-menu-research",
@@ -155,8 +155,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "969 min ago",
-   "logAgeSec": 58178
+   "committedAgo": "970 min ago",
+   "logAgeSec": 58219
   },
   {
    "job": "lf-night-clip",
@@ -167,7 +167,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "695 min ago",
-   "logAgeSec": 41711
+   "logAgeSec": 41752
   },
   {
    "job": "lf-craft-trial",
@@ -222,7 +222,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "12 hours ago",
-   "logAgeSec": 43141
+   "logAgeSec": 43182
   },
   {
    "job": "lf-pads",
@@ -232,7 +232,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "e51411be",
-   "committedAgo": "65 minutes ago",
+   "committedAgo": "66 minutes ago",
    "logAgeSec": null
   },
   {
@@ -243,7 +243,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3c140676",
-   "committedAgo": "79 minutes ago",
+   "committedAgo": "80 minutes ago",
    "logAgeSec": null
   },
   {
