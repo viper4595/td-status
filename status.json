@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T08:16:24Z",
+ "updated": "2026-12-25T08:16:50Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "18d2520d",
+ "main": "3c140676",
  "helpers": [
   "Night Shutdown Windows",
   "Stall Timer Mac",
@@ -54,8 +54,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "797a6fd5",
-   "committedAgo": "12 seconds ago",
-   "logAgeSec": 12
+   "committedAgo": "38 seconds ago",
+   "logAgeSec": 38
   },
   {
    "job": "lf-car-concept",
@@ -66,7 +66,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5213 min ago",
-   "logAgeSec": 312791
+   "logAgeSec": 312817
   },
   {
    "job": "lf-clip",
@@ -77,7 +77,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1131 min ago",
-   "logAgeSec": 67872
+   "logAgeSec": 67898
   },
   {
    "job": "lf-menu-research",
@@ -88,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "904 min ago",
-   "logAgeSec": 54264
+   "logAgeSec": 54290
   },
   {
    "job": "lf-night-clip",
@@ -98,8 +98,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "629 min ago",
-   "logAgeSec": 37797
+   "committedAgo": "630 min ago",
+   "logAgeSec": 37823
   },
   {
    "job": "ws-agent-merge",
@@ -121,7 +121,18 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 39227
+   "logAgeSec": 39253
+  },
+  {
+   "job": "lf-gun-fan",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "3c140676",
+   "committedAgo": "14 minutes ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-road-curves",
@@ -263,17 +274,6 @@
    "owner": "worker",
    "state": "done",
    "commit": "c876ce3b",
-   "committedAgo": "15 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-review-rest",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "994e13a9",
    "committedAgo": "15 hours ago",
    "logAgeSec": null
   }
