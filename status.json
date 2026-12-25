@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:34:41Z",
+ "updated": "2026-12-25T09:34:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "262e2d4d",
@@ -79,7 +79,7 @@
    "state": "running",
    "commit": "d8cd7a9e",
    "committedAgo": "4 minutes ago",
-   "logAgeSec": 103
+   "logAgeSec": 5
   },
   {
    "job": "lf-gameplay-clip",
@@ -89,8 +89,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 108
+   "committedAgo": "2 min ago",
+   "logAgeSec": 122
   },
   {
    "job": "lf-pad-plate",
@@ -101,7 +101,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 309
+   "logAgeSec": 323
+  },
+  {
+   "job": "lf-small-bugs",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 14
   },
   {
    "job": "lf-car-concept",
@@ -112,7 +123,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5291 min ago",
-   "logAgeSec": 317487
+   "logAgeSec": 317502
   },
   {
    "job": "lf-clip",
@@ -123,7 +134,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1209 min ago",
-   "logAgeSec": 72569
+   "logAgeSec": 72583
   },
   {
    "job": "lf-menu-research",
@@ -134,7 +145,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "982 min ago",
-   "logAgeSec": 58961
+   "logAgeSec": 58975
   },
   {
    "job": "lf-merger",
@@ -145,7 +156,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "78 min ago",
-   "logAgeSec": 4711
+   "logAgeSec": 4725
   },
   {
    "job": "lf-night-clip",
@@ -156,7 +167,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "708 min ago",
-   "logAgeSec": 42494
+   "logAgeSec": 42508
   },
   {
    "job": "lf-station-balance",
@@ -167,7 +178,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "24 min ago",
-   "logAgeSec": 1456
+   "logAgeSec": 1470
   },
   {
    "job": "lf-street-horn",
@@ -178,21 +189,10 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1361
+   "logAgeSec": 1375
   },
   {
    "job": "lf-craft-trial",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-small-bugs",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -222,7 +222,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "12 hours ago",
-   "logAgeSec": 43924
+   "logAgeSec": 43938
   },
   {
    "job": "lf-pads",
