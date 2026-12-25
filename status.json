@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T15:46:48Z",
+ "updated": "2026-12-25T15:47:11Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "ac00cfdd",
+ "main": "e52b5611",
  "helpers": [
   "Name Probe",
   "Night Shutdown Windows",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 4633,
+ "ideCredits": 4637,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -33,17 +33,17 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 64,
+   "ageMin": 65,
    "role": "idle",
-   "state": "SILENT, last seen 64 min ago"
+   "state": "SILENT, last seen 65 min ago"
   },
   {
    "who": "Mac Gameplay 2",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 55,
+   "ageMin": 56,
    "role": "idle",
-   "state": "SILENT, last seen 55 min ago"
+   "state": "SILENT, last seen 56 min ago"
   },
   {
    "who": "Mac Manager",
@@ -104,7 +104,7 @@
    "state": "running",
    "commit": "3c0b4a16",
    "committedAgo": "4 minutes ago",
-   "logAgeSec": 214
+   "logAgeSec": 237
   },
   {
    "job": "lf-gun-looks",
@@ -114,8 +114,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "ed723b57",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 2
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 0
   },
   {
    "job": "lf-map-zoom",
@@ -126,7 +126,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "14 min ago",
-   "logAgeSec": 851
+   "logAgeSec": 874
   },
   {
    "job": "lf-bridge-map",
@@ -136,8 +136,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "94 min ago",
-   "logAgeSec": 5698
+   "committedAgo": "95 min ago",
+   "logAgeSec": 5720
   },
   {
    "job": "lf-car-concept",
@@ -148,7 +148,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5663 min ago",
-   "logAgeSec": 339814
+   "logAgeSec": 339836
   },
   {
    "job": "lf-car-wheels",
@@ -159,7 +159,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "65 min ago",
-   "logAgeSec": 3915
+   "logAgeSec": 3937
   },
   {
    "job": "lf-clip",
@@ -170,7 +170,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1581 min ago",
-   "logAgeSec": 94895
+   "logAgeSec": 94918
   },
   {
    "job": "lf-gameplay-clip",
@@ -180,8 +180,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "373 min ago",
-   "logAgeSec": 22434
+   "committedAgo": "374 min ago",
+   "logAgeSec": 22457
   },
   {
    "job": "lf-go-on",
@@ -192,7 +192,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "16 min ago",
-   "logAgeSec": 994
+   "logAgeSec": 1017
   },
   {
    "job": "lf-menu-research",
@@ -202,8 +202,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1354 min ago",
-   "logAgeSec": 81287
+   "committedAgo": "1355 min ago",
+   "logAgeSec": 81310
   },
   {
    "job": "lf-merger",
@@ -213,8 +213,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "450 min ago",
-   "logAgeSec": 27037
+   "committedAgo": "451 min ago",
+   "logAgeSec": 27060
   },
   {
    "job": "lf-night-clip",
@@ -225,7 +225,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1080 min ago",
-   "logAgeSec": 64820
+   "logAgeSec": 64843
   },
   {
    "job": "lf-wave-mix",
@@ -236,7 +236,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1099
+   "logAgeSec": 1122
   },
   {
    "job": "win-sleep-cause",
@@ -246,8 +246,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "61 min ago",
-   "logAgeSec": 3697
+   "committedAgo": "62 min ago",
+   "logAgeSec": 3720
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -258,7 +258,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "276 min ago",
-   "logAgeSec": 16562
+   "logAgeSec": 16585
   },
   {
    "job": "lf-greenery",
@@ -302,7 +302,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "18 hours ago",
-   "logAgeSec": 66250
+   "logAgeSec": 66273
   }
  ]
 }
