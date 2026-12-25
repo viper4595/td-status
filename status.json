@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:31:11Z",
+ "updated": "2026-12-25T08:31:43Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "b324a351",
@@ -47,17 +47,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-merger",
-   "what": "",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "797a6fd5",
-   "committedAgo": "15 minutes ago",
-   "logAgeSec": 898
-  },
-  {
    "job": "lf-station-balance",
    "what": "",
    "stage": "working",
@@ -66,7 +55,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "6 min ago",
-   "logAgeSec": 378
+   "logAgeSec": 410
+  },
+  {
+   "job": "lf-merger",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "797a6fd5",
+   "committedAgo": "16 minutes ago",
+   "logAgeSec": 930
   },
   {
    "job": "lf-car-concept",
@@ -76,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5227 min ago",
-   "logAgeSec": 313677
+   "committedAgo": "5228 min ago",
+   "logAgeSec": 313709
   },
   {
    "job": "lf-clip",
@@ -87,8 +87,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1145 min ago",
-   "logAgeSec": 68758
+   "committedAgo": "1146 min ago",
+   "logAgeSec": 68790
   },
   {
    "job": "lf-menu-research",
@@ -99,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "919 min ago",
-   "logAgeSec": 55150
+   "logAgeSec": 55182
   },
   {
    "job": "lf-night-clip",
@@ -109,8 +109,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "644 min ago",
-   "logAgeSec": 38683
+   "committedAgo": "645 min ago",
+   "logAgeSec": 38716
   },
   {
    "job": "lf-street-horn",
@@ -143,7 +143,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 40114
+   "logAgeSec": 40146
   },
   {
    "job": "lf-gun-fan",
