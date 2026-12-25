@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:26:58Z",
+ "updated": "2026-12-25T08:27:29Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "b324a351",
@@ -24,25 +24,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   }
  ],
  "jobs": [
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "797a6fd5",
    "committedAgo": "11 minutes ago",
-   "logAgeSec": 645
+   "logAgeSec": 676
   },
   {
    "job": "lf-station-balance",
@@ -66,7 +66,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "2 min ago",
-   "logAgeSec": 125
+   "logAgeSec": 155
   },
   {
    "job": "lf-car-concept",
@@ -76,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5223 min ago",
-   "logAgeSec": 313424
+   "committedAgo": "5224 min ago",
+   "logAgeSec": 313455
   },
   {
    "job": "lf-clip",
@@ -87,8 +87,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1141 min ago",
-   "logAgeSec": 68505
+   "committedAgo": "1142 min ago",
+   "logAgeSec": 68536
   },
   {
    "job": "lf-menu-research",
@@ -98,8 +98,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "914 min ago",
-   "logAgeSec": 54897
+   "committedAgo": "915 min ago",
+   "logAgeSec": 54928
   },
   {
    "job": "lf-night-clip",
@@ -109,8 +109,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "640 min ago",
-   "logAgeSec": 38431
+   "committedAgo": "641 min ago",
+   "logAgeSec": 38461
   },
   {
    "job": "lf-street-horn",
@@ -143,7 +143,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 39861
+   "logAgeSec": 39892
   },
   {
    "job": "lf-gun-fan",
@@ -153,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3c140676",
-   "committedAgo": "24 minutes ago",
+   "committedAgo": "25 minutes ago",
    "logAgeSec": null
   },
   {
