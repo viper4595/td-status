@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:09:29Z",
+ "updated": "2026-12-25T09:10:04Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "7f601d94",
@@ -78,19 +78,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "5e61e264",
-   "committedAgo": "6 minutes ago",
-   "logAgeSec": 376
-  },
-  {
-   "job": "lf-station-balance",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 895
+   "committedAgo": "7 minutes ago",
+   "logAgeSec": 410
   },
   {
    "job": "lf-merger",
@@ -100,8 +89,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "797a6fd5",
-   "committedAgo": "53 minutes ago",
-   "logAgeSec": 3196
+   "committedAgo": "54 minutes ago",
+   "logAgeSec": 3231
   },
   {
    "job": "lf-car-concept",
@@ -112,7 +101,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5266 min ago",
-   "logAgeSec": 315975
+   "logAgeSec": 316010
   },
   {
    "job": "lf-clip",
@@ -123,7 +112,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1184 min ago",
-   "logAgeSec": 71057
+   "logAgeSec": 71092
   },
   {
    "job": "lf-gameplay-clip",
@@ -134,7 +123,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "26 min ago",
-   "logAgeSec": 1584
+   "logAgeSec": 1619
   },
   {
    "job": "lf-menu-research",
@@ -144,8 +133,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "957 min ago",
-   "logAgeSec": 57449
+   "committedAgo": "958 min ago",
+   "logAgeSec": 57484
   },
   {
    "job": "lf-night-clip",
@@ -156,7 +145,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "683 min ago",
-   "logAgeSec": 40982
+   "logAgeSec": 41017
+  },
+  {
+   "job": "lf-station-balance",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 930
   },
   {
    "job": "lf-small-bugs",
@@ -200,7 +200,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "12 hours ago",
-   "logAgeSec": 42411
+   "logAgeSec": 42446
   },
   {
    "job": "lf-pads",
@@ -221,7 +221,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3c140676",
-   "committedAgo": "67 minutes ago",
+   "committedAgo": "68 minutes ago",
    "logAgeSec": null
   },
   {
