@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:16:07Z",
+ "updated": "2026-12-25T08:16:24Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "18d2520d",
@@ -47,6 +47,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-merger",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "797a6fd5",
+   "committedAgo": "12 seconds ago",
+   "logAgeSec": 12
+  },
+  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -54,8 +65,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5212 min ago",
-   "logAgeSec": 312773
+   "committedAgo": "5213 min ago",
+   "logAgeSec": 312791
   },
   {
    "job": "lf-clip",
@@ -65,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1130 min ago",
-   "logAgeSec": 67854
+   "committedAgo": "1131 min ago",
+   "logAgeSec": 67872
   },
   {
    "job": "lf-menu-research",
@@ -77,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "904 min ago",
-   "logAgeSec": 54247
+   "logAgeSec": 54264
   },
   {
    "job": "lf-night-clip",
@@ -88,18 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "629 min ago",
-   "logAgeSec": 37780
-  },
-  {
-   "job": "lf-merger",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 37797
   },
   {
    "job": "ws-agent-merge",
@@ -121,7 +121,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 39211
+   "logAgeSec": 39227
   },
   {
    "job": "lf-road-curves",
