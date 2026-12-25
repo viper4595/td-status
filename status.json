@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T08:17:49Z",
+ "updated": "2026-12-25T08:18:15Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "3c140676",
+ "main": "85fe445e",
  "helpers": [
   "Night Shutdown Windows",
   "Stall Timer Mac",
@@ -24,25 +24,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -55,7 +55,7 @@
    "state": "running",
    "commit": "797a6fd5",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 96
+   "logAgeSec": 123
   },
   {
    "job": "lf-car-concept",
@@ -65,8 +65,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5214 min ago",
-   "logAgeSec": 312875
+   "committedAgo": "5215 min ago",
+   "logAgeSec": 312902
   },
   {
    "job": "lf-clip",
@@ -76,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1132 min ago",
-   "logAgeSec": 67956
+   "committedAgo": "1133 min ago",
+   "logAgeSec": 67983
   },
   {
    "job": "lf-menu-research",
@@ -87,8 +87,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "905 min ago",
-   "logAgeSec": 54348
+   "committedAgo": "906 min ago",
+   "logAgeSec": 54375
   },
   {
    "job": "lf-night-clip",
@@ -99,7 +99,29 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "631 min ago",
-   "logAgeSec": 37881
+   "logAgeSec": 37908
+  },
+  {
+   "job": "lf-station-balance",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-street-horn",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -121,7 +143,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 39312
+   "logAgeSec": 39338
   },
   {
    "job": "lf-gun-fan",
@@ -131,7 +153,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "3c140676",
-   "committedAgo": "15 minutes ago",
+   "committedAgo": "16 minutes ago",
    "logAgeSec": null
   },
   {
