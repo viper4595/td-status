@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:02:28Z",
+ "updated": "2026-12-25T12:02:59Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "4cff73cb",
@@ -12,7 +12,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 4454,
+ "ideCredits": 4456,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -24,57 +24,57 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 50,
+   "ageMin": 51,
    "role": "idle",
-   "state": "SILENT, last seen 50 min ago"
+   "state": "SILENT, last seen 51 min ago"
   },
   {
    "who": "Windows UI Systems 2",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 60,
+   "ageMin": 61,
    "role": "idle",
-   "state": "SILENT, last seen 60 min ago"
+   "state": "SILENT, last seen 61 min ago"
   }
  ],
  "jobs": [
@@ -87,7 +87,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "13 min ago",
-   "logAgeSec": 801
+   "logAgeSec": 833
   },
   {
    "job": "lf-car-slide",
@@ -98,7 +98,7 @@
    "state": "idle",
    "commit": "26ae8e31",
    "committedAgo": "44 minutes ago",
-   "logAgeSec": 1150
+   "logAgeSec": 1184
   },
   {
    "job": "lf-car-concept",
@@ -109,7 +109,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5439 min ago",
-   "logAgeSec": 326353
+   "logAgeSec": 326385
   },
   {
    "job": "lf-clip",
@@ -120,7 +120,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1357 min ago",
-   "logAgeSec": 81434
+   "logAgeSec": 81466
   },
   {
    "job": "lf-gameplay-clip",
@@ -130,8 +130,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "149 min ago",
-   "logAgeSec": 8973
+   "committedAgo": "150 min ago",
+   "logAgeSec": 9005
   },
   {
    "job": "lf-menu-research",
@@ -142,7 +142,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1130 min ago",
-   "logAgeSec": 67826
+   "logAgeSec": 67858
   },
   {
    "job": "lf-merger",
@@ -153,7 +153,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "226 min ago",
-   "logAgeSec": 13577
+   "logAgeSec": 13609
   },
   {
    "job": "lf-night-clip",
@@ -164,7 +164,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "856 min ago",
-   "logAgeSec": 51360
+   "logAgeSec": 51392
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -174,8 +174,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "51 min ago",
-   "logAgeSec": 3101
+   "committedAgo": "52 min ago",
+   "logAgeSec": 3133
   },
   {
    "job": "lf-go-on",
@@ -219,7 +219,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "15 hours ago",
-   "logAgeSec": 52789
+   "logAgeSec": 52822
   },
   {
    "job": "lf-juice-trial",
@@ -229,8 +229,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "c4d4408e",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 16
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 4
   }
  ]
 }
