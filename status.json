@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:10:12Z",
+ "updated": "2026-12-25T09:10:47Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "7f601d94",
@@ -24,49 +24,49 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   },
   {
    "who": "Windows UI Systems 2",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 27,
+   "ageMin": 28,
    "role": "idle",
-   "state": "ALIVE, last seen 27 min ago"
+   "state": "ALIVE, last seen 28 min ago"
   }
  ],
  "jobs": [
@@ -78,8 +78,19 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "5e61e264",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 418
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 454
+  },
+  {
+   "job": "lf-station-balance",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 22
   },
   {
    "job": "lf-merger",
@@ -89,8 +100,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "797a6fd5",
-   "committedAgo": "54 minutes ago",
-   "logAgeSec": 3239
+   "committedAgo": "55 minutes ago",
+   "logAgeSec": 3274
   },
   {
    "job": "lf-car-concept",
@@ -100,8 +111,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5266 min ago",
-   "logAgeSec": 316018
+   "committedAgo": "5267 min ago",
+   "logAgeSec": 316054
   },
   {
    "job": "lf-clip",
@@ -112,7 +123,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1185 min ago",
-   "logAgeSec": 71100
+   "logAgeSec": 71135
   },
   {
    "job": "lf-gameplay-clip",
@@ -123,7 +134,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "27 min ago",
-   "logAgeSec": 1627
+   "logAgeSec": 1662
   },
   {
    "job": "lf-menu-research",
@@ -134,7 +145,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "958 min ago",
-   "logAgeSec": 57492
+   "logAgeSec": 57527
   },
   {
    "job": "lf-night-clip",
@@ -144,19 +155,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "683 min ago",
-   "logAgeSec": 41025
-  },
-  {
-   "job": "lf-station-balance",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 938
+   "committedAgo": "684 min ago",
+   "logAgeSec": 41060
   },
   {
    "job": "lf-small-bugs",
@@ -200,7 +200,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "12 hours ago",
-   "logAgeSec": 42454
+   "logAgeSec": 42489
   },
   {
    "job": "lf-pads",
