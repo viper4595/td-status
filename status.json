@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T08:02:08Z",
+ "updated": "2026-12-25T08:02:34Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "5ef65f77",
+ "main": "18d2520d",
  "helpers": [
   "Night Shutdown Windows",
   "Stall Timer Mac",
@@ -24,17 +24,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -46,8 +46,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5198 min ago",
-   "logAgeSec": 311935
+   "committedAgo": "5199 min ago",
+   "logAgeSec": 311961
   },
   {
    "job": "lf-clip",
@@ -57,8 +57,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1116 min ago",
-   "logAgeSec": 67016
+   "committedAgo": "1117 min ago",
+   "logAgeSec": 67042
   },
   {
    "job": "lf-menu-research",
@@ -69,7 +69,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "890 min ago",
-   "logAgeSec": 53408
+   "logAgeSec": 53434
   },
   {
    "job": "lf-night-clip",
@@ -79,19 +79,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "615 min ago",
-   "logAgeSec": 36941
-  },
-  {
-   "job": "lf-road-curves",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "29 min ago",
-   "logAgeSec": 1778
+   "committedAgo": "616 min ago",
+   "logAgeSec": 36967
   },
   {
    "job": "lf-merger",
@@ -124,7 +113,18 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 38372
+   "logAgeSec": 38398
+  },
+  {
+   "job": "lf-road-curves",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "301eb9ff",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
   },
   {
    "job": "lf-car-fan",
@@ -267,17 +267,6 @@
    "state": "done",
    "commit": "994e13a9",
    "committedAgo": "15 hours ago",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-buildings",
-   "what": "",
-   "stage": "done",
-   "progress": 1.0,
-   "owner": "worker",
-   "state": "done",
-   "commit": "23401912",
-   "committedAgo": "16 hours ago",
    "logAgeSec": null
   }
  ]
