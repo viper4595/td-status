@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:57:59Z",
+ "updated": "2026-12-25T07:58:27Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "5ef65f77",
@@ -24,17 +24,17 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   }
  ],
  "jobs": [
@@ -46,8 +46,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5194 min ago",
-   "logAgeSec": 311685
+   "committedAgo": "5195 min ago",
+   "logAgeSec": 311714
   },
   {
    "job": "lf-clip",
@@ -57,8 +57,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1112 min ago",
-   "logAgeSec": 66766
+   "committedAgo": "1113 min ago",
+   "logAgeSec": 66795
   },
   {
    "job": "lf-menu-research",
@@ -68,8 +68,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "885 min ago",
-   "logAgeSec": 53159
+   "committedAgo": "886 min ago",
+   "logAgeSec": 53187
   },
   {
    "job": "lf-night-clip",
@@ -79,8 +79,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "611 min ago",
-   "logAgeSec": 36692
+   "committedAgo": "612 min ago",
+   "logAgeSec": 36720
   },
   {
    "job": "lf-road-curves",
@@ -91,7 +91,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "25 min ago",
-   "logAgeSec": 1529
+   "logAgeSec": 1557
   },
   {
    "job": "lf-merger",
@@ -124,7 +124,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "11 hours ago",
-   "logAgeSec": 38123
+   "logAgeSec": 38151
   },
   {
    "job": "lf-car-fan",
