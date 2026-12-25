@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T11:56:36Z",
+ "updated": "2026-12-25T11:56:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "6879707d",
+ "main": "729f7508",
  "helpers": [
   "Night Shutdown Windows",
   "Stall Timer Mac",
@@ -87,7 +87,7 @@
    "state": "running",
    "commit": "26ae8e31",
    "committedAgo": "38 minutes ago",
-   "logAgeSec": 802
+   "logAgeSec": 820
   },
   {
    "job": "lf-research-reaction",
@@ -98,7 +98,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "7 min ago",
-   "logAgeSec": 450
+   "logAgeSec": 468
   },
   {
    "job": "lf-car-concept",
@@ -109,7 +109,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5433 min ago",
-   "logAgeSec": 326002
+   "logAgeSec": 326021
   },
   {
    "job": "lf-clip",
@@ -120,7 +120,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1351 min ago",
-   "logAgeSec": 81083
+   "logAgeSec": 81102
   },
   {
    "job": "lf-gameplay-clip",
@@ -130,8 +130,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "143 min ago",
-   "logAgeSec": 8622
+   "committedAgo": "144 min ago",
+   "logAgeSec": 8641
   },
   {
    "job": "lf-menu-research",
@@ -142,7 +142,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1124 min ago",
-   "logAgeSec": 67476
+   "logAgeSec": 67494
   },
   {
    "job": "lf-merger",
@@ -153,7 +153,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "220 min ago",
-   "logAgeSec": 13226
+   "logAgeSec": 13244
   },
   {
    "job": "lf-night-clip",
@@ -164,7 +164,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "850 min ago",
-   "logAgeSec": 51009
+   "logAgeSec": 51027
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -174,8 +174,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "45 min ago",
-   "logAgeSec": 2750
+   "committedAgo": "46 min ago",
+   "logAgeSec": 2768
+  },
+  {
+   "job": "lf-go-on",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -197,7 +208,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "15 hours ago",
-   "logAgeSec": 52439
+   "logAgeSec": 52458
   },
   {
    "job": "lf-juice-trial",
@@ -208,7 +219,7 @@
    "state": "done",
    "commit": "c4d4408e",
    "committedAgo": "2 minutes ago",
-   "logAgeSec": 5
+   "logAgeSec": 8
   }
  ]
 }
