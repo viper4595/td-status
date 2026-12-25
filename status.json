@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:17:41Z",
+ "updated": "2026-12-25T10:18:13Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "e6f9440f",
@@ -78,8 +78,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 518
+   "committedAgo": "9 min ago",
+   "logAgeSec": 551
   },
   {
    "job": "lf-station-balance",
@@ -89,8 +89,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 758
+   "committedAgo": "13 min ago",
+   "logAgeSec": 791
+  },
+  {
+   "job": "lf-street-horn",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 19
   },
   {
    "job": "lf-car-concept",
@@ -101,7 +112,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5334 min ago",
-   "logAgeSec": 320067
+   "logAgeSec": 320099
   },
   {
    "job": "lf-clip",
@@ -111,8 +122,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1252 min ago",
-   "logAgeSec": 75148
+   "committedAgo": "1253 min ago",
+   "logAgeSec": 75180
   },
   {
    "job": "lf-craft-trial",
@@ -122,8 +133,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1489
+   "committedAgo": "25 min ago",
+   "logAgeSec": 1522
   },
   {
    "job": "lf-gameplay-clip",
@@ -133,8 +144,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "44 min ago",
-   "logAgeSec": 2687
+   "committedAgo": "45 min ago",
+   "logAgeSec": 2720
   },
   {
    "job": "lf-menu-research",
@@ -144,8 +155,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1025 min ago",
-   "logAgeSec": 61540
+   "committedAgo": "1026 min ago",
+   "logAgeSec": 61573
   },
   {
    "job": "lf-merger",
@@ -155,8 +166,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "121 min ago",
-   "logAgeSec": 7290
+   "committedAgo": "122 min ago",
+   "logAgeSec": 7323
   },
   {
    "job": "lf-night-clip",
@@ -167,18 +178,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "751 min ago",
-   "logAgeSec": 45073
-  },
-  {
-   "job": "lf-street-horn",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "idle",
-   "commit": "",
-   "committedAgo": "42 min ago",
-   "logAgeSec": 2565
+   "logAgeSec": 45106
   },
   {
    "job": "lf-juice-trial",
@@ -222,7 +222,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "13 hours ago",
-   "logAgeSec": 46503
+   "logAgeSec": 46536
   },
   {
    "job": "lf-research-pictures",
@@ -233,7 +233,7 @@
    "state": "done",
    "commit": "6850bd25",
    "committedAgo": "24 minutes ago",
-   "logAgeSec": 1434
+   "logAgeSec": 1467
   },
   {
    "job": "lf-pad-plate",
@@ -243,7 +243,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "6944eb84",
-   "committedAgo": "48 minutes ago",
+   "committedAgo": "49 minutes ago",
    "logAgeSec": null
   },
   {
