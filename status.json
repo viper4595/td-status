@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:26:45Z",
+ "updated": "2026-12-25T16:27:03Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "013eb4bb",
@@ -41,9 +41,9 @@
    "who": "Mac Gameplay 2",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 95,
+   "ageMin": 96,
    "role": "idle",
-   "state": "SILENT, last seen 95 min ago"
+   "state": "SILENT, last seen 96 min ago"
   },
   {
    "who": "Mac Manager",
@@ -104,7 +104,7 @@
    "state": "running",
    "commit": "fba9c5ea",
    "committedAgo": "9 minutes ago",
-   "logAgeSec": 541
+   "logAgeSec": 560
   },
   {
    "job": "lf-greenery",
@@ -115,18 +115,7 @@
    "state": "running",
    "commit": "b9016d65",
    "committedAgo": "39 minutes ago",
-   "logAgeSec": 722
-  },
-  {
-   "job": "lf-gun-looks",
-   "what": "",
-   "stage": "working",
-   "progress": 0.3,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "ed723b57",
-   "committedAgo": "43 minutes ago",
-   "logAgeSec": 893
+   "logAgeSec": 740
   },
   {
    "job": "lf-map-zoom",
@@ -137,7 +126,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "8 min ago",
-   "logAgeSec": 492
+   "logAgeSec": 510
   },
   {
    "job": "lf-wave-mix",
@@ -148,7 +137,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "9 min ago",
-   "logAgeSec": 562
+   "logAgeSec": 581
+  },
+  {
+   "job": "lf-gun-looks",
+   "what": "",
+   "stage": "working",
+   "progress": 0.3,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "ed723b57",
+   "committedAgo": "44 minutes ago",
+   "logAgeSec": 911
   },
   {
    "job": "lf-car-concept",
@@ -159,7 +159,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5703 min ago",
-   "logAgeSec": 342210
+   "logAgeSec": 342229
   },
   {
    "job": "lf-clip",
@@ -170,7 +170,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1621 min ago",
-   "logAgeSec": 97292
+   "logAgeSec": 97310
   },
   {
    "job": "lf-gameplay-clip",
@@ -180,8 +180,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "413 min ago",
-   "logAgeSec": 24831
+   "committedAgo": "414 min ago",
+   "logAgeSec": 24849
   },
   {
    "job": "lf-go-on",
@@ -192,7 +192,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "56 min ago",
-   "logAgeSec": 3391
+   "logAgeSec": 3409
   },
   {
    "job": "lf-menu-research",
@@ -202,8 +202,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1394 min ago",
-   "logAgeSec": 83684
+   "committedAgo": "1395 min ago",
+   "logAgeSec": 83702
   },
   {
    "job": "lf-merger",
@@ -214,7 +214,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "490 min ago",
-   "logAgeSec": 29434
+   "logAgeSec": 29452
   },
   {
    "job": "lf-night-clip",
@@ -225,7 +225,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1120 min ago",
-   "logAgeSec": 67217
+   "logAgeSec": 67235
   },
   {
    "job": "lf-research-reactions-rest",
@@ -236,7 +236,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "39 min ago",
-   "logAgeSec": 2374
+   "logAgeSec": 2393
   },
   {
    "job": "win-sleep-cause",
@@ -247,7 +247,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "101 min ago",
-   "logAgeSec": 6094
+   "logAgeSec": 6113
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -257,8 +257,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "315 min ago",
-   "logAgeSec": 18958
+   "committedAgo": "316 min ago",
+   "logAgeSec": 18977
   },
   {
    "job": "ws-agent-merge",
@@ -280,7 +280,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "19 hours ago",
-   "logAgeSec": 68646
+   "logAgeSec": 68665
   }
  ]
 }
