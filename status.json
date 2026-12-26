@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:16:59Z",
+ "updated": "2026-12-26T01:17:26Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0b9c5357",
@@ -28,11 +28,11 @@
    "what": "",
    "stage": "reporting",
    "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
+   "owner": "worker (not in the room)",
+   "state": "idle",
    "commit": "49fdd975",
    "committedAgo": "15 minutes ago",
-   "logAgeSec": 889
+   "logAgeSec": 916
   },
   {
    "job": "lf-car-concept",
@@ -42,8 +42,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6233 min ago",
-   "logAgeSec": 374025
+   "committedAgo": "6234 min ago",
+   "logAgeSec": 374052
   },
   {
    "job": "lf-clip",
@@ -53,8 +53,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "2151 min ago",
-   "logAgeSec": 129106
+   "committedAgo": "2152 min ago",
+   "logAgeSec": 129133
   },
   {
    "job": "lf-gameplay-clip",
@@ -65,7 +65,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "944 min ago",
-   "logAgeSec": 56645
+   "logAgeSec": 56672
   },
   {
    "job": "lf-menu-research",
@@ -75,8 +75,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1924 min ago",
-   "logAgeSec": 115498
+   "committedAgo": "1925 min ago",
+   "logAgeSec": 115525
   },
   {
    "job": "lf-night-clip",
@@ -87,7 +87,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1650 min ago",
-   "logAgeSec": 99032
+   "logAgeSec": 99058
   },
   {
    "job": "win-sleep-cause",
@@ -97,8 +97,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "631 min ago",
-   "logAgeSec": 37909
+   "committedAgo": "632 min ago",
+   "logAgeSec": 37936
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -109,7 +109,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "846 min ago",
-   "logAgeSec": 50773
+   "logAgeSec": 50800
   },
   {
    "job": "ws-agent-merge",
@@ -131,7 +131,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "28 hours ago",
-   "logAgeSec": 100462
+   "logAgeSec": 100489
   }
  ]
 }
