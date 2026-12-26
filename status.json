@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-26T01:01:20Z",
+ "updated": "2026-12-26T01:01:41Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0b9c5357",
  "helpers": [
   "Name Probe",
+  "Night Shutdown Windows",
   "Stall Timer Mac",
   "Stall Timer Windows",
   "observer",
@@ -31,7 +32,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6218 min ago",
-   "logAgeSec": 373086
+   "logAgeSec": 373108
   },
   {
    "job": "lf-clip",
@@ -42,7 +43,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "2136 min ago",
-   "logAgeSec": 128167
+   "logAgeSec": 128189
   },
   {
    "job": "lf-gameplay-clip",
@@ -53,7 +54,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "928 min ago",
-   "logAgeSec": 55706
+   "logAgeSec": 55728
   },
   {
    "job": "lf-menu-research",
@@ -64,7 +65,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1909 min ago",
-   "logAgeSec": 114559
+   "logAgeSec": 114581
   },
   {
    "job": "lf-merger",
@@ -75,7 +76,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1005 min ago",
-   "logAgeSec": 60309
+   "logAgeSec": 60331
   },
   {
    "job": "lf-night-clip",
@@ -85,8 +86,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1634 min ago",
-   "logAgeSec": 98093
+   "committedAgo": "1635 min ago",
+   "logAgeSec": 98114
   },
   {
    "job": "win-sleep-cause",
@@ -97,7 +98,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "616 min ago",
-   "logAgeSec": 36970
+   "logAgeSec": 36991
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -108,7 +109,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "830 min ago",
-   "logAgeSec": 49834
+   "logAgeSec": 49855
   },
   {
    "job": "ws-agent-merge",
@@ -130,7 +131,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "28 hours ago",
-   "logAgeSec": 99524
+   "logAgeSec": 99545
   }
  ]
 }
