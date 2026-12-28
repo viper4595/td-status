@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:11:44Z",
+ "updated": "2026-12-28T15:11:59Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "054b8f38",
@@ -21,17 +21,17 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 5,
+   "ageMin": 6,
    "role": "idle",
-   "state": "ALIVE, last seen 5 min ago"
+   "state": "ALIVE, last seen 6 min ago"
   }
  ],
  "jobs": [
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "a9e73554",
    "committedAgo": "6 minutes ago",
-   "logAgeSec": 2
+   "logAgeSec": 4
   },
   {
    "job": "lf-car-concept",
@@ -55,7 +55,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9948 min ago",
-   "logAgeSec": 596911
+   "logAgeSec": 596925
   },
   {
    "job": "lf-clip",
@@ -66,7 +66,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5866 min ago",
-   "logAgeSec": 351992
+   "logAgeSec": 352006
   },
   {
    "job": "lf-gameplay-clip",
@@ -76,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4658 min ago",
-   "logAgeSec": 279531
+   "committedAgo": "4659 min ago",
+   "logAgeSec": 279546
   },
   {
    "job": "lf-menu-research",
@@ -88,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5639 min ago",
-   "logAgeSec": 338384
+   "logAgeSec": 338399
   },
   {
    "job": "lf-merger",
@@ -99,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "3729 min ago",
-   "logAgeSec": 223776
+   "logAgeSec": 223791
   },
   {
    "job": "lf-night-clip",
@@ -110,7 +110,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5365 min ago",
-   "logAgeSec": 321917
+   "logAgeSec": 321932
   },
   {
    "job": "win-sleep-cause",
@@ -121,7 +121,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4346 min ago",
-   "logAgeSec": 260794
+   "logAgeSec": 260809
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -131,8 +131,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4560 min ago",
-   "logAgeSec": 273658
+   "committedAgo": "4561 min ago",
+   "logAgeSec": 273673
   },
   {
    "job": "lf-gem-craft",
@@ -165,7 +165,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 323345
+   "logAgeSec": 323361
   }
  ]
 }
