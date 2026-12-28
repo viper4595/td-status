@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T15:02:17Z",
+ "updated": "2026-12-28T15:02:40Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "4c24a1c4",
+ "main": "98e3c829",
  "helpers": [],
  "kiroSessions": 1,
  "kiroMax": 5,
@@ -33,7 +33,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9939 min ago",
-   "logAgeSec": 596344
+   "logAgeSec": 596366
   },
   {
    "job": "lf-clip",
@@ -44,7 +44,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5857 min ago",
-   "logAgeSec": 351425
+   "logAgeSec": 351447
   },
   {
    "job": "lf-gameplay-clip",
@@ -55,7 +55,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4649 min ago",
-   "logAgeSec": 278964
+   "logAgeSec": 278987
   },
   {
    "job": "lf-menu-research",
@@ -66,7 +66,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5630 min ago",
-   "logAgeSec": 337817
+   "logAgeSec": 337840
   },
   {
    "job": "lf-merger",
@@ -77,7 +77,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "3720 min ago",
-   "logAgeSec": 223209
+   "logAgeSec": 223232
   },
   {
    "job": "lf-night-clip",
@@ -87,8 +87,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5355 min ago",
-   "logAgeSec": 321350
+   "committedAgo": "5356 min ago",
+   "logAgeSec": 321373
   },
   {
    "job": "win-sleep-cause",
@@ -99,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4337 min ago",
-   "logAgeSec": 260227
+   "logAgeSec": 260250
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -110,7 +110,18 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4551 min ago",
-   "logAgeSec": 273091
+   "logAgeSec": 273114
+  },
+  {
+   "job": "lf-camera",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
   },
   {
    "job": "ws-agent-merge",
@@ -132,7 +143,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 322781
+   "logAgeSec": 322803
   }
  ]
 }
