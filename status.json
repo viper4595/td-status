@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:02:38Z",
+ "updated": "2026-12-28T21:02:47Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "25312519",
@@ -21,25 +21,25 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "idle",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 3,
+   "ageMin": 4,
    "role": "working on lf-fort-look (RECEIVED)",
-   "state": "ALIVE, last seen 3 min ago"
+   "state": "ALIVE, last seen 4 min ago"
   }
  ],
  "jobs": [
@@ -52,7 +52,7 @@
    "state": "running",
    "commit": "b6bf32e2",
    "committedAgo": "12 minutes ago",
-   "logAgeSec": 0
+   "logAgeSec": 4
   },
   {
    "job": "lf-camera",
@@ -63,7 +63,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "12 min ago",
-   "logAgeSec": 752
+   "logAgeSec": 762
   },
   {
    "job": "lf-fort-look",
@@ -73,8 +73,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "51 min ago",
-   "logAgeSec": 3114
+   "committedAgo": "52 min ago",
+   "logAgeSec": 3124
   },
   {
    "job": "lf-car-concept",
@@ -85,7 +85,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "10299 min ago",
-   "logAgeSec": 617963
+   "logAgeSec": 617973
   },
   {
    "job": "lf-clip",
@@ -96,7 +96,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6217 min ago",
-   "logAgeSec": 373044
+   "logAgeSec": 373054
   },
   {
    "job": "lf-fort-plots",
@@ -107,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "53 min ago",
-   "logAgeSec": 3222
+   "logAgeSec": 3231
   },
   {
    "job": "lf-gameplay-clip",
@@ -118,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5009 min ago",
-   "logAgeSec": 300584
+   "logAgeSec": 300593
   },
   {
    "job": "lf-gem-craft",
@@ -129,7 +129,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "227 min ago",
-   "logAgeSec": 13635
+   "logAgeSec": 13644
   },
   {
    "job": "lf-gun-unlock",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "190 min ago",
-   "logAgeSec": 11448
+   "logAgeSec": 11457
   },
   {
    "job": "lf-judgement-board",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "114 min ago",
-   "logAgeSec": 6896
+   "committedAgo": "115 min ago",
+   "logAgeSec": 6905
   },
   {
    "job": "lf-menu-research",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5990 min ago",
-   "logAgeSec": 359437
+   "logAgeSec": 359446
   },
   {
    "job": "lf-merger",
@@ -173,7 +173,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4080 min ago",
-   "logAgeSec": 244829
+   "logAgeSec": 244838
   },
   {
    "job": "lf-night-clip",
@@ -184,7 +184,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5716 min ago",
-   "logAgeSec": 342970
+   "logAgeSec": 342980
   },
   {
    "job": "lf-rescue-hint",
@@ -195,7 +195,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "163 min ago",
-   "logAgeSec": 9799
+   "logAgeSec": 9809
   },
   {
    "job": "win-sleep-cause",
@@ -206,7 +206,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4697 min ago",
-   "logAgeSec": 281847
+   "logAgeSec": 281857
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -216,8 +216,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4911 min ago",
-   "logAgeSec": 294711
+   "committedAgo": "4912 min ago",
+   "logAgeSec": 294721
   },
   {
    "job": "lf-merge-all",
@@ -250,7 +250,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 344398
+   "logAgeSec": 344408
   }
  ]
 }
