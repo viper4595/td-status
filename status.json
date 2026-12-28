@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:25:05Z",
+ "updated": "2026-12-28T21:25:41Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "25312519",
@@ -44,17 +44,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-test-tools",
-   "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "b6bf32e2",
-   "committedAgo": "35 minutes ago",
-   "logAgeSec": 889
-  },
-  {
    "job": "lf-fort-look",
    "what": "",
    "stage": "claimed",
@@ -63,7 +52,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "74 min ago",
-   "logAgeSec": 4462
+   "logAgeSec": 4498
+  },
+  {
+   "job": "lf-test-tools",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "b6bf32e2",
+   "committedAgo": "35 minutes ago",
+   "logAgeSec": 925
   },
   {
    "job": "lf-camera",
@@ -74,7 +74,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "35 min ago",
-   "logAgeSec": 2100
+   "logAgeSec": 2136
   },
   {
    "job": "lf-car-concept",
@@ -84,8 +84,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10321 min ago",
-   "logAgeSec": 619311
+   "committedAgo": "10322 min ago",
+   "logAgeSec": 619347
   },
   {
    "job": "lf-clip",
@@ -95,8 +95,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6239 min ago",
-   "logAgeSec": 374392
+   "committedAgo": "6240 min ago",
+   "logAgeSec": 374428
   },
   {
    "job": "lf-fort-plots",
@@ -107,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "76 min ago",
-   "logAgeSec": 4570
+   "logAgeSec": 4605
   },
   {
    "job": "lf-gameplay-clip",
@@ -118,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5032 min ago",
-   "logAgeSec": 301932
+   "logAgeSec": 301967
   },
   {
    "job": "lf-gem-craft",
@@ -128,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "249 min ago",
-   "logAgeSec": 14983
+   "committedAgo": "250 min ago",
+   "logAgeSec": 15018
   },
   {
    "job": "lf-gun-unlock",
@@ -140,7 +140,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "213 min ago",
-   "logAgeSec": 12796
+   "logAgeSec": 12832
   },
   {
    "job": "lf-judgement-board",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "137 min ago",
-   "logAgeSec": 8244
+   "committedAgo": "138 min ago",
+   "logAgeSec": 8280
   },
   {
    "job": "lf-menu-research",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6013 min ago",
-   "logAgeSec": 360785
+   "logAgeSec": 360821
   },
   {
    "job": "lf-merger",
@@ -172,8 +172,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4102 min ago",
-   "logAgeSec": 246177
+   "committedAgo": "4103 min ago",
+   "logAgeSec": 246213
   },
   {
    "job": "lf-night-clip",
@@ -183,8 +183,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5738 min ago",
-   "logAgeSec": 344318
+   "committedAgo": "5739 min ago",
+   "logAgeSec": 344354
   },
   {
    "job": "lf-rescue-hint",
@@ -194,8 +194,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "185 min ago",
-   "logAgeSec": 11147
+   "committedAgo": "186 min ago",
+   "logAgeSec": 11183
   },
   {
    "job": "win-sleep-cause",
@@ -205,8 +205,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4719 min ago",
-   "logAgeSec": 283195
+   "committedAgo": "4720 min ago",
+   "logAgeSec": 283231
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -217,7 +217,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4934 min ago",
-   "logAgeSec": 296059
+   "logAgeSec": 296095
   },
   {
    "job": "lf-merge-all",
@@ -250,7 +250,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 345747
+   "logAgeSec": 345782
   }
  ]
 }
