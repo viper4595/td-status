@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:05:08Z",
+ "updated": "2026-12-28T15:05:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "98e3c829",
@@ -36,6 +36,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-camera",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "98e3c829",
+   "committedAgo": "3 minutes ago",
+   "logAgeSec": 14
+  },
+  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -43,8 +54,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9941 min ago",
-   "logAgeSec": 596514
+   "committedAgo": "9942 min ago",
+   "logAgeSec": 596537
   },
   {
    "job": "lf-clip",
@@ -54,8 +65,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5859 min ago",
-   "logAgeSec": 351595
+   "committedAgo": "5860 min ago",
+   "logAgeSec": 351618
   },
   {
    "job": "lf-gameplay-clip",
@@ -66,7 +77,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4652 min ago",
-   "logAgeSec": 279134
+   "logAgeSec": 279157
   },
   {
    "job": "lf-menu-research",
@@ -77,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5633 min ago",
-   "logAgeSec": 337987
+   "logAgeSec": 338010
   },
   {
    "job": "lf-merger",
@@ -87,8 +98,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "3722 min ago",
-   "logAgeSec": 223379
+   "committedAgo": "3723 min ago",
+   "logAgeSec": 223402
   },
   {
    "job": "lf-night-clip",
@@ -98,8 +109,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5358 min ago",
-   "logAgeSec": 321520
+   "committedAgo": "5359 min ago",
+   "logAgeSec": 321543
   },
   {
    "job": "win-sleep-cause",
@@ -109,8 +120,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4339 min ago",
-   "logAgeSec": 260397
+   "committedAgo": "4340 min ago",
+   "logAgeSec": 260421
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -121,18 +132,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4554 min ago",
-   "logAgeSec": 273261
-  },
-  {
-   "job": "lf-camera",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
+   "logAgeSec": 273285
   },
   {
    "job": "ws-agent-merge",
@@ -154,7 +154,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 322951
+   "logAgeSec": 322973
   }
  ]
 }
