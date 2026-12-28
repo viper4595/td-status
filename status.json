@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T15:29:23Z",
+ "updated": "2026-12-28T15:30:03Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "ab679d21",
+ "main": "ebf49c46",
  "helpers": [
   "Stall Timer Windows",
   "observer"
@@ -44,7 +44,7 @@
    "state": "running",
    "commit": "a9e73554",
    "committedAgo": "24 minutes ago",
-   "logAgeSec": 293
+   "logAgeSec": 333
   },
   {
    "job": "lf-car-concept",
@@ -55,7 +55,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9966 min ago",
-   "logAgeSec": 597970
+   "logAgeSec": 598009
   },
   {
    "job": "lf-clip",
@@ -66,7 +66,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5884 min ago",
-   "logAgeSec": 353051
+   "logAgeSec": 353090
   },
   {
    "job": "lf-gameplay-clip",
@@ -76,8 +76,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4676 min ago",
-   "logAgeSec": 280590
+   "committedAgo": "4677 min ago",
+   "logAgeSec": 280629
   },
   {
    "job": "lf-menu-research",
@@ -87,8 +87,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5657 min ago",
-   "logAgeSec": 339443
+   "committedAgo": "5658 min ago",
+   "logAgeSec": 339482
   },
   {
    "job": "lf-merger",
@@ -99,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "3747 min ago",
-   "logAgeSec": 224835
+   "logAgeSec": 224874
   },
   {
    "job": "lf-night-clip",
@@ -109,8 +109,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5382 min ago",
-   "logAgeSec": 322976
+   "committedAgo": "5383 min ago",
+   "logAgeSec": 323015
   },
   {
    "job": "win-sleep-cause",
@@ -121,7 +121,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4364 min ago",
-   "logAgeSec": 261853
+   "logAgeSec": 261892
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -131,8 +131,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4578 min ago",
-   "logAgeSec": 274717
+   "committedAgo": "4579 min ago",
+   "logAgeSec": 274756
   },
   {
    "job": "lf-gem-craft",
@@ -147,6 +147,28 @@
   },
   {
    "job": "lf-gun-unlock",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-judgement-board",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-rescue-hint",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -176,7 +198,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 324406
+   "logAgeSec": 324445
   }
  ]
 }
