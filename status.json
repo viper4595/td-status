@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:08:23Z",
+ "updated": "2026-12-28T16:08:55Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0d8e7496",
@@ -9,7 +9,7 @@
  ],
  "kiroSessions": 0,
  "kiroMax": 5,
- "ideCredits": 4955,
+ "ideCredits": 4956,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -36,17 +36,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-camera",
-   "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "5b5d9791",
-   "committedAgo": "11 seconds ago",
-   "logAgeSec": 10
-  },
-  {
    "job": "lf-car-concept",
    "what": "",
    "stage": "working",
@@ -55,7 +44,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "10005 min ago",
-   "logAgeSec": 600308
+   "logAgeSec": 600341
   },
   {
    "job": "lf-clip",
@@ -66,7 +55,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5923 min ago",
-   "logAgeSec": 355389
+   "logAgeSec": 355422
   },
   {
    "job": "lf-gameplay-clip",
@@ -76,8 +65,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4715 min ago",
-   "logAgeSec": 282929
+   "committedAgo": "4716 min ago",
+   "logAgeSec": 282961
   },
   {
    "job": "lf-menu-research",
@@ -88,7 +77,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5696 min ago",
-   "logAgeSec": 341782
+   "logAgeSec": 341815
   },
   {
    "job": "lf-merger",
@@ -99,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "3786 min ago",
-   "logAgeSec": 227174
+   "logAgeSec": 227207
   },
   {
    "job": "lf-night-clip",
@@ -109,8 +98,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5421 min ago",
-   "logAgeSec": 325315
+   "committedAgo": "5422 min ago",
+   "logAgeSec": 325348
   },
   {
    "job": "win-sleep-cause",
@@ -121,7 +110,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4403 min ago",
-   "logAgeSec": 264192
+   "logAgeSec": 264225
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -131,8 +120,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4617 min ago",
-   "logAgeSec": 277056
+   "committedAgo": "4618 min ago",
+   "logAgeSec": 277089
   },
   {
    "job": "lf-fort-plots",
@@ -220,7 +209,18 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 326745
+   "logAgeSec": 326778
+  },
+  {
+   "job": "lf-camera",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker (not in the room)",
+   "state": "done",
+   "commit": "e7c84bba",
+   "committedAgo": "22 seconds ago",
+   "logAgeSec": 22
   }
  ]
 }
