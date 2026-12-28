@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:19:05Z",
+ "updated": "2026-12-28T16:19:42Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "720a1d14",
@@ -9,7 +9,7 @@
  ],
  "kiroSessions": 3,
  "kiroMax": 5,
- "ideCredits": 4978,
+ "ideCredits": 4980,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -21,25 +21,25 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Model Art",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -57,13 +57,13 @@
   {
    "job": "lf-fort-look",
    "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
+   "stage": "claimed",
+   "progress": 0.1,
    "owner": "worker (not in the room) running",
    "state": "running",
-   "commit": "720a1d14",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 13
+   "commit": "69acd0b0",
+   "committedAgo": "28 seconds ago",
+   "logAgeSec": 27
   },
   {
    "job": "lf-camera",
@@ -73,8 +73,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "10 min ago",
-   "logAgeSec": 633
+   "committedAgo": "11 min ago",
+   "logAgeSec": 670
   },
   {
    "job": "lf-car-concept",
@@ -84,8 +84,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10015 min ago",
-   "logAgeSec": 600951
+   "committedAgo": "10016 min ago",
+   "logAgeSec": 600988
   },
   {
    "job": "lf-clip",
@@ -95,8 +95,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5933 min ago",
-   "logAgeSec": 356032
+   "committedAgo": "5934 min ago",
+   "logAgeSec": 356069
   },
   {
    "job": "lf-gameplay-clip",
@@ -107,7 +107,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4726 min ago",
-   "logAgeSec": 283571
+   "logAgeSec": 283608
   },
   {
    "job": "lf-menu-research",
@@ -118,7 +118,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5707 min ago",
-   "logAgeSec": 342424
+   "logAgeSec": 342461
   },
   {
    "job": "lf-merger",
@@ -128,8 +128,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "3796 min ago",
-   "logAgeSec": 227817
+   "committedAgo": "3797 min ago",
+   "logAgeSec": 227853
   },
   {
    "job": "lf-night-clip",
@@ -139,8 +139,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5432 min ago",
-   "logAgeSec": 325958
+   "committedAgo": "5433 min ago",
+   "logAgeSec": 325994
   },
   {
    "job": "win-sleep-cause",
@@ -150,8 +150,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "4413 min ago",
-   "logAgeSec": 264835
+   "committedAgo": "4414 min ago",
+   "logAgeSec": 264871
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -162,7 +162,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "4628 min ago",
-   "logAgeSec": 277699
+   "logAgeSec": 277735
   },
   {
    "job": "lf-fort-plots",
@@ -228,7 +228,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "4 days ago",
-   "logAgeSec": 327386
+   "logAgeSec": 327423
   }
  ]
 }
