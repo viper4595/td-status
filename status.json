@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:51:33Z",
+ "updated": "2026-12-29T15:52:00Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "788a1697",
@@ -11,7 +11,7 @@
  ],
  "kiroSessions": 5,
  "kiroMax": 5,
- "ideCredits": 5265,
+ "ideCredits": 5266,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -31,17 +31,17 @@
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "working on lf-slice-fights (RECEIVED)",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 1,
+   "ageMin": 2,
    "role": "idle",
-   "state": "ALIVE, last seen 1 min ago"
+   "state": "ALIVE, last seen 2 min ago"
   },
   {
    "who": "Windows Model Art Default",
@@ -70,6 +70,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-slice-heap",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room) running",
+   "state": "running",
+   "commit": "788a1697",
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 277
+  },
+  {
    "job": "lf-fort-look",
    "what": "",
    "stage": "claimed",
@@ -77,8 +88,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "1180 min ago",
-   "logAgeSec": 70850
+   "committedAgo": "1181 min ago",
+   "logAgeSec": 70877
   },
   {
    "job": "lf-slice-fights",
@@ -88,8 +99,8 @@
    "owner": "Windows Gameplay Default",
    "state": "running",
    "commit": "",
-   "committedAgo": "1 min ago",
-   "logAgeSec": 97
+   "committedAgo": "2 min ago",
+   "logAgeSec": 124
   },
   {
    "job": "lf-car-concept",
@@ -100,7 +111,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11428 min ago",
-   "logAgeSec": 685698
+   "logAgeSec": 685725
   },
   {
    "job": "lf-clip",
@@ -111,7 +122,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7346 min ago",
-   "logAgeSec": 440779
+   "logAgeSec": 440806
   },
   {
    "job": "lf-fort-plots",
@@ -121,8 +132,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1182 min ago",
-   "logAgeSec": 70957
+   "committedAgo": "1183 min ago",
+   "logAgeSec": 70984
   },
   {
    "job": "lf-gameplay-clip",
@@ -132,8 +143,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6138 min ago",
-   "logAgeSec": 368319
+   "committedAgo": "6139 min ago",
+   "logAgeSec": 368346
   },
   {
    "job": "lf-judgement-board",
@@ -143,8 +154,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1243 min ago",
-   "logAgeSec": 74631
+   "committedAgo": "1244 min ago",
+   "logAgeSec": 74658
   },
   {
    "job": "lf-menu-research",
@@ -155,7 +166,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7119 min ago",
-   "logAgeSec": 427172
+   "logAgeSec": 427199
   },
   {
    "job": "lf-merge-all",
@@ -165,8 +176,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "959 min ago",
-   "logAgeSec": 57578
+   "committedAgo": "960 min ago",
+   "logAgeSec": 57605
   },
   {
    "job": "lf-merger",
@@ -177,7 +188,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5209 min ago",
-   "logAgeSec": 312564
+   "logAgeSec": 312591
   },
   {
    "job": "lf-night-clip",
@@ -188,7 +199,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6845 min ago",
-   "logAgeSec": 410705
+   "logAgeSec": 410732
   },
   {
    "job": "lf-test-tools",
@@ -198,8 +209,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1093 min ago",
-   "logAgeSec": 65620
+   "committedAgo": "1094 min ago",
+   "logAgeSec": 65647
   },
   {
    "job": "win-sleep-cause",
@@ -210,7 +221,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5826 min ago",
-   "logAgeSec": 349582
+   "logAgeSec": 349609
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -220,8 +231,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6040 min ago",
-   "logAgeSec": 362446
+   "committedAgo": "6041 min ago",
+   "logAgeSec": 362473
   },
   {
    "job": "lf-slice-README",
@@ -236,17 +247,6 @@
   },
   {
    "job": "lf-slice-flow",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-slice-heap",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -287,7 +287,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "5 days ago",
-   "logAgeSec": 412134
+   "logAgeSec": 412161
   }
  ]
 }
