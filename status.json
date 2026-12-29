@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:41:25Z",
+ "updated": "2026-12-29T18:42:01Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "beb611c1",
@@ -23,57 +23,57 @@
    "who": "Mac Gameplay Default",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on lf-slice-heap (RECEIVED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Mac Model Art Default",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows Model Art Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   },
   {
    "who": "Windows UI Systems Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 4,
+   "ageMin": 5,
    "role": "idle",
-   "state": "ALIVE, last seen 4 min ago"
+   "state": "ALIVE, last seen 5 min ago"
   }
  ],
  "jobs": [
@@ -85,8 +85,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "1cce7e8d",
-   "committedAgo": "4 minutes ago",
-   "logAgeSec": 239
+   "committedAgo": "5 minutes ago",
+   "logAgeSec": 275
   },
   {
    "job": "lf-armies-trial",
@@ -96,8 +96,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 832
+   "committedAgo": "14 min ago",
+   "logAgeSec": 868
   },
   {
    "job": "lf-content-zombie",
@@ -108,7 +108,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "5 min ago",
-   "logAgeSec": 302
+   "logAgeSec": 338
   },
   {
    "job": "lf-light-hud",
@@ -118,8 +118,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 745
+   "committedAgo": "13 min ago",
+   "logAgeSec": 781
   },
   {
    "job": "lf-hold-trial",
@@ -129,8 +129,8 @@
    "owner": "Windows Gameplay Default",
    "state": "running",
    "commit": "",
-   "committedAgo": "103 min ago",
-   "logAgeSec": 6233
+   "committedAgo": "104 min ago",
+   "logAgeSec": 6268
   },
   {
    "job": "lf-slice-heap",
@@ -140,8 +140,8 @@
    "owner": "Mac Gameplay Default",
    "state": "running",
    "commit": "",
-   "committedAgo": "112 min ago",
-   "logAgeSec": 6753
+   "committedAgo": "113 min ago",
+   "logAgeSec": 6788
   },
   {
    "job": "lf-car-concept",
@@ -152,7 +152,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11598 min ago",
-   "logAgeSec": 695890
+   "logAgeSec": 695926
   },
   {
    "job": "lf-clip",
@@ -163,7 +163,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7516 min ago",
-   "logAgeSec": 450971
+   "logAgeSec": 451007
   },
   {
    "job": "lf-content-street",
@@ -173,8 +173,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "60 min ago",
-   "logAgeSec": 3655
+   "committedAgo": "61 min ago",
+   "logAgeSec": 3691
   },
   {
    "job": "lf-counter-clarity",
@@ -184,8 +184,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "80 min ago",
-   "logAgeSec": 4840
+   "committedAgo": "81 min ago",
+   "logAgeSec": 4876
   },
   {
    "job": "lf-gameplay-clip",
@@ -195,8 +195,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6308 min ago",
-   "logAgeSec": 378510
+   "committedAgo": "6309 min ago",
+   "logAgeSec": 378546
   },
   {
    "job": "lf-menu-research",
@@ -207,7 +207,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7289 min ago",
-   "logAgeSec": 437363
+   "logAgeSec": 437399
   },
   {
    "job": "lf-merger",
@@ -218,7 +218,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5379 min ago",
-   "logAgeSec": 322755
+   "logAgeSec": 322791
   },
   {
    "job": "lf-night-clip",
@@ -228,8 +228,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7014 min ago",
-   "logAgeSec": 420896
+   "committedAgo": "7015 min ago",
+   "logAgeSec": 420932
   },
   {
    "job": "lf-vfx-spread",
@@ -239,8 +239,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "79 min ago",
-   "logAgeSec": 4797
+   "committedAgo": "80 min ago",
+   "logAgeSec": 4832
   },
   {
    "job": "win-sleep-cause",
@@ -251,7 +251,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5996 min ago",
-   "logAgeSec": 359774
+   "logAgeSec": 359809
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -261,8 +261,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6210 min ago",
-   "logAgeSec": 372638
+   "committedAgo": "6211 min ago",
+   "logAgeSec": 372674
   },
   {
    "job": "lf-content-gun",
@@ -372,7 +372,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "5 days ago",
-   "logAgeSec": 422325
+   "logAgeSec": 422361
   }
  ]
 }
