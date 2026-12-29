@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:48:35Z",
+ "updated": "2026-12-29T15:49:00Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "788a1697",
@@ -23,25 +23,25 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Model Art Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows UI Systems",
@@ -55,9 +55,9 @@
    "who": "Windows UI Systems Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -69,8 +69,8 @@
    "owner": "Windows UI Systems",
    "state": "running",
    "commit": "",
-   "committedAgo": "1177 min ago",
-   "logAgeSec": 70672
+   "committedAgo": "1178 min ago",
+   "logAgeSec": 70697
   },
   {
    "job": "lf-car-concept",
@@ -81,7 +81,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "11425 min ago",
-   "logAgeSec": 685521
+   "logAgeSec": 685546
   },
   {
    "job": "lf-clip",
@@ -92,7 +92,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7343 min ago",
-   "logAgeSec": 440602
+   "logAgeSec": 440627
   },
   {
    "job": "lf-fort-plots",
@@ -102,8 +102,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1179 min ago",
-   "logAgeSec": 70779
+   "committedAgo": "1180 min ago",
+   "logAgeSec": 70804
   },
   {
    "job": "lf-gameplay-clip",
@@ -113,8 +113,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6135 min ago",
-   "logAgeSec": 368141
+   "committedAgo": "6136 min ago",
+   "logAgeSec": 368166
   },
   {
    "job": "lf-judgement-board",
@@ -124,8 +124,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1240 min ago",
-   "logAgeSec": 74453
+   "committedAgo": "1241 min ago",
+   "logAgeSec": 74478
   },
   {
    "job": "lf-menu-research",
@@ -136,7 +136,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7116 min ago",
-   "logAgeSec": 426994
+   "logAgeSec": 427019
   },
   {
    "job": "lf-merge-all",
@@ -146,8 +146,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "956 min ago",
-   "logAgeSec": 57400
+   "committedAgo": "957 min ago",
+   "logAgeSec": 57425
   },
   {
    "job": "lf-merger",
@@ -158,7 +158,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5206 min ago",
-   "logAgeSec": 312386
+   "logAgeSec": 312411
   },
   {
    "job": "lf-night-clip",
@@ -169,7 +169,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6842 min ago",
-   "logAgeSec": 410527
+   "logAgeSec": 410552
   },
   {
    "job": "lf-test-tools",
@@ -179,8 +179,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1090 min ago",
-   "logAgeSec": 65442
+   "committedAgo": "1091 min ago",
+   "logAgeSec": 65467
   },
   {
    "job": "win-sleep-cause",
@@ -191,7 +191,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "5823 min ago",
-   "logAgeSec": 349404
+   "logAgeSec": 349430
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -201,8 +201,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6037 min ago",
-   "logAgeSec": 362268
+   "committedAgo": "6038 min ago",
+   "logAgeSec": 362294
   },
   {
    "job": "lf-slice-README",
@@ -279,7 +279,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "5 days ago",
-   "logAgeSec": 411957
+   "logAgeSec": 411982
   }
  ]
 }
