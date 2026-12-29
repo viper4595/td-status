@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:16:35Z",
+ "updated": "2026-12-29T19:17:17Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "beb611c1",
@@ -23,57 +23,57 @@
    "who": "Mac Gameplay Default",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "working on lf-slice-heap (RECEIVED)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Mac Model Art Default",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows Model Art Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   },
   {
    "who": "Windows UI Systems Default",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 11,
+   "ageMin": 12,
    "role": "idle",
-   "state": "ALIVE, last seen 11 min ago"
+   "state": "ALIVE, last seen 12 min ago"
   }
  ],
  "jobs": [
@@ -85,8 +85,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "c0593e0e",
-   "committedAgo": "3 minutes ago",
-   "logAgeSec": 207
+   "committedAgo": "4 minutes ago",
+   "logAgeSec": 249
   },
   {
    "job": "lf-hold-trial",
@@ -97,7 +97,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "139 min ago",
-   "logAgeSec": 8343
+   "logAgeSec": 8385
   },
   {
    "job": "lf-slice-heap",
@@ -107,8 +107,8 @@
    "owner": "Mac Gameplay Default",
    "state": "running",
    "commit": "",
-   "committedAgo": "147 min ago",
-   "logAgeSec": 8863
+   "committedAgo": "148 min ago",
+   "logAgeSec": 8905
   },
   {
    "job": "lf-armies-trial",
@@ -118,8 +118,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "19 min ago",
-   "logAgeSec": 1185
+   "committedAgo": "20 min ago",
+   "logAgeSec": 1227
   },
   {
    "job": "lf-car-concept",
@@ -129,8 +129,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "11633 min ago",
-   "logAgeSec": 698001
+   "committedAgo": "11634 min ago",
+   "logAgeSec": 698042
   },
   {
    "job": "lf-clip",
@@ -140,8 +140,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7551 min ago",
-   "logAgeSec": 453082
+   "committedAgo": "7552 min ago",
+   "logAgeSec": 453124
   },
   {
    "job": "lf-content-street",
@@ -152,7 +152,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "96 min ago",
-   "logAgeSec": 5766
+   "logAgeSec": 5808
   },
   {
    "job": "lf-content-zombie",
@@ -162,8 +162,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "21 min ago",
-   "logAgeSec": 1278
+   "committedAgo": "22 min ago",
+   "logAgeSec": 1320
   },
   {
    "job": "lf-counter-clarity",
@@ -173,8 +173,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "115 min ago",
-   "logAgeSec": 6951
+   "committedAgo": "116 min ago",
+   "logAgeSec": 6993
   },
   {
    "job": "lf-gameplay-clip",
@@ -184,8 +184,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6343 min ago",
-   "logAgeSec": 380621
+   "committedAgo": "6344 min ago",
+   "logAgeSec": 380663
   },
   {
    "job": "lf-gun-arm",
@@ -196,7 +196,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "18 min ago",
-   "logAgeSec": 1085
+   "logAgeSec": 1127
   },
   {
    "job": "lf-light-hud",
@@ -206,8 +206,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "47 min ago",
-   "logAgeSec": 2856
+   "committedAgo": "48 min ago",
+   "logAgeSec": 2898
   },
   {
    "job": "lf-menu-research",
@@ -217,8 +217,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7324 min ago",
-   "logAgeSec": 439474
+   "committedAgo": "7325 min ago",
+   "logAgeSec": 439516
   },
   {
    "job": "lf-merger",
@@ -228,8 +228,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "5414 min ago",
-   "logAgeSec": 324866
+   "committedAgo": "5415 min ago",
+   "logAgeSec": 324908
   },
   {
    "job": "lf-night-clip",
@@ -240,7 +240,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7050 min ago",
-   "logAgeSec": 423007
+   "logAgeSec": 423049
   },
   {
    "job": "lf-plasma-stance",
@@ -250,8 +250,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "16 min ago",
-   "logAgeSec": 980
+   "committedAgo": "17 min ago",
+   "logAgeSec": 1022
   },
   {
    "job": "win-sleep-cause",
@@ -261,8 +261,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6031 min ago",
-   "logAgeSec": 361884
+   "committedAgo": "6032 min ago",
+   "logAgeSec": 361926
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -272,8 +272,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6245 min ago",
-   "logAgeSec": 374748
+   "committedAgo": "6246 min ago",
+   "logAgeSec": 374790
   },
   {
    "job": "lf-content-gun",
@@ -372,7 +372,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "5 days ago",
-   "logAgeSec": 424434
+   "logAgeSec": 424476
   }
  ]
 }
