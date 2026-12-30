@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:36:14Z",
+ "updated": "2026-12-30T14:36:33Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "46e12389",
@@ -24,9 +24,9 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   },
   {
    "who": "Windows Gameplay Default",
@@ -40,9 +40,9 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "idle",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
@@ -54,8 +54,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12792 min ago",
-   "logAgeSec": 767579
+   "committedAgo": "12793 min ago",
+   "logAgeSec": 767598
   },
   {
    "job": "lf-clip",
@@ -66,7 +66,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8711 min ago",
-   "logAgeSec": 522660
+   "logAgeSec": 522679
   },
   {
    "job": "lf-gameplay-clip",
@@ -77,7 +77,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7503 min ago",
-   "logAgeSec": 450199
+   "logAgeSec": 450218
   },
   {
    "job": "lf-menu-research",
@@ -88,7 +88,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8484 min ago",
-   "logAgeSec": 509052
+   "logAgeSec": 509071
   },
   {
    "job": "lf-merger",
@@ -99,7 +99,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6574 min ago",
-   "logAgeSec": 394444
+   "logAgeSec": 394463
   },
   {
    "job": "lf-night-clip",
@@ -109,8 +109,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8209 min ago",
-   "logAgeSec": 492585
+   "committedAgo": "8210 min ago",
+   "logAgeSec": 492604
   },
   {
    "job": "lf-vfx-spread",
@@ -121,7 +121,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "904 min ago",
-   "logAgeSec": 54275
+   "logAgeSec": 54294
   },
   {
    "job": "win-sleep-cause",
@@ -132,7 +132,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7191 min ago",
-   "logAgeSec": 431462
+   "logAgeSec": 431481
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -143,7 +143,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7405 min ago",
-   "logAgeSec": 444326
+   "logAgeSec": 444345
   },
   {
    "job": "lf-area-forest",
@@ -330,7 +330,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "6 days ago",
-   "logAgeSec": 494014
+   "logAgeSec": 494033
   }
  ]
 }
