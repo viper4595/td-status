@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:44:25Z",
+ "updated": "2026-12-30T19:44:39Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "f2a987ed",
@@ -48,17 +48,17 @@
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 146,
+   "ageMin": 147,
    "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
+   "state": "SILENT, last seen 147 min ago"
   },
   {
    "who": "Mac UI Systems 2",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 146,
+   "ageMin": 147,
    "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
+   "state": "SILENT, last seen 147 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -72,9 +72,9 @@
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 1211,
+   "ageMin": 1212,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "SILENT, last seen 1211 min ago"
+   "state": "SILENT, last seen 1212 min ago"
   },
   {
    "who": "Windows Manager",
@@ -103,17 +103,6 @@
  ],
  "jobs": [
   {
-   "job": "lf-street-sluice",
-   "what": "",
-   "stage": "working",
-   "progress": 0.5,
-   "owner": "worker",
-   "state": "running",
-   "commit": "",
-   "committedAgo": "14 min ago",
-   "logAgeSec": 887
-  },
-  {
    "job": "lf-fort-round",
    "what": "",
    "stage": "working",
@@ -122,7 +111,7 @@
    "state": "idle",
    "commit": "6ae06dd4",
    "committedAgo": "4 hours ago",
-   "logAgeSec": 12611
+   "logAgeSec": 12625
   },
   {
    "job": "lf-car-concept",
@@ -133,7 +122,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "13101 min ago",
-   "logAgeSec": 786070
+   "logAgeSec": 786084
   },
   {
    "job": "lf-clip",
@@ -144,7 +133,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9019 min ago",
-   "logAgeSec": 541151
+   "logAgeSec": 541165
   },
   {
    "job": "lf-gameplay-clip",
@@ -155,7 +144,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7811 min ago",
-   "logAgeSec": 468690
+   "logAgeSec": 468704
   },
   {
    "job": "lf-menu-research",
@@ -166,7 +155,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8792 min ago",
-   "logAgeSec": 527543
+   "logAgeSec": 527557
   },
   {
    "job": "lf-merger",
@@ -177,7 +166,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "6882 min ago",
-   "logAgeSec": 412935
+   "logAgeSec": 412949
   },
   {
    "job": "lf-night-clip",
@@ -187,8 +176,19 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8517 min ago",
-   "logAgeSec": 511076
+   "committedAgo": "8518 min ago",
+   "logAgeSec": 511090
+  },
+  {
+   "job": "lf-street-sluice",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "idle",
+   "commit": "",
+   "committedAgo": "15 min ago",
+   "logAgeSec": 901
   },
   {
    "job": "lf-street-tram",
@@ -199,7 +199,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1161
+   "logAgeSec": 1175
   },
   {
    "job": "lf-vfx-spread",
@@ -209,8 +209,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1212 min ago",
-   "logAgeSec": 72766
+   "committedAgo": "1213 min ago",
+   "logAgeSec": 72780
   },
   {
    "job": "lf-zombie-splitter",
@@ -221,7 +221,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "22 min ago",
-   "logAgeSec": 1327
+   "logAgeSec": 1342
   },
   {
    "job": "win-sleep-cause",
@@ -232,7 +232,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7499 min ago",
-   "logAgeSec": 449953
+   "logAgeSec": 449968
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -243,7 +243,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7713 min ago",
-   "logAgeSec": 462817
+   "logAgeSec": 462832
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -430,7 +430,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "6 days ago",
-   "logAgeSec": 512504
+   "logAgeSec": 512518
   }
  ]
 }
