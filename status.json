@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:40:43Z",
+ "updated": "2026-12-30T20:41:27Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "dcdf1473",
@@ -95,6 +95,17 @@
  ],
  "jobs": [
   {
+   "job": "lf-battle-mode-ingame",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "0 min ago",
+   "logAgeSec": 40
+  },
+  {
    "job": "lf-fort-round",
    "what": "",
    "stage": "working",
@@ -103,7 +114,7 @@
    "state": "idle",
    "commit": "6ae06dd4",
    "committedAgo": "4 hours ago",
-   "logAgeSec": 15990
+   "logAgeSec": 16033
   },
   {
    "job": "lf-car-concept",
@@ -113,8 +124,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "13157 min ago",
-   "logAgeSec": 789448
+   "committedAgo": "13158 min ago",
+   "logAgeSec": 789492
   },
   {
    "job": "lf-clip",
@@ -124,8 +135,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9075 min ago",
-   "logAgeSec": 544530
+   "committedAgo": "9076 min ago",
+   "logAgeSec": 544573
   },
   {
    "job": "lf-gameplay-clip",
@@ -135,8 +146,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7867 min ago",
-   "logAgeSec": 472069
+   "committedAgo": "7868 min ago",
+   "logAgeSec": 472112
   },
   {
    "job": "lf-menu-research",
@@ -146,8 +157,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8848 min ago",
-   "logAgeSec": 530922
+   "committedAgo": "8849 min ago",
+   "logAgeSec": 530965
   },
   {
    "job": "lf-merger",
@@ -157,8 +168,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6938 min ago",
-   "logAgeSec": 416314
+   "committedAgo": "6939 min ago",
+   "logAgeSec": 416357
   },
   {
    "job": "lf-night-clip",
@@ -169,7 +180,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8574 min ago",
-   "logAgeSec": 514455
+   "logAgeSec": 514498
   },
   {
    "job": "lf-vfx-spread",
@@ -180,7 +191,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "1269 min ago",
-   "logAgeSec": 76145
+   "logAgeSec": 76188
   },
   {
    "job": "lf-win-review",
@@ -191,7 +202,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "19 min ago",
-   "logAgeSec": 1143
+   "logAgeSec": 1186
   },
   {
    "job": "win-sleep-cause",
@@ -201,8 +212,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7555 min ago",
-   "logAgeSec": 453332
+   "committedAgo": "7556 min ago",
+   "logAgeSec": 453375
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -212,8 +223,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7769 min ago",
-   "logAgeSec": 466196
+   "committedAgo": "7770 min ago",
+   "logAgeSec": 466239
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -250,17 +261,6 @@
   },
   {
    "job": "lf-arena-stadium",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-battle-mode-ingame",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -389,7 +389,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "6 days ago",
-   "logAgeSec": 515883
+   "logAgeSec": 515926
   }
  ]
 }
