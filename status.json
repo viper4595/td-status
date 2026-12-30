@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T14:55:47Z",
+ "updated": "2026-12-30T14:56:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "e9ae6a66",
+ "main": "8ff7ccfd",
  "helpers": [
   "Night Shutdown Mac",
   "Night Shutdown Windows",
@@ -24,49 +24,49 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac Gameplay Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac UI Systems",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Mac UI Systems Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows Gameplay Default",
@@ -80,33 +80,33 @@
    "who": "Windows Gameplay Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "idle",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows UI Systems",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 12,
+   "ageMin": 13,
    "role": "idle",
-   "state": "ALIVE, last seen 12 min ago"
+   "state": "ALIVE, last seen 13 min ago"
   },
   {
    "who": "Windows UI Systems Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 18,
+   "ageMin": 19,
    "role": "idle",
-   "state": "ALIVE, last seen 18 min ago"
+   "state": "ALIVE, last seen 19 min ago"
   }
  ],
  "jobs": [
@@ -118,8 +118,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "5844a2ec",
-   "committedAgo": "7 minutes ago",
-   "logAgeSec": 9
+   "committedAgo": "8 minutes ago",
+   "logAgeSec": 11
   },
   {
    "job": "lf-light-ui-all",
@@ -130,7 +130,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "3 min ago",
-   "logAgeSec": 188
+   "logAgeSec": 232
   },
   {
    "job": "lf-story-radio",
@@ -140,8 +140,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "8 min ago",
-   "logAgeSec": 498
+   "committedAgo": "9 min ago",
+   "logAgeSec": 542
   },
   {
    "job": "lf-street-sluice",
@@ -151,8 +151,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 803
+   "committedAgo": "14 min ago",
+   "logAgeSec": 848
   },
   {
    "job": "lf-car-concept",
@@ -162,8 +162,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12812 min ago",
-   "logAgeSec": 768752
+   "committedAgo": "12813 min ago",
+   "logAgeSec": 768796
   },
   {
    "job": "lf-clip",
@@ -173,8 +173,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8730 min ago",
-   "logAgeSec": 523833
+   "committedAgo": "8731 min ago",
+   "logAgeSec": 523877
   },
   {
    "job": "lf-gameplay-clip",
@@ -184,8 +184,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7522 min ago",
-   "logAgeSec": 451372
+   "committedAgo": "7523 min ago",
+   "logAgeSec": 451416
   },
   {
    "job": "lf-menu-research",
@@ -195,8 +195,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8503 min ago",
-   "logAgeSec": 510225
+   "committedAgo": "8504 min ago",
+   "logAgeSec": 510269
   },
   {
    "job": "lf-merger",
@@ -206,8 +206,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6593 min ago",
-   "logAgeSec": 395617
+   "committedAgo": "6594 min ago",
+   "logAgeSec": 395661
   },
   {
    "job": "lf-night-clip",
@@ -217,8 +217,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8229 min ago",
-   "logAgeSec": 493758
+   "committedAgo": "8230 min ago",
+   "logAgeSec": 493802
   },
   {
    "job": "lf-vfx-spread",
@@ -229,7 +229,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "924 min ago",
-   "logAgeSec": 55448
+   "logAgeSec": 55493
   },
   {
    "job": "win-sleep-cause",
@@ -239,8 +239,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7210 min ago",
-   "logAgeSec": 432635
+   "committedAgo": "7211 min ago",
+   "logAgeSec": 432680
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -250,8 +250,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7424 min ago",
-   "logAgeSec": 445499
+   "committedAgo": "7425 min ago",
+   "logAgeSec": 445544
   },
   {
    "job": "lf-area-forest",
@@ -386,6 +386,17 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-threejs-car",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "lf-win-review",
    "what": "",
    "stage": "queued",
@@ -416,7 +427,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "6 days ago",
-   "logAgeSec": 495186
+   "logAgeSec": 495230
   }
  ]
 }
