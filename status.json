@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:31:58Z",
+ "updated": "2026-12-30T15:32:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "b1df613b",
@@ -32,9 +32,9 @@
    "who": "Mac Gameplay Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 48,
+   "ageMin": 49,
    "role": "idle",
-   "state": "SILENT, last seen 48 min ago"
+   "state": "SILENT, last seen 49 min ago"
   },
   {
    "who": "Mac Manager",
@@ -64,9 +64,9 @@
    "who": "Mac UI Systems Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 48,
+   "ageMin": 49,
    "role": "idle",
-   "state": "SILENT, last seen 48 min ago"
+   "state": "SILENT, last seen 49 min ago"
   },
   {
    "who": "Windows Gameplay",
@@ -88,9 +88,9 @@
    "who": "Windows Gameplay Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   },
   {
    "who": "Windows Manager",
@@ -120,9 +120,9 @@
    "who": "Windows UI Systems Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 54,
+   "ageMin": 55,
    "role": "idle",
-   "state": "SILENT, last seen 54 min ago"
+   "state": "SILENT, last seen 55 min ago"
   }
  ],
  "jobs": [
@@ -134,7 +134,7 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "d88be678",
-   "committedAgo": "5 minutes ago",
+   "committedAgo": "6 minutes ago",
    "logAgeSec": 0
   },
   {
@@ -146,7 +146,7 @@
    "state": "running",
    "commit": "5186805a",
    "committedAgo": "25 minutes ago",
-   "logAgeSec": 14
+   "logAgeSec": 7
   },
   {
    "job": "lf-light-ui-all",
@@ -157,7 +157,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "1 min ago",
-   "logAgeSec": 73
+   "logAgeSec": 107
   },
   {
    "job": "lf-story-radio",
@@ -168,7 +168,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "13 min ago",
-   "logAgeSec": 793
+   "logAgeSec": 827
   },
   {
    "job": "lf-car-concept",
@@ -178,8 +178,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "12848 min ago",
-   "logAgeSec": 770922
+   "committedAgo": "12849 min ago",
+   "logAgeSec": 770956
   },
   {
    "job": "lf-clip",
@@ -189,8 +189,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8766 min ago",
-   "logAgeSec": 526003
+   "committedAgo": "8767 min ago",
+   "logAgeSec": 526037
   },
   {
    "job": "lf-gameplay-clip",
@@ -201,7 +201,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7559 min ago",
-   "logAgeSec": 453542
+   "logAgeSec": 453576
   },
   {
    "job": "lf-menu-research",
@@ -211,8 +211,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8539 min ago",
-   "logAgeSec": 512395
+   "committedAgo": "8540 min ago",
+   "logAgeSec": 512429
   },
   {
    "job": "lf-merger",
@@ -222,8 +222,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "6629 min ago",
-   "logAgeSec": 397787
+   "committedAgo": "6630 min ago",
+   "logAgeSec": 397821
   },
   {
    "job": "lf-night-clip",
@@ -233,8 +233,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8265 min ago",
-   "logAgeSec": 495928
+   "committedAgo": "8266 min ago",
+   "logAgeSec": 495962
   },
   {
    "job": "lf-street-sluice",
@@ -245,7 +245,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "31 min ago",
-   "logAgeSec": 1866
+   "logAgeSec": 1900
   },
   {
    "job": "lf-vfx-spread",
@@ -256,7 +256,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "960 min ago",
-   "logAgeSec": 57618
+   "logAgeSec": 57652
   },
   {
    "job": "win-sleep-cause",
@@ -266,8 +266,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7246 min ago",
-   "logAgeSec": 434805
+   "committedAgo": "7247 min ago",
+   "logAgeSec": 434840
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -278,7 +278,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "7461 min ago",
-   "logAgeSec": 447669
+   "logAgeSec": 447704
   },
   {
    "job": "lf-area-forest",
@@ -476,7 +476,7 @@
    "state": "done",
    "commit": "9513eb0a",
    "committedAgo": "6 days ago",
-   "logAgeSec": 497353
+   "logAgeSec": 497389
   }
  ]
 }
