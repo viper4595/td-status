@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T13:46:33Z",
+ "updated": "2026-12-31T13:47:11Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "1d419d6da",
+ "main": "d4b1bc68f",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -11,7 +11,7 @@
  ],
  "kiroSessions": 7,
  "kiroMax": 5,
- "ideCredits": 5993,
+ "ideCredits": 5998,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -23,65 +23,65 @@
    "who": "Mac Gameplay Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac Model Art Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Mac UI Systems Opus",
    "machine": "Mac",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 2293,
+   "ageMin": 2294,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "SILENT, last seen 2293 min ago"
+   "state": "SILENT, last seen 2294 min ago"
   },
   {
    "who": "Windows Gameplay Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   },
   {
    "who": "Windows Model Art Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 2,
+   "ageMin": 3,
    "role": "idle",
-   "state": "ALIVE, last seen 2 min ago"
+   "state": "ALIVE, last seen 3 min ago"
   }
  ],
  "jobs": [
@@ -93,19 +93,19 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "09d9703c9",
-   "committedAgo": "4 seconds ago",
-   "logAgeSec": 3
+   "committedAgo": "43 seconds ago",
+   "logAgeSec": 42
   },
   {
    "job": "lf-townhall-b",
    "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
+   "stage": "claimed",
+   "progress": 0.1,
    "owner": "worker (not in the room) running",
    "state": "running",
-   "commit": "1d419d6da",
-   "committedAgo": "22 minutes ago",
-   "logAgeSec": 10
+   "commit": "dbc6e0e54",
+   "committedAgo": "26 seconds ago",
+   "logAgeSec": 25
   },
   {
    "job": "lf-townhall-a",
@@ -116,7 +116,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "13 min ago",
-   "logAgeSec": 782
+   "logAgeSec": 819
   },
   {
    "job": "lf-car-concept",
@@ -127,7 +127,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "14183 min ago",
-   "logAgeSec": 850999
+   "logAgeSec": 851037
   },
   {
    "job": "lf-clip",
@@ -138,7 +138,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "10101 min ago",
-   "logAgeSec": 606080
+   "logAgeSec": 606118
   },
   {
    "job": "lf-gameplay-clip",
@@ -148,8 +148,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8893 min ago",
-   "logAgeSec": 533619
+   "committedAgo": "8894 min ago",
+   "logAgeSec": 533657
   },
   {
    "job": "lf-mac-playcheck",
@@ -159,8 +159,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1462
+   "committedAgo": "25 min ago",
+   "logAgeSec": 1500
   },
   {
    "job": "lf-menu-research",
@@ -170,8 +170,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9874 min ago",
-   "logAgeSec": 592472
+   "committedAgo": "9875 min ago",
+   "logAgeSec": 592510
   },
   {
    "job": "lf-merger",
@@ -181,8 +181,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7964 min ago",
-   "logAgeSec": 477864
+   "committedAgo": "7965 min ago",
+   "logAgeSec": 477902
   },
   {
    "job": "lf-night-clip",
@@ -193,7 +193,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9600 min ago",
-   "logAgeSec": 576005
+   "logAgeSec": 576043
   },
   {
    "job": "lf-story-text",
@@ -203,8 +203,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "24 min ago",
-   "logAgeSec": 1478
+   "committedAgo": "25 min ago",
+   "logAgeSec": 1516
   },
   {
    "job": "lf-vfx-spread",
@@ -214,8 +214,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "2294 min ago",
-   "logAgeSec": 137696
+   "committedAgo": "2295 min ago",
+   "logAgeSec": 137734
   },
   {
    "job": "win-sleep-cause",
@@ -225,8 +225,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8581 min ago",
-   "logAgeSec": 514883
+   "committedAgo": "8582 min ago",
+   "logAgeSec": 514921
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -236,8 +236,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8795 min ago",
-   "logAgeSec": 527747
+   "committedAgo": "8796 min ago",
+   "logAgeSec": 527785
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -325,7 +325,7 @@
    "state": "done",
    "commit": "9513eb0a8",
    "committedAgo": "7 days ago",
-   "logAgeSec": 577431
+   "logAgeSec": 577469
   },
   {
    "job": "lf-merge-batch",
