@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T13:14:56Z",
+ "updated": "2026-12-31T13:15:16Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "a7fd9daa9",
+ "main": "c6421a3bf",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -36,8 +36,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "14151 min ago",
-   "logAgeSec": 849102
+   "committedAgo": "14152 min ago",
+   "logAgeSec": 849121
   },
   {
    "job": "lf-clip",
@@ -47,8 +47,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10069 min ago",
-   "logAgeSec": 604183
+   "committedAgo": "10070 min ago",
+   "logAgeSec": 604202
   },
   {
    "job": "lf-gameplay-clip",
@@ -59,7 +59,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8862 min ago",
-   "logAgeSec": 531722
+   "logAgeSec": 531741
   },
   {
    "job": "lf-menu-research",
@@ -69,8 +69,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9842 min ago",
-   "logAgeSec": 590575
+   "committedAgo": "9843 min ago",
+   "logAgeSec": 590594
   },
   {
    "job": "lf-merger",
@@ -80,8 +80,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7932 min ago",
-   "logAgeSec": 475967
+   "committedAgo": "7933 min ago",
+   "logAgeSec": 475986
   },
   {
    "job": "lf-night-clip",
@@ -92,7 +92,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9568 min ago",
-   "logAgeSec": 574108
+   "logAgeSec": 574127
   },
   {
    "job": "lf-vfx-spread",
@@ -103,7 +103,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "2263 min ago",
-   "logAgeSec": 135798
+   "logAgeSec": 135817
   },
   {
    "job": "win-sleep-cause",
@@ -113,8 +113,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8549 min ago",
-   "logAgeSec": 512985
+   "committedAgo": "8550 min ago",
+   "logAgeSec": 513005
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -125,7 +125,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8764 min ago",
-   "logAgeSec": 525850
+   "logAgeSec": 525869
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -140,6 +140,17 @@
   },
   {
    "job": "lf-layout-fixes",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-mac-playcheck",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -194,6 +205,28 @@
    "logAgeSec": null
   },
   {
+   "job": "lf-story-text",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-win-playcheck",
+   "what": "",
+   "stage": "queued",
+   "progress": 0,
+   "owner": "unassigned",
+   "state": "queued",
+   "commit": "",
+   "committedAgo": "",
+   "logAgeSec": null
+  },
+  {
    "job": "ws-agent-merge",
    "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
    "stage": "queued",
@@ -213,7 +246,7 @@
    "state": "done",
    "commit": "9513eb0a8",
    "committedAgo": "7 days ago",
-   "logAgeSec": 575536
+   "logAgeSec": 575555
   },
   {
    "job": "lf-merge-batch",
