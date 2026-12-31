@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:30:31Z",
+ "updated": "2026-12-31T16:31:06Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "0bb338528",
@@ -13,7 +13,7 @@
  ],
  "kiroSessions": 2,
  "kiroMax": 5,
- "ideCredits": 6348,
+ "ideCredits": 6351,
  "agents": [
   {
    "who": "Producer (Kiro IDE)",
@@ -25,9 +25,9 @@
    "who": "Mac Gameplay",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Mac Gameplay Opus",
@@ -41,41 +41,41 @@
    "who": "Mac Manager",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Mac Model Art Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Mac UI Systems Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows Gameplay",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 2457,
+   "ageMin": 2458,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "SILENT, last seen 2457 min ago"
+   "state": "SILENT, last seen 2458 min ago"
   },
   {
    "who": "Windows Gameplay Opus",
@@ -89,38 +89,38 @@
    "who": "Windows Manager",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 19,
+   "ageMin": 20,
    "role": "idle",
-   "state": "ALIVE, last seen 19 min ago"
+   "state": "ALIVE, last seen 20 min ago"
   },
   {
    "who": "Windows Model Art Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 35,
+   "ageMin": 36,
    "role": "idle",
-   "state": "SILENT, last seen 35 min ago"
+   "state": "SILENT, last seen 36 min ago"
   },
   {
    "who": "Windows UI Systems Opus",
    "machine": "Windows",
    "live": "ALIVE",
-   "ageMin": 0,
+   "ageMin": 1,
    "role": "working on models (RECEIVED)",
-   "state": "ALIVE, last seen 0 min ago"
+   "state": "ALIVE, last seen 1 min ago"
   }
  ],
  "jobs": [
   {
-   "job": "lf-settings-check",
+   "job": "lf-story-clips",
    "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
+   "stage": "working",
+   "progress": 0.3,
    "owner": "worker (not in the room) running",
    "state": "running",
-   "commit": "b244b81b2",
-   "committedAgo": "2 minutes ago",
-   "logAgeSec": 107
+   "commit": "9ee3df03b",
+   "committedAgo": "23 seconds ago",
+   "logAgeSec": 22
   },
   {
    "job": "lf-places-stills",
@@ -130,8 +130,19 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "6 min ago",
-   "logAgeSec": 395
+   "committedAgo": "7 min ago",
+   "logAgeSec": 430
+  },
+  {
+   "job": "lf-settings-check",
+   "what": "",
+   "stage": "working",
+   "progress": 0.5,
+   "owner": "worker",
+   "state": "running",
+   "commit": "",
+   "committedAgo": "2 min ago",
+   "logAgeSec": 146
   },
   {
    "job": "lf-street-staging",
@@ -141,8 +152,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "13 min ago",
-   "logAgeSec": 812
+   "committedAgo": "14 min ago",
+   "logAgeSec": 847
   },
   {
    "job": "lf-tower-variants",
@@ -152,8 +163,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 345
+   "committedAgo": "6 min ago",
+   "logAgeSec": 380
   },
   {
    "job": "lf-balance-report",
@@ -163,8 +174,8 @@
    "owner": "worker (not in the room)",
    "state": "idle",
    "commit": "1b49b0027",
-   "committedAgo": "76 minutes ago",
-   "logAgeSec": 2439
+   "committedAgo": "77 minutes ago",
+   "logAgeSec": 2475
   },
   {
    "job": "lf-arena-clip",
@@ -175,7 +186,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "34 min ago",
-   "logAgeSec": 2055
+   "logAgeSec": 2090
   },
   {
    "job": "lf-audio-gaps",
@@ -185,8 +196,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "20 min ago",
-   "logAgeSec": 1241
+   "committedAgo": "21 min ago",
+   "logAgeSec": 1276
   },
   {
    "job": "lf-car-concept",
@@ -197,7 +208,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "14347 min ago",
-   "logAgeSec": 860835
+   "logAgeSec": 860870
   },
   {
    "job": "lf-clip",
@@ -208,7 +219,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "10265 min ago",
-   "logAgeSec": 615916
+   "logAgeSec": 615951
   },
   {
    "job": "lf-first-run",
@@ -218,8 +229,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "70 min ago",
-   "logAgeSec": 4242
+   "committedAgo": "71 min ago",
+   "logAgeSec": 4277
   },
   {
    "job": "lf-gameplay-clip",
@@ -229,8 +240,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9057 min ago",
-   "logAgeSec": 543455
+   "committedAgo": "9058 min ago",
+   "logAgeSec": 543490
   },
   {
    "job": "lf-landmarks",
@@ -241,7 +252,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "127 min ago",
-   "logAgeSec": 7629
+   "logAgeSec": 7663
   },
   {
    "job": "lf-look-citymap",
@@ -252,7 +263,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "63 min ago",
-   "logAgeSec": 3792
+   "logAgeSec": 3826
   },
   {
    "job": "lf-look-menus",
@@ -263,7 +274,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "62 min ago",
-   "logAgeSec": 3724
+   "logAgeSec": 3758
   },
   {
    "job": "lf-look-zombies",
@@ -274,7 +285,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "52 min ago",
-   "logAgeSec": 3140
+   "logAgeSec": 3174
   },
   {
    "job": "lf-lost-day",
@@ -285,7 +296,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "41 min ago",
-   "logAgeSec": 2485
+   "logAgeSec": 2519
   },
   {
    "job": "lf-mac-playcheck",
@@ -296,7 +307,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "44 min ago",
-   "logAgeSec": 2648
+   "logAgeSec": 2682
   },
   {
    "job": "lf-menu-research",
@@ -306,8 +317,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10038 min ago",
-   "logAgeSec": 602309
+   "committedAgo": "10039 min ago",
+   "logAgeSec": 602344
   },
   {
    "job": "lf-merge-batch2",
@@ -317,8 +328,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "42 min ago",
-   "logAgeSec": 2565
+   "committedAgo": "43 min ago",
+   "logAgeSec": 2600
   },
   {
    "job": "lf-merger",
@@ -329,7 +340,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8128 min ago",
-   "logAgeSec": 487701
+   "logAgeSec": 487736
   },
   {
    "job": "lf-mg-variants",
@@ -339,8 +350,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "88 min ago",
-   "logAgeSec": 5337
+   "committedAgo": "89 min ago",
+   "logAgeSec": 5372
   },
   {
    "job": "lf-night-clip",
@@ -351,7 +362,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9764 min ago",
-   "logAgeSec": 585842
+   "logAgeSec": 585877
   },
   {
    "job": "lf-save-check",
@@ -362,7 +373,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "75 min ago",
-   "logAgeSec": 4500
+   "logAgeSec": 4535
   },
   {
    "job": "lf-townhall-a",
@@ -372,8 +383,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "176 min ago",
-   "logAgeSec": 10619
+   "committedAgo": "177 min ago",
+   "logAgeSec": 10653
   },
   {
    "job": "lf-townhall-b",
@@ -384,7 +395,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "134 min ago",
-   "logAgeSec": 8045
+   "logAgeSec": 8079
   },
   {
    "job": "lf-trees",
@@ -394,8 +405,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "113 min ago",
-   "logAgeSec": 6821
+   "committedAgo": "114 min ago",
+   "logAgeSec": 6855
   },
   {
    "job": "lf-vfx-spread",
@@ -405,8 +416,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "2458 min ago",
-   "logAgeSec": 147533
+   "committedAgo": "2459 min ago",
+   "logAgeSec": 147567
   },
   {
    "job": "win-sleep-cause",
@@ -417,7 +428,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8745 min ago",
-   "logAgeSec": 524720
+   "logAgeSec": 524754
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -427,8 +438,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8959 min ago",
-   "logAgeSec": 537584
+   "committedAgo": "8960 min ago",
+   "logAgeSec": 537619
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -519,17 +530,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-story-clips",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "lf-townhall-modern",
    "what": "",
    "stage": "queued",
@@ -559,8 +559,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "c278109ab",
-   "committedAgo": "79 minutes ago",
-   "logAgeSec": 4758
+   "committedAgo": "80 minutes ago",
+   "logAgeSec": 4794
   },
   {
    "job": "lf-city-map",
@@ -571,7 +571,7 @@
    "state": "done",
    "commit": "9513eb0a8",
    "committedAgo": "7 days ago",
-   "logAgeSec": 587262
+   "logAgeSec": 587298
   },
   {
    "job": "lf-style-realistic",
@@ -582,7 +582,7 @@
    "state": "done",
    "commit": "006c2b69f",
    "committedAgo": "52 minutes ago",
-   "logAgeSec": 3103
+   "logAgeSec": 3138
   },
   {
    "job": "lf-look-default",
@@ -592,7 +592,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "eb4218e92",
-   "committedAgo": "40 minutes ago",
+   "committedAgo": "41 minutes ago",
    "logAgeSec": null
   },
   {
