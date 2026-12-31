@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T23:55:48Z",
+ "updated": "2026-12-31T13:12:03Z",
  "staleAfterSec": 300,
  "fetchOk": true,
- "main": "f1a571b8",
+ "main": "a7fd9daa9",
  "helpers": [
   "Stall Timer Mac",
   "Stall Timer Windows",
@@ -19,76 +19,12 @@
    "state": "active"
   },
   {
-   "who": "Mac Gameplay",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 146,
-   "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
-  },
-  {
-   "who": "Mac Manager",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 146,
-   "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
-  },
-  {
-   "who": "Mac Model Art",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 146,
-   "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
-  },
-  {
-   "who": "Mac UI Systems",
-   "machine": "Mac",
-   "live": "SILENT",
-   "ageMin": 146,
-   "role": "idle",
-   "state": "SILENT, last seen 146 min ago"
-  },
-  {
-   "who": "Windows Gameplay",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 122,
-   "role": "idle",
-   "state": "SILENT, last seen 122 min ago"
-  },
-  {
    "who": "Windows Gameplay Default",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 1463,
+   "ageMin": 2259,
    "role": "working on lf-hold-trial (RECEIVED)",
-   "state": "SILENT, last seen 1463 min ago"
-  },
-  {
-   "who": "Windows Manager",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 122,
-   "role": "idle",
-   "state": "SILENT, last seen 122 min ago"
-  },
-  {
-   "who": "Windows Model Art",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 122,
-   "role": "idle",
-   "state": "SILENT, last seen 122 min ago"
-  },
-  {
-   "who": "Windows UI Systems",
-   "machine": "Windows",
-   "live": "SILENT",
-   "ageMin": 122,
-   "role": "idle",
-   "state": "SILENT, last seen 122 min ago"
+   "state": "SILENT, last seen 2259 min ago"
   }
  ],
  "jobs": [
@@ -100,8 +36,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "13352 min ago",
-   "logAgeSec": 801153
+   "committedAgo": "14148 min ago",
+   "logAgeSec": 848929
   },
   {
    "job": "lf-clip",
@@ -111,8 +47,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9270 min ago",
-   "logAgeSec": 556234
+   "committedAgo": "10066 min ago",
+   "logAgeSec": 604010
   },
   {
    "job": "lf-gameplay-clip",
@@ -122,8 +58,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8062 min ago",
-   "logAgeSec": 483773
+   "committedAgo": "8859 min ago",
+   "logAgeSec": 531549
   },
   {
    "job": "lf-menu-research",
@@ -133,8 +69,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9043 min ago",
-   "logAgeSec": 542627
+   "committedAgo": "9840 min ago",
+   "logAgeSec": 590402
   },
   {
    "job": "lf-merger",
@@ -144,8 +80,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7133 min ago",
-   "logAgeSec": 428019
+   "committedAgo": "7929 min ago",
+   "logAgeSec": 475794
   },
   {
    "job": "lf-night-clip",
@@ -155,8 +91,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8769 min ago",
-   "logAgeSec": 526160
+   "committedAgo": "9565 min ago",
+   "logAgeSec": 573935
   },
   {
    "job": "lf-vfx-spread",
@@ -166,8 +102,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "1464 min ago",
-   "logAgeSec": 87850
+   "committedAgo": "2260 min ago",
+   "logAgeSec": 135625
   },
   {
    "job": "win-sleep-cause",
@@ -177,8 +113,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7750 min ago",
-   "logAgeSec": 465037
+   "committedAgo": "8546 min ago",
+   "logAgeSec": 512812
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -188,33 +124,11 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "7965 min ago",
-   "logAgeSec": 477901
+   "committedAgo": "8761 min ago",
+   "logAgeSec": 525676
   },
   {
    "job": "agenthub-win-stale-pid",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-area-forest",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-area-mountain",
    "what": "",
    "stage": "queued",
    "progress": 0,
@@ -280,50 +194,6 @@
    "logAgeSec": null
   },
   {
-   "job": "lf-street-foundry",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-street-fuelyard",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-street-railcut",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
-   "job": "lf-street-rooftops",
-   "what": "",
-   "stage": "queued",
-   "progress": 0,
-   "owner": "unassigned",
-   "state": "queued",
-   "commit": "",
-   "committedAgo": "",
-   "logAgeSec": null
-  },
-  {
    "job": "ws-agent-merge",
    "what": "Work (repo viper4595/ws-agent, checkout ~/Workspace/ws-agent)",
    "stage": "queued",
@@ -341,9 +211,163 @@
    "progress": 1.0,
    "owner": "worker (not in the room)",
    "state": "done",
-   "commit": "9513eb0a",
-   "committedAgo": "6 days ago",
-   "logAgeSec": 527587
+   "commit": "9513eb0a8",
+   "committedAgo": "7 days ago",
+   "logAgeSec": 575362
+  },
+  {
+   "job": "lf-merge-batch",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "b2f0d44dc",
+   "committedAgo": "3 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-tower-fall",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "7e28731e8",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-street-foundry",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c2854c5b5",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-holo-menu",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "5ab07b931",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-street-rooftops",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "3bc3d9339",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-street-railcut",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c2585854f",
+   "committedAgo": "4 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-area-forest",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "1221ad7d4",
+   "committedAgo": "5 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-war-map",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "c41be37e1",
+   "committedAgo": "5 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-area-mountain",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "7b2428bed",
+   "committedAgo": "5 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-review-fixes",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "0033dd6d6",
+   "committedAgo": "5 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-named-people",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "d355c305a",
+   "committedAgo": "6 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-perf-3",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "e716bd675",
+   "committedAgo": "6 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-street-fuelyard",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "e5674df09",
+   "committedAgo": "6 hours ago",
+   "logAgeSec": null
+  },
+  {
+   "job": "lf-review-rest",
+   "what": "",
+   "stage": "done",
+   "progress": 1.0,
+   "owner": "worker",
+   "state": "done",
+   "commit": "de00f768e",
+   "committedAgo": "6 hours ago",
+   "logAgeSec": null
   }
  ]
 }
