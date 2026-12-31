@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:01:57Z",
+ "updated": "2026-12-31T16:02:31Z",
  "staleAfterSec": 300,
  "fetchOk": true,
  "main": "1dd50e205",
@@ -33,9 +33,9 @@
    "who": "Mac Gameplay Opus",
    "machine": "Mac",
    "live": "SILENT",
-   "ageMin": 49,
+   "ageMin": 50,
    "role": "idle",
-   "state": "SILENT, last seen 49 min ago"
+   "state": "SILENT, last seen 50 min ago"
   },
   {
    "who": "Mac Manager",
@@ -81,9 +81,9 @@
    "who": "Windows Gameplay Opus",
    "machine": "Windows",
    "live": "SILENT",
-   "ageMin": 49,
+   "ageMin": 50,
    "role": "idle",
-   "state": "SILENT, last seen 49 min ago"
+   "state": "SILENT, last seen 50 min ago"
   },
   {
    "who": "Windows Manager",
@@ -119,19 +119,8 @@
    "owner": "worker (not in the room) running",
    "state": "running",
    "commit": "1b49b0027",
-   "committedAgo": "47 minutes ago",
-   "logAgeSec": 727
-  },
-  {
-   "job": "lf-settings-check",
-   "what": "",
-   "stage": "reporting",
-   "progress": 0.7,
-   "owner": "worker (not in the room) running",
-   "state": "running",
-   "commit": "2677dfb58",
-   "committedAgo": "41 minutes ago",
-   "logAgeSec": 893
+   "committedAgo": "48 minutes ago",
+   "logAgeSec": 760
   },
   {
    "job": "lf-arena-clip",
@@ -141,8 +130,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "5 min ago",
-   "logAgeSec": 342
+   "committedAgo": "6 min ago",
+   "logAgeSec": 375
   },
   {
    "job": "lf-lost-day",
@@ -152,8 +141,8 @@
    "owner": "worker",
    "state": "running",
    "commit": "",
-   "committedAgo": "12 min ago",
-   "logAgeSec": 771
+   "committedAgo": "13 min ago",
+   "logAgeSec": 805
   },
   {
    "job": "lf-merge-batch2",
@@ -164,7 +153,7 @@
    "state": "running",
    "commit": "",
    "committedAgo": "14 min ago",
-   "logAgeSec": 851
+   "logAgeSec": 885
   },
   {
    "job": "lf-tower-variants",
@@ -175,7 +164,18 @@
    "state": "running",
    "commit": "",
    "committedAgo": "14 min ago",
-   "logAgeSec": 865
+   "logAgeSec": 898
+  },
+  {
+   "job": "lf-settings-check",
+   "what": "",
+   "stage": "reporting",
+   "progress": 0.7,
+   "owner": "worker (not in the room)",
+   "state": "idle",
+   "commit": "2677dfb58",
+   "committedAgo": "42 minutes ago",
+   "logAgeSec": 926
   },
   {
    "job": "lf-audio-gaps",
@@ -185,8 +185,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "17 min ago",
-   "logAgeSec": 1078
+   "committedAgo": "18 min ago",
+   "logAgeSec": 1111
   },
   {
    "job": "lf-car-concept",
@@ -196,8 +196,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "14318 min ago",
-   "logAgeSec": 859122
+   "committedAgo": "14319 min ago",
+   "logAgeSec": 859155
   },
   {
    "job": "lf-clip",
@@ -207,8 +207,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10236 min ago",
-   "logAgeSec": 614203
+   "committedAgo": "10237 min ago",
+   "logAgeSec": 614236
   },
   {
    "job": "lf-first-run",
@@ -219,7 +219,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "42 min ago",
-   "logAgeSec": 2529
+   "logAgeSec": 2562
   },
   {
    "job": "lf-gameplay-clip",
@@ -230,7 +230,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "9029 min ago",
-   "logAgeSec": 541742
+   "logAgeSec": 541775
   },
   {
    "job": "lf-landmarks",
@@ -240,8 +240,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "98 min ago",
-   "logAgeSec": 5915
+   "committedAgo": "99 min ago",
+   "logAgeSec": 5948
   },
   {
    "job": "lf-look-citymap",
@@ -251,8 +251,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "34 min ago",
-   "logAgeSec": 2078
+   "committedAgo": "35 min ago",
+   "logAgeSec": 2111
   },
   {
    "job": "lf-look-menus",
@@ -262,8 +262,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "33 min ago",
-   "logAgeSec": 2010
+   "committedAgo": "34 min ago",
+   "logAgeSec": 2044
   },
   {
    "job": "lf-look-zombies",
@@ -273,8 +273,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1426
+   "committedAgo": "24 min ago",
+   "logAgeSec": 1460
   },
   {
    "job": "lf-mac-playcheck",
@@ -284,8 +284,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "15 min ago",
-   "logAgeSec": 934
+   "committedAgo": "16 min ago",
+   "logAgeSec": 968
   },
   {
    "job": "lf-menu-research",
@@ -295,8 +295,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "10009 min ago",
-   "logAgeSec": 600595
+   "committedAgo": "10010 min ago",
+   "logAgeSec": 600629
   },
   {
    "job": "lf-merger",
@@ -306,8 +306,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8099 min ago",
-   "logAgeSec": 485987
+   "committedAgo": "8100 min ago",
+   "logAgeSec": 486021
   },
   {
    "job": "lf-mg-variants",
@@ -318,7 +318,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "60 min ago",
-   "logAgeSec": 3624
+   "logAgeSec": 3657
   },
   {
    "job": "lf-night-clip",
@@ -328,8 +328,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "9735 min ago",
-   "logAgeSec": 584129
+   "committedAgo": "9736 min ago",
+   "logAgeSec": 584162
   },
   {
    "job": "lf-save-check",
@@ -339,8 +339,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "46 min ago",
-   "logAgeSec": 2787
+   "committedAgo": "47 min ago",
+   "logAgeSec": 2820
   },
   {
    "job": "lf-street-staging",
@@ -350,8 +350,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "23 min ago",
-   "logAgeSec": 1409
+   "committedAgo": "24 min ago",
+   "logAgeSec": 1442
   },
   {
    "job": "lf-townhall-a",
@@ -362,7 +362,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "148 min ago",
-   "logAgeSec": 8905
+   "logAgeSec": 8938
   },
   {
    "job": "lf-townhall-b",
@@ -372,8 +372,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "105 min ago",
-   "logAgeSec": 6331
+   "committedAgo": "106 min ago",
+   "logAgeSec": 6364
   },
   {
    "job": "lf-trees",
@@ -384,7 +384,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "85 min ago",
-   "logAgeSec": 5107
+   "logAgeSec": 5140
   },
   {
    "job": "lf-vfx-spread",
@@ -395,7 +395,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "2430 min ago",
-   "logAgeSec": 145819
+   "logAgeSec": 145852
   },
   {
    "job": "win-sleep-cause",
@@ -405,8 +405,8 @@
    "owner": "worker",
    "state": "idle",
    "commit": "",
-   "committedAgo": "8716 min ago",
-   "logAgeSec": 523006
+   "committedAgo": "8717 min ago",
+   "logAgeSec": 523040
   },
   {
    "job": "ws-agent-3d-portrait",
@@ -417,7 +417,7 @@
    "state": "idle",
    "commit": "",
    "committedAgo": "8931 min ago",
-   "logAgeSec": 535870
+   "logAgeSec": 535904
   },
   {
    "job": "agenthub-win-stale-pid",
@@ -560,7 +560,7 @@
    "state": "done",
    "commit": "c278109ab",
    "committedAgo": "51 minutes ago",
-   "logAgeSec": 3046
+   "logAgeSec": 3079
   },
   {
    "job": "lf-city-map",
@@ -571,7 +571,7 @@
    "state": "done",
    "commit": "9513eb0a8",
    "committedAgo": "7 days ago",
-   "logAgeSec": 585550
+   "logAgeSec": 585583
   },
   {
    "job": "lf-style-realistic",
@@ -581,8 +581,8 @@
    "owner": "worker (not in the room)",
    "state": "done",
    "commit": "006c2b69f",
-   "committedAgo": "23 minutes ago",
-   "logAgeSec": 1390
+   "committedAgo": "24 minutes ago",
+   "logAgeSec": 1424
   },
   {
    "job": "lf-story-text",
@@ -592,7 +592,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "fe17934ab",
-   "committedAgo": "18 minutes ago",
+   "committedAgo": "19 minutes ago",
    "logAgeSec": null
   },
   {
@@ -603,7 +603,7 @@
    "owner": "worker",
    "state": "done",
    "commit": "417888861",
-   "committedAgo": "56 minutes ago",
+   "committedAgo": "57 minutes ago",
    "logAgeSec": null
   },
   {
